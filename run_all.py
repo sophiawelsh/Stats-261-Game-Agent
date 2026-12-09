@@ -18,9 +18,12 @@ def main():
     p.add_argument('--output', type=Path, default=ROOT/'results')
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--headless', action='store_true')
-    p.add_argument('--model', default=os.getenv('OPENAI_MODEL','gpt-4.1'))
+    p.add_argument('--model', default=os.getenv('OPENAI_MODEL','gpt-4.1-mini'))
+    p.add_argument('--evaluation-model', default=os.getenv('OPENAI_EVALUATION_MODEL','gpt-4.1'))
+    p.add_argument('--screenshot-interval',type=int,default=5)
     p.add_argument('--retry-failed', action='store_true')
     a = p.parse_args()
+    if a.screenshot_interval<1: p.error("Screenshot interval must be positive")
     jobs = []
     ids = set()
     with a.games.open(encoding='utf-8-sig', newline='') as f:
@@ -34,7 +37,7 @@ def main():
             trials, minutes, steps = int(row['trials']), float(row['minutes']), int(row['steps'])
             if min(trials, minutes, steps)<=0: p.error('Budgets must be positive')
             for trial in range(1,trials+1):
-                jobs.append(dict(game_id=gid,name=row['name'],group=row['group'],url=url,trial=trial,minutes=minutes,steps=steps,model=a.model))
+                jobs.append(dict(game_id=gid,name=row['name'],group=row['group'],url=url,trial=trial,minutes=minutes,steps=steps,model=a.model,evaluation_model=a.evaluation_model,screenshot_interval=a.screenshot_interval,agent_version="hybrid-1"))
     if not jobs: print('No enabled games. Edit games.csv first.'); return
     a.output.mkdir(parents=True,exist_ok=True)
     statepath = a.output/'experiment_state.json'
@@ -51,7 +54,7 @@ def main():
             if key in state and not (a.retry_failed and state[key]['result']['status']=='error'): continue
             print(f'Running {key}',flush=True)
             try:
-                result = play(browser,client,SimpleNamespace(output=str(a.output),model=a.model,minutes=job['minutes'],steps=job['steps']),job['url'])
+                result = play(browser,client,SimpleNamespace(output=str(a.output),model=a.model,minutes=job['minutes'],steps=job['steps'],evaluation_model=a.evaluation_model,screenshot_interval=a.screenshot_interval),job['url'])
             except Exception as e:
                 result = dict(status='error',automation_errors=[str(e)])
             state[key] = dict(job=job,result=result)

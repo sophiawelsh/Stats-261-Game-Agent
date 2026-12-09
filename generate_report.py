@@ -11,7 +11,7 @@ def generate(output):
     output = Path(output)
     state = json.loads((output/'experiment_state.json').read_text(encoding='utf-8'))
     rows = [dict(v['job'], **v['result']) for v in state.values()]
-    fields = ['game_id','name','group','url','trial','model','minutes','steps','status',*METRICS,'confidence','session_id']
+    fields = ['game_id','name','group','url','trial','model','minutes','steps','status',*METRICS,'confidence','session_id','evaluation_model','images_sent','api_calls','input_tokens','output_tokens','cached_tokens','estimated_cost_usd']
     # steps in the result is actual steps; configured budget is retained in checkpoint.
     with (output/'batch_scores.csv').open('w',newline='',encoding='utf-8-sig') as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore'); w.writeheader(); w.writerows(rows)
@@ -32,6 +32,10 @@ def generate(output):
             vs=[r[m] for r in rated if isinstance(r.get(m),(int,float))]; mean=statistics.mean(vs) if vs else None; means.append(mean)
             stats.append([cell(gid),m,len(vs),mean,statistics.stdev(vs) if len(vs)>1 else None,min(vs) if vs else None,max(vs) if vs else None])
         summary.append([cell(gid),cell(rs[0]['name']),cell(rs[0]['group']),len(rs),len(rated),len(rs)-len(rated),*means])
+    costs=wb.create_sheet('API Usage'); costs.append(['game_id','sessions','calls','input tokens','output tokens','cached tokens','estimated USD'])
+    keys=['api_calls','input_tokens','output_tokens','cached_tokens','estimated_cost_usd']
+    for gid,rs in list(groups.items())+[('TOTAL',rows)]:
+        costs.append([cell(gid),len(rs),*[sum(r[k] for r in rs) if all(isinstance(r.get(k),(int,float)) for r in rs) else None for k in keys]])
     for ws in wb:
         ws.freeze_panes='A2'; ws.auto_filter.ref=ws.dimensions
         for c in ws[1]: c.font=Font(bold=True,color='FFFFFF'); c.fill=PatternFill('solid',fgColor='24476A')
