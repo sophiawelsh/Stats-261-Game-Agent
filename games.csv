@@ -1,0 +1,3 @@
+game_id,name,group,url,trials,minutes,steps,enabled
+existing_1,Existing game 1,existing,,5,10,40,false
+own_1,My game 1,own,,5,10,40,false

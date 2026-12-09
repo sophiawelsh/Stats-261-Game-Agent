@@ -1,3 +1,5 @@
 openai>=1.66
 playwright>=1.50
 python-dotenv>=1.0
+
+openpyxl>=3.1
