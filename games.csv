@@ -1,9 +1,9 @@
 game_id,name,group,url,trials,minutes,steps,enabled
-retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,1,10,40,TRUE
-2048,2048,existing,https://hanazar-games.github.io/2048-Original/,1,10,40,TRUE
-gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,1,10,40,TRUE
-water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,1,10,40,TRUE
-retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,1,10,40,TRUE
-2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,1,10,40,TRUE
-gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,1,10,40,TRUE
-water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,1,10,40,TRUE
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,5,5,40,TRUE
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,5,5,40,TRUE
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,5,5,40,TRUE
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,5,5,40,TRUE
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,5,5,40,TRUE
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,5,5,40,TRUE
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,5,5,40,TRUE
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,5,5,40,TRUE
