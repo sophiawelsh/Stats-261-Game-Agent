@@ -1,0 +1,899 @@
+[
+  {
+    "step": 1,
+    "observation": "A welcome overlay explains the rules for Water Sort: you can pour only onto the same color or into an empty tube. About 25% of tubes hide their bottom layer until it's the only layer left. The overlay blocks the game board, and there is a prominent START button in the center.",
+    "strategy": null,
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 650,
+          "y": 425
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n0\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83e\uddea\nWATER SORT\nTap a tube, then tap another to pour.\nYou can only pour onto the same colour or into an empty tube.\nEvery deal is verified solvable.\nAbout 25% of filled tubes hide their bottom layer until it is the only layer left.\nNo record yet \u2014 clear a level!\nSTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": null,
+    "attempted_pour": null,
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n0\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Initial board setup, no moves attempted yet."
+  },
+  {
+    "step": 2,
+    "observation": "The board is visible with 4 tubes. Tube 1: red, yellow, yellow, blue (bottom to top). Tube 2: red, blue, red, blue. Tube 3: yellow, hidden layer (?), blue, yellow. Tube 4: empty. Each tube holds up to 4 layers. Tubes can be identified and their clickable areas centered as: Tube 1 (443, 243), Tube 2 (535, 243), Tube 3 (627, 243), Tube 4 (719, 243). The instructions allow pouring only onto the same color or into empty tubes. One tube (3) has a hidden bottom layer.",
+    "strategy": "I will consolidate colors to free up tubes and reveal hidden layers. I will start by moving the top yellow from Tube 3 to the empty Tube 4, setting up a future pour for further consolidation.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 719,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n0\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "yellow",
+        "?",
+        "blue",
+        "yellow"
+      ],
+      [],
+      "attempted_pour"
+    ],
+    "attempted_pour": [
+      3,
+      4
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n1\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Yellow successfully poured from Tube 3 to Tube 4; Tube 4 now contains one yellow and three empty slots. Tube 3 one layer shorter."
+  },
+  {
+    "step": 3,
+    "observation": "After the previous move, the top yellow from Tube 3 was successfully poured into Tube 4. Current tubes are: Tube 1: red, yellow, yellow, blue. Tube 2: red, blue, red, blue. Tube 3: yellow, hidden, blue (top yellow removed, three layers now visible). Tube 4: yellow (top, three empty below).",
+    "strategy": "Now, consolidate blues. Move the blue from Tube 3 to Tube 1, creating a group of two blues in Tube 1 and freeing space in Tube 3 to potentially reveal the hidden layer soon.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n1\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "yellow",
+        "yellow",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "yellow",
+        "?",
+        "blue"
+      ],
+      [
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      3,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n1\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "The previous pour did not occur; Tube 3 remains unchanged."
+  },
+  {
+    "step": 4,
+    "observation": "The attempted pour of blue from Tube 3 to Tube 1 did not occur. Tube 3 retains its configuration: top yellow, middle unknown hidden color, bottom blue. Current board state: Tube 1 (blue, yellow, yellow, red from top to bottom), Tube 2 (blue, red, blue, red), Tube 3 (yellow, ?, blue), Tube 4 (yellow, empty x3). Pour failed or was not valid (possibly incompatibility of top colors).",
+    "strategy": "Pour yellow from Tube 1 (top) into Tube 4, grouping yellows and freeing a slot in Tube 1. This maintains the valid pour rules.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 719,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n1\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "blue",
+        "yellow",
+        "yellow",
+        "red"
+      ],
+      [
+        "blue",
+        "red",
+        "blue",
+        "red"
+      ],
+      [
+        "yellow",
+        "?",
+        "blue"
+      ],
+      [
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      3,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n3\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "No color moved; Tube 1's top color is red and Tube 4's is yellow, so pour failed."
+  },
+  {
+    "step": 5,
+    "observation": "The board displays 4 tubes, numbered left to right. Tube 1 (443,243): red (bottom), three empty. Tube 2 (535,243): yellow (bottom), red, blue, red (top). Tube 3 (627,243): blue (bottom), unknown layer (?), blue, blue (top). Tube 4 (719,243): yellow (bottom), yellow, yellow (top), one empty at top. Tube 3's bottom layer is hidden ('?') until it's the last left. Previous move attempted to pour yellow from Tube 1 to Tube 4, but Tube 1's top is now red and does not match Tube 4's top yellow, so pour didn't happen.",
+    "strategy": "Move the top red from Tube 2 to Tube 1 (empty slots waiting for red). This groups reds and opens up Tube 2 for easier sorting.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n3\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red"
+      ],
+      [
+        "yellow",
+        "red",
+        "blue",
+        "red"
+      ],
+      [
+        "blue",
+        "?",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": null,
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Previous yellow-to-yellow pour failed; Tube 1's top is now red. No water moved."
+  },
+  {
+    "step": 6,
+    "observation": "There are 4 tubes. Tube 1 (443,243): red, three empty slots. Tube 2 (535,243): blue (top), red, blue, yellow (bottom). Tube 3 (627,243): blue (top), blue, hidden layer, blue (bottom, hidden). Tube 4 (719,243): yellow (all four slots filled, bottom to top). Tube 3 is the only one with a hidden layer, revealed when it's the only water left in that tube.",
+    "strategy": "The red in Tube 2 can be transferred to Tube 1 (which only contains red), grouping reds. This frees a space in Tube 2 and continues color consolidation.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        null,
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Red successfully poured from Tube 2 to Tube 1. Tube 1 now has two reds (bottom two layers), Tube 2 loses one red (now blue on top)."
+  },
+  {
+    "step": 7,
+    "observation": "There are 4 tubes. Tube 1 (443,243): red, three empty (bottom to top). Tube 2 (535,243): yellow (bottom), blue, red, blue (top). Tube 3 (627,243): hidden (?), blue, blue, blue (top). Tube 4 (719,243): yellow, yellow, yellow, yellow (completely filled). Tube 3's bottom layer is hidden and will be revealed when only one layer remains in that tube.",
+    "strategy": "Pour blue from Tube 2 (top) into Tube 3 (top is blue) to consolidate blues and reveal the hidden layer sooner.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        null,
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Previous moves grouped reds and yellows; all of Tube 4 is yellow, Tube 1 is all red, Tube 2 still mixed. Pouring blue from Tube 2 to Tube 3 is expected to build toward three full tubes of solid color."
+  },
+  {
+    "step": 8,
+    "observation": "The board displays four tubes, numbered left to right. Tube 1 (443,243): two reds (bottom two layers), two empty (top). Tube 2 (535,243): yellow (bottom), blue, red, blue (top). Tube 3 (627,243): hidden layer (?), blue, blue, blue (top three layers). Tube 4 (719,243): all yellow (four layers, full). Tube 3's bottom layer is hidden and will reveal when all above are gone. Previous move was to pour blue from Tube 2 into Tube 3, which should be valid as both tops are blue.",
+    "strategy": "Pour the blue from Tube 2 (top) into Tube 3 (top is blue), continuing consolidation of blue. This will leave more room in Tube 2 for sorting red/yellow. Do not reverse previous moves. The goal is to free up more tubes by color grouping.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n4\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      3
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n5\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Previous pour of blue from Tube 2 to Tube 3 succeeded. Tube 3 now has four blues (with the bottom layer still hidden), and Tube 2's top layer is red."
+  },
+  {
+    "step": 9,
+    "observation": "There are 4 tubes. Tube 1 (443,243): two reds (bottom two layers), two empty (top). Tube 2 (535,243): blue (top), red, blue, yellow (bottom). Tube 3 (627,243): blue (top), blue, blue, hidden layer (bottom). Tube 4 (719,243): four yellows (full tube). Tube 3's bottom layer is hidden and will reveal when it's the only layer left.",
+    "strategy": "Pour the top red from Tube 2 into Tube 1 to consolidate reds. This frees up space in Tube 2 and continues to group colors for a solution.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n5\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n5\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Red layer from Tube 2 successfully poured into Tube 1. Now Tube 1 has two reds, Tube 2 has blue on top."
+  },
+  {
+    "step": 10,
+    "observation": "There are 4 tubes, numbered left to right. Tube 1 (443,243): two reds (bottom), two empty. Tube 2 (535,243): yellow (bottom), blue, red, blue (top). Tube 3 (627,243): unknown (hidden layer), blue, blue, blue (top). Tube 4 (719,243): four yellows (full). Tube 3's bottom layer is hidden and will only show when all other colors are removed.",
+    "strategy": "Pour the blue from Tube 2 (top) into Tube 3 (top is blue) to consolidate blue levels. This continues to group colors and opens more space for sorting.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n5\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n6\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "No visible change from last step, as the last action was the same pour attempt."
+  },
+  {
+    "step": 11,
+    "observation": "There are 4 tubes visible, numbered left to right: Tube 1 (443,243): two reds (bottom), two empty (top). Tube 2 (535,243): yellow (bottom), blue, red, blue (top). Tube 3 (627,243): unknown (hidden layer, bottom), blue, blue, blue (top). Tube 4 (719,243): four yellows (full tube). Tube 3's bottom layer remains hidden until all above layers are gone.",
+    "strategy": "Pour the top blue from Tube 2 into Tube 3 (which is blue on top) to continue consolidating blue. This opens up more space and pushes toward all blue in Tube 3.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n6\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "blue",
+        "red",
+        "blue"
+      ],
+      [
+        "?",
+        "blue",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      3
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n6\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Previous repeated attempts to pour blue from Tube 2 to Tube 3 did not change the state. The board remains unchanged with consolidated yellows, partial reds, and a mix in Tube 3."
+  },
+  {
+    "step": 12,
+    "observation": "There are 4 tubes, numbered left to right. Tube 1 (443,243): red, red, empty, empty. Tube 2 (535,243): yellow, red, empty, empty. Tube 3 (627,243): hidden (?), red, blue, blue. Tube 4 (719,243): yellow, yellow, yellow, yellow. Tube 3's bottom layer is still hidden and only visible when it is the last layer remaining. Tube 4 is full with all yellow. Tube 1 is all red. Tube 2 has yellow at bottom, red above, two empty above. Tube 3 is topped with two blue, one red, and a hidden bottom.",
+    "strategy": "Consolidate red by pouring the red from Tube 2 into Tube 1 (since Tube 1 contains only red and has space). This will help group all reds. Avoid moving blue yet, as its target tube is not free.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n6\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "red",
+        null,
+        null
+      ],
+      [
+        "?",
+        "red",
+        "blue",
+        "blue"
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      1
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n8\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Red from Tube 2 was poured into Tube 1, making Tube 1 four reds. Tube 2 now has two yellows (bottom), two empty. Board now shows two complete tubes: Tube 1 (red), Tube 4 (blue)."
+  },
+  {
+    "step": 13,
+    "observation": "Four tubes, numbered left to right. Tube 1 (443,243): full with red (4 layers). Tube 2 (535,243): yellow (bottom 2 layers), empty (top 2 layers). Tube 3 (627,243): hidden bottom layer, red (second lowest), empty (top 2 layers). Tube 4 (719,243): full with blue (4 layers). Tube 1 and 4 are complete. Tube 3's bottom is still hidden\u2014will be revealed only if red is poured away. Tube 2 can potentially receive more yellow or be used for temporary storage.",
+    "strategy": "Pour the red from Tube 3 into Tube 1 to consolidate all red in Tube 1, which will also reveal the hidden bottom layer in Tube 3. This is a safe path since Tube 1 is all red and still has room.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 443,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n8\nBEST\n\u2014\n?\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        null,
+        null
+      ],
+      [
+        "?",
+        "red",
+        null,
+        null
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ]
+    ],
+    "attempted_pour": null,
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Red from Tube 3 was poured into Tube 1, revealing the bottom yellow in Tube 3. All tubes now contain only one color each."
+  },
+  {
+    "step": 14,
+    "observation": "Four tubes are visible. Tube 1 (443,243): Four reds, full tube. Tube 2 (535,243): Two yellows (bottom), two empty. Tube 3 (627,243): One yellow (bottom), three empty. Tube 4 (719,243): Four blues, full tube. Tubes 1 and 4 each have a single color and are complete, Tube 2 and Tube 3 each have only yellow, with Tube 2 two filled (bottom), Tube 3 one filled (bottom), and the rest empty.",
+    "strategy": null,
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        null,
+        null,
+        null
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ]
+    ],
+    "attempted_pour": null,
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Yellow was previously poured from Tube 2 into Tube 3. The outcome will be checked; presumably it will consolidate yellows."
+  },
+  {
+    "step": 15,
+    "observation": "There are four tubes present and all colors are consolidated: Tube 1 (443,243): red, red, red, red (full, uniform); Tube 2 (535,243): yellow, yellow, empty, empty; Tube 3 (627,243): yellow, empty, empty, empty; Tube 4 (719,243): blue, blue, blue, blue (full, uniform). All tubes now contain only one color per tube, and two tubes (2 and 3) have all yellows split between them.",
+    "strategy": "Pour the yellow from Tube 2 into Tube 3 to consolidate all yellow into one tube, ensuring all tubes have a single color and solving the puzzle.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 535,
+          "y": 243
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 627,
+          "y": 243
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        "yellow",
+        "yellow",
+        null,
+        null
+      ],
+      [
+        "yellow",
+        null,
+        null,
+        null
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      3
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": true,
+    "outcome": "Yellow was successfully poured from Tube 2 into Tube 3. Both yellow tubes are now consolidated into one."
+  },
+  {
+    "step": 16,
+    "observation": "There are four tubes. Tube 1 (443,243): full with red (4 layers). Tube 2 (535,243): empty. Tube 3 (627,243): full with yellow (4 layers). Tube 4 (719,243): full with blue (4 layers). All colors are perfectly consolidated into single-color tubes. No obvious further moves; it appears the level is solved.",
+    "strategy": null,
+    "actions": [],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "board": null,
+    "needs_image": false,
+    "water_board": [
+      [
+        "red",
+        "red",
+        "red",
+        "red"
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "yellow",
+        "yellow",
+        "yellow",
+        "yellow"
+      ],
+      [
+        "blue",
+        "blue",
+        "blue",
+        "blue"
+      ]
+    ],
+    "attempted_pour": [
+      2,
+      3
+    ],
+    "after_board": null,
+    "after_text": "\u2190 All games\nWater Sort\nLEVEL\n1\nMOVES\n9\nBEST\n\u2014\nUNDO\nRESTART\n\ud83d\udd0a\nMute\n\ud83c\udfe0\nHome\n\ud83c\udf10\nEnglish\nMade by @mashukui \u00b7 More games \u00b7 GitHub \u00b7 SaveOne \u2014 free online video downloader",
+    "pixels_changed": false
+  }
+]

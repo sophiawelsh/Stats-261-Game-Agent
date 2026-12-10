@@ -1,0 +1,6 @@
+session_id,url,status,engagement,functionality,willingness_to_continue,total,confidence,steps,gameplay_model,evaluation_model,images_sent,api_calls,input_tokens,output_tokens,cached_tokens,estimated_cost_usd
+4139a69dc5ad,https://mashukui.github.io/web-games/water-sort/,rated,7,9,8,24,high,33,gpt-4.1,gpt-4.1,33,34,143314,13051,0,0.39103600000000005
+1fb00667f6aa,https://mashukui.github.io/web-games/water-sort/,rated,5,7,4,16,high,40,gpt-4.1,gpt-4.1,40,41,168831,14882,0,0.4567179999999999
+9128a4708f41,https://mashukui.github.io/web-games/water-sort/,rated,7,8,7,22,high,31,gpt-4.1,gpt-4.1,31,32,137596,13124,0,0.3801839999999999
+c2f6c66d35c0,https://mashukui.github.io/web-games/water-sort/,rated,8,9,7,24,high,24,gpt-4.1,gpt-4.1,24,25,97251,8639,0,0.263614
+bf1e2cb49b08,https://mashukui.github.io/web-games/water-sort/,rated,7,9,8,24,high,15,gpt-4.1,gpt-4.1,15,16,59615,5469,0,0.16298200000000002

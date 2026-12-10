@@ -1,0 +1,6 @@
+session_id,url,status,engagement,functionality,willingness_to_continue,total,confidence,steps,gameplay_model,evaluation_model,images_sent,api_calls,input_tokens,output_tokens,cached_tokens,estimated_cost_usd
+c2275d4019f4,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,7,5,4,16,high,40,gpt-4.1,gpt-4.1,40,41,174071,14893,0,0.4672859999999999
+81562db82d5c,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,6,8,5,19,high,10,gpt-4.1,gpt-4.1,10,11,38707,3935,0,0.108894
+d8841d6cf23c,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,7,9,8,24,high,17,gpt-4.1,gpt-4.1,17,18,69271,6570,0,0.19110200000000002
+d0825c4a60a3,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,7,9,8,24,high,16,gpt-4.1,gpt-4.1,16,17,65647,5916,0,0.178622
+8cf737c79a52,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,7,9,6,22,high,20,gpt-4.1,gpt-4.1,20,21,83829,7507,0,0.22771400000000006

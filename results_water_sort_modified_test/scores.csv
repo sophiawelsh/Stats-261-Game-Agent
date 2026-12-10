@@ -1,0 +1,2 @@
+session_id,url,status,engagement,functionality,willingness_to_continue,total,confidence,steps,gameplay_model,evaluation_model,images_sent,api_calls,input_tokens,output_tokens,cached_tokens,estimated_cost_usd
+29bc3ead78c7,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,rated,7,9,8,24,high,39,gpt-4.1,gpt-4.1,39,40,169015,14073,0,0.450614
