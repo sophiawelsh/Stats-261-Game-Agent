@@ -1,0 +1,1241 @@
+[
+  {
+    "step": 1,
+    "observation": "The game Gem Match is visible with a grid of various colored and shaped gems. The top display shows SCORE 0, MOVES 20, BEST 0. The objective is to swap adjacent gems to line up three or more to trigger cascades.",
+    "strategy": "Identify a potential swap of adjacent gems to create a line of three or more identical gems. Prioritize moves that create cascades or clear more gems.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 520,
+          "y": 160
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 560,
+          "y": 160
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n0\nMOVES\n20\nBEST\n0\n\nSwap adjacent gems to match three or more.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n0\nMOVES\n20\nBEST\n0\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 2,
+    "observation": "The game board shows various colored gems arranged in an 8x7 grid. The last attempted swap at coordinates near (520,160) and (560,160) did not create a match and the message 'No match \u2014 try another swap.' is visible. There are multiple opportunities to form sets of three or more gems by swapping adjacent gems, particularly in the middle-right area where yellow and blue gems are close. Score remains 0 with 20 moves left.",
+    "strategy": "Try a swap that aligns three or more gems horizontally or vertically, prioritizing moves that might trigger cascades. A promising swap is in the middle-right, swapping a yellow to line it up with two others or swapping blue gems to create a vertical match.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 600,
+          "y": 240
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 600,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n0\nMOVES\n20\nBEST\n0\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNice! Cascades scored points.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 3,
+    "observation": "Score is 30, moves left 19, best score 30. The board has various gems arranged in an 8x7 grid with visible gem shapes and colors. A successful cascade increased the score on last move. Several potential matches are visible, especially with yellow and blue gems near the center-right.",
+    "strategy": "Look for another adjacent swap that aligns three or more identical gems horizontally or vertically. Prioritize moves that could create cascades for higher scoring. Target areas where two gems of the same type are already adjacent with a third gem nearby.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 580,
+          "y": 240
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 620,
+          "y": 240
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNice! Cascades scored points.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 4,
+    "observation": "Current score is 30 and moves left are 19. The board shows an 8x7 grid of various colored and shaped gems. The last swap attempt at coordinates (580, 240) and (620, 240) yielded no match. A promising swap is between the blue gem at (540, 160) and the yellow gem at (580, 160), which could create a vertical or horizontal match of three or more gems in the upper-middle board area.",
+    "strategy": "Attempt swapping the blue gem at (540, 160) with the yellow gem at (580, 160) to form a match of three or more similar gems, aiming for cascades and score increase.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 540,
+          "y": 160
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 580,
+          "y": 160
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": "The last attempted swap between the blue gem at (540,160) and yellow gem at (580,160) did not create a match and the message 'No match \u2014 try another swap.' appeared. The score and moves remained unchanged at 30 and 19 respectively."
+  },
+  {
+    "step": 5,
+    "observation": "Score is 30, moves left 19, best score 30. The board is an 8x7 grid with various colored gems. Previous swap at (540,160) and (580,160) resulted in no match. A visible promising swap is between the orange gem at approximately (640, 280) and the yellow gem at approximately (680, 280) that could form a horizontal match of three or more gems near the bottom-right area.",
+    "strategy": "Try swapping the orange gem at (640, 280) with the yellow gem at (680, 280) to form a horizontal match of three or more gems and potentially trigger cascades for a higher score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 640,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 680,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 6,
+    "observation": "Current board is an 8x7 grid with visible gems in different colors and shapes. The top bar shows SCORE 30, MOVES 19, BEST 30. The last swap attempts around the right side bottom row did not yield matches. Notable cluster of green diamond-shaped gems near center-left (4th and 5th rows, 2nd and 3rd columns) suggests a potential vertical or horizontal swap to form a match of three or more.",
+    "strategy": "Attempt a swap between the green diamond at approximate coordinates (440, 240) and the adjacent gem at (480, 240) to form a vertical or horizontal match of three or more green diamond gems. This aims to increase the score and possibly trigger cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 440,
+          "y": 240
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 480,
+          "y": 240
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 7,
+    "observation": "Current board is an 8x7 grid with colorful gems. Score is 30, moves left 19, best score 30. The last swap attempts did not yield matches. Visible potential match: swapping the blue gem at (520, 200) with the blue gem at (560, 160) could align three or more blues vertically near the upper-right area.",
+    "strategy": "Try swapping the blue gem at (520, 200) with the blue gem at (560, 160) in the upper-right quadrant to form at least a three-gem match, aiming for cascades to increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 520,
+          "y": 200
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 560,
+          "y": 160
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 8,
+    "observation": "The board is an 8x7 grid with multiple gem colors and shapes. The score is 30, moves left 19, best score 30. Previous several swaps to match three or more gems have failed, especially attempts on the upper-right and bottom-right areas. A highlighted orange gem near coordinates (600,160) is visible. No immediate three-gem matches appear obvious visually from current data.",
+    "strategy": "Try swapping adjacent gems involving the highlighted orange gem (around 600,160) with its left or right neighbor to confirm if any unnoticed match can form, as all other reasoning about matches so far failed. This tests if the highlight is a hint or cursor on a potential match.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 600,
+          "y": 160
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 640,
+          "y": 160
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 9,
+    "observation": "The screenshot shows the game board of Gem Match with an 8x7 grid of various colored gems. The score is 30, moves remaining are 19, and the best score is 30. The gem with a white outline is a green diamond near the top-right of the board at approximately (680, 160). No immediate match of three or more gems is obvious visually. Previous attempts to swap adjacent gems around other areas have not succeeded in forming matches.",
+    "strategy": "Try swapping the outlined green diamond gem at (680, 160) with its adjacent gem to the left at (640, 160) to check if this creates a match, because it is currently highlighted and might be a hint for a possible match.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 680,
+          "y": 160
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 640,
+          "y": 160
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 10,
+    "observation": "The game board shows no matched swaps made so far. Score remains 30, moves left 19, best score 30. The green diamond gem outlined at (680,160) swapped with the gem at (640,160) yielded 'No match'. Gems near middle top-right include some blue, yellow, red, and orange shapes with no immediate obvious matches after previous attempts. The board dimensions and gem distribution remain the same.",
+    "strategy": "Try swapping a red round gem at (600, 200) with its left neighbor at (560, 200) to check for possible new horizontal matches of red gems given the cluster near the center-right. Since the highlighted attempts did not yield results, this explores a possible overlooked match opportunity around middle-right.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 600,
+          "y": 200
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 560,
+          "y": 200
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 11,
+    "observation": "The board is an 8x7 grid of colorful gems. The top bar shows SCORE 30, MOVES 19, BEST 30. Recent swaps near right middle and top right areas did not produce matches. The cluster of red round gems at 6th row, 4th and 5th columns from the left looks promising for a horizontal match if swapped correctly.",
+    "strategy": "Try swapping the red gem at approximately (320, 360) with the adjacent gem to its right at (360, 360) to form a horizontal match of three or more red gems, where recent attempts have not focused. This aims to break the no-match streak and trigger cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 360,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 12,
+    "observation": "After swapping the red gem at (320, 360) with the gem at (360, 360), no match was made as the score and moves remain unchanged at 30 and 19 respectively. The board still shows various colorful gems with no immediate match formed by this swap.",
+    "strategy": "Since the horizontal red gem swap at (320, 360) and (360, 360) didn\u2019t yield a match, try checking vertically adjacent swaps where a vertical match of three or more gems might still be possible. Specifically, try swapping the red gem at (320, 320) with the green gem directly above it at (320, 280) to explore a different column for a vertical line of reds or possibly other colors.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 13,
+    "observation": "The current board shows an 8x7 grid with various colored gems: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The red circle gem at around (280, 320) is outlined indicating it is selected. Nearby there are two other red circle gems vertically aligned at (280, 280) and (280, 360), suggesting a possible vertical match if arranged correctly. Score remains 30 with 19 moves left. No immediate horizontal matches are obvious but a vertical swap might create a match.",
+    "strategy": "Attempt a vertical swap by clicking the red circle gem currently selected at (280, 320) and swapping it with the gem directly above at (280, 280). This should form a vertical line of three red diamonds resulting in a match and increase score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 14,
+    "observation": "The red circle gem at (280, 320) is selected and was swapped with the gem above at (280, 280) but the score and moves remained the same at 30 and 19 respectively, indicating no match was made. The board still shows a varied collection of colorful gems without an immediate visible match formed by this swap.",
+    "strategy": "Try finding a horizontal match by focusing on the bottom rows. Swap the orange rectangle gem at (400, 400) with the blue octagon gem at (440, 400) to check for a possible horizontal line of three or more gems.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 400,
+          "y": 400
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 440,
+          "y": 400
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 15,
+    "observation": "Visible board shows an 8x7 grid of colorful gems. Near the bottom-center, orange rectangle gems and green diamond gems are clustered. Specifically, three orange rectangle gems are adjacent at positions (400, 360), (440, 360), and (440, 400). Swapping the orange gem at (440, 400) with the green diamond to its left at (400, 400) may create a horizontal line of three orange gems on row 6 for a match.",
+    "strategy": "Swap the orange gem at (440, 400) with the green diamond gem at (400, 400) to form a horizontal match of three orange rectangle gems, aiming to increase score and trigger cascades in the bottom rows.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 440,
+          "y": 400
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 400,
+          "y": 400
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 16,
+    "observation": "After swapping the orange gem at (440, 400) with the green diamond at (400, 400), no match was formed as the score and moves remain at 30 and 19. The visible board still shows the colorful gems scattered without an immediate three-gem line formed. The lower center and right side of the board contain blue, orange, red, yellow, green, and purple gems with no obvious current match.",
+    "strategy": "Try swapping the red round gem at (320, 320) with the blue gem to its right at (360, 320) to check if this can form a horizontal or vertical match of three or more gems, aiming to break the no match streak and increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 360,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 17,
+    "observation": "The board is an 8x7 grid of colorful gems including red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. Scanning visually for possible matches, the bottom left corner shows a row of two blue octagons at (80, 400) and (120, 400) with the potential to make three if swapped correctly. Near the center right, orange rectangles are clustered but previous attempts to form horizontal lines haven't worked. The current score is 30 with 19 moves remaining. No immediate three-in-a-row match is visible from previously tried swaps. The board layout suggests exploring the bottom-left region for a potential match.",
+    "strategy": "Attempt to swap the blue octagon gem at (120, 400) with the adjacent green diamond gem at (120, 360) just above it to attempt forming a vertical line of three blue octagons, aiming to trigger a match and increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 400
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 18,
+    "observation": "The board is an 8x7 grid containing various colored gems: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The score is 30 and moves left are 19. Previous attempts to swap gems near the middle and bottom-right did not yield matches, as confirmed by the message 'No match \u2014 try another swap.' The bottom-left region shows two blue octagons vertically aligned at (120, 360) and (120, 400), with a green diamond gem at (120, 320) above them. There is potential for a vertical match if the gem at (120, 320) can be swapped appropriately.",
+    "strategy": "Attempt a vertical swap of the gem at (120, 320) with the gem at (120, 360) to form a vertical line of three blue octagons if the gem at (120, 320) is blue or to try other adjacent swaps around this region to form a match, focusing on utilizing the vertical alignment of gems in the bottom-left to trigger a match and increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 19,
+    "observation": "The board is an 8x7 grid with various gems: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. Top rows have some blue and orange gems clustered but no immediate matches. Bottom left corner shows two vertically stacked blue octagons at (120, 360) and (120, 400) and a green diamond at (120, 320). The score is 30 and moves left are 19 with the message 'No match \u2014 try another swap.'",
+    "strategy": "Try swapping the purple triangle at (560, 360) with the orange rectangle at (520, 360) to check if this creates a horizontal or vertical match, as this area has multiple orange rectangles and potential for matches.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 560,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 520,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 20,
+    "observation": "The current gem board is an 8x7 grid displaying different colored shapes: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The score remains 30 with 19 moves left and the message 'No match \u2014 try another swap.' In the top rows, near the coordinates (400, 80) and (440, 80), there are two adjacent orange rectangle gems with a purple triangle nearby. On the right side around (520, 120) to (560, 120), orange rectangles and purple triangles cluster. Swapping the orange rectangle at (520, 120) with the purple triangle at (560, 120) might form a horizontal or vertical match.",
+    "strategy": "Attempt swapping the orange rectangle at (520, 120) with the purple triangle at (560, 120) to see if it forms a match and triggers cascades, focusing on this densely clustered right upper area for potential matches.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 520,
+          "y": 120
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 560,
+          "y": 120
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 21,
+    "observation": "The board remains an 8x7 grid of colorful gems with no successful match formed after the last swap of an orange rectangle and purple triangle at the top right area. The score remains at 30 and moves at 19. A possible match can be seen by swapping the blue octagon gem at (160, 320) with the yellow hexagon gem at (160, 360) which might form a vertical or horizontal match in the center-left portion of the board.",
+    "strategy": "Try swapping the blue octagon gem at (160, 320) with the yellow hexagon gem at (160, 360) to attempt forming a line of three or more and increase the score, focusing on the central area where blue and yellow gems cluster.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 22,
+    "observation": "No successful match formed; score remains 30 with 19 moves left. The message 'No match \u2014 try another swap.' is shown. Center-left board area near (160,320) and (160,360) has a blue octagon adjacent to a yellow hexagon. Other swap attempts around the board recently also failed to form matches.",
+    "strategy": "Since swapping the blue octagon at (160, 320) and the yellow hexagon at (160, 360) produced no match, try checking for other matches in the grid. Focus on nearby gems to the last attempt, such as swapping the green diamond gem at (200, 360) with the blue octagon at (160, 360), which might align blue octagons or another color for a match.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 200,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 23,
+    "observation": "The board shows an 8x7 grid filled with colorful gem shapes: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The score is 30, moves left are 19, and the message indicates no match occurred with previous swaps. There is a cluster of blue octagons near the center-left area at (120, 320) and (160, 320, 360). The green diamond near (200, 360) is adjacent to blue octagon at (160, 360).",
+    "strategy": "Swap the green diamond gem at (200, 360) with the blue octagon at (160, 360) to attempt aligning three or more similar gems, especially blue octagons, as this area shows proximity of such gems and may trigger a match and cascades to increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 200,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 24,
+    "observation": "The board is an 8x7 grid of colored gems with no immediate matches after many attempts. The score is 30, moves left 19. The green diamond at (200, 360) is adjacent to blue octagon at (160, 360), but swapping them failed to produce a match. The last message remains 'No match \u2014 try another swap.'",
+    "strategy": "Focus on the upper left cluster, try swapping the red circle at (80, 320) with the yellow hexagon at (120, 320) to attempt a vertical or horizontal match among red or yellow gems.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 80,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 25,
+    "observation": "The gem board is an 8x7 grid showing various colored gems. The current score is 30 with 19 moves remaining. Previous swaps around the center and upper board resulted in no matches. The top-right has some orange rectangle and purple triangle gems, but attempts there didn't succeed. A potential match opportunity appears by swapping the yellow hexagon at (280, 280) with the adjacent orange rectangle at (280, 320) to align three orange rectangles vertically or horizontally.",
+    "strategy": "Try swapping the yellow hexagon at approximately (280, 280) with the orange rectangle at (280, 320) to attempt forming a vertical or horizontal line of three orange rectangle gems and trigger a score increase and cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 26,
+    "observation": "The current board shows a well-colored 8x7 gem grid with various shapes and colors. The score is 30, moves left are 19, and no matches have been made since the last cascade. A promising move is swapping the orange rectangle gem at (320, 280) with the purple triangle gem at (320, 320), potentially aligning three orange rectangles horizontally around the middle right area.",
+    "strategy": "Try swapping the orange rectangle at (320, 280) with the purple triangle at (320, 320) to potentially form a horizontal line of three orange rectangles, triggering a match and increasing score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 27,
+    "observation": "The game board is an 8x7 grid of colorful gems with a current score of 30 and 19 moves left. Previous swaps around the middle and right sides of the board have all failed to create matches. The message 'No match \u2014 try another swap.' is displayed. At the top middle-left, there is a cluster of yellow hexagons and red circles that might be potential candidates for swaps.",
+    "strategy": "Try swapping the red circle at (120, 120) with the adjacent yellow hexagon at (160, 120) to attempt a horizontal or vertical match of either red circles or yellow hexagons. This area shows close alignment of these two gems and may form a match to increase score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 120
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 120
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 28,
+    "observation": "The board is an 8x7 grid of colorful gems, with a score of 30 and 19 moves left. The message indicates no current match from last swaps. There is a visible cluster of green diamonds near the bottom left and center which might be leveraged. There are repeated failed swaps, so a different area should be tried.",
+    "strategy": "Try swapping the green diamond at (80, 360) with the adjacent blue octagon at (120, 360). This swap might align three green diamonds or trigger cascades from the bottom left area where clusters appear.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 80,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 120,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 29,
+    "observation": "Score remains 30, moves left 19, no match from last swap of green diamond and blue octagon on bottom left. The board is an 8x7 grid of colorful distinct gem shapes: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, purple triangles. Recent attempts to match around the middle and right have failed. Possible matches may exist near the bottom right where orange rectangles and blue octagons cluster, especially swapping adjacent (400, 360) blue octagon with (440, 360) orange rectangle could align three orange rectangles or blue octagons.",
+    "strategy": "Attempt swapping the blue octagon at (400, 360) with the adjacent orange rectangle at (440, 360) near the bottom right to try to form a line of three identical gems and trigger a match. This area has good gem density and may yield new cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 400,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 440,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 30,
+    "observation": "The game board is an 8x7 grid with colorful distinct gems including red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The score is 30, moves remaining are 19, and no match occurred from the last swap of the blue octagon and orange rectangle near the bottom-right. There are red circle gems clustered near the middle left where a swap might form a match.",
+    "strategy": "Try swapping the red circle at (160, 280) with the adjacent orange rectangle at (160, 320) to attempt a vertical or horizontal match of red circles or orange rectangles around the middle left area, which could yield a match and trigger cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 31,
+    "observation": "The board shows an 8x7 grid of colorful gems with score 30 and 19 moves left. The highlighted gem is a blue octagon at position (200, 280). The previous attempt to swap adjacent red circle at (160, 280) with orange rectangle at (160, 320) failed to create any matches. The red circles and orange rectangles at the middle-left area do not currently form a match with that swap.",
+    "strategy": "Try swapping the blue octagon at (200, 280) with the red circle at (240, 280), which is adjacent horizontally. This might align three blue octagons or red circles on the row and trigger a match to increase the score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 200,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 32,
+    "observation": "The board is an 8x7 grid of colorful gems including red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. Score is 30, moves left 19, and the last attempted swap between blue octagon (200,280) and red circle (240,280) produced no match. The board visually shows a possible horizontal match opportunity with blue octagons: swapping the blue octagon at (240, 280) with the adjacent orange rectangle at (240, 320) might form three blue octagons in a row.",
+    "strategy": "Attempt swapping the blue octagon at (240, 280) with the orange rectangle just below it at (240, 320) to try to form a horizontal or vertical match of blue octagons. This move could create a match and increase score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 320
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 33,
+    "observation": "The game interface shows a grid of colorful gems in an 8x7 layout. The score is 30, with 19 moves remaining. The last attempted swaps around the middle of the board, including swapping a blue octagon at (240,280) with the adjacent orange rectangle below at (240,320), produced no match. The visible board has potential matches, for example, swapping adjacent orange rectangles or blue octagons near the right side of the board may yield a match.",
+    "strategy": "Attempt a swap between the orange rectangle at (280, 320) and the adjacent blue octagon at (280, 360) to try and form a vertical or horizontal match of three or more identical gems in the right-center area. This area shows good gem grouping that might cascade.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 34,
+    "observation": "Score 30, moves left 19. The visible board shows multiple colorful gems in an 8x7 grid, with a highlighted blue octagon near the center-left (coordinates around 160, 320). Previous swaps around middle and bottom right failed to yield matches. There is a visible cluster of orange rectangles and blue octagons near the center-right area which might provide match opportunities.",
+    "strategy": "Try swapping the highlighted blue octagon at (160,320) with the adjacent orange rectangle at (160,360) to form a vertical or horizontal line of three or more identical gems, targeting the cluster on the right-center part of the board for a possible match and cascade.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 160,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 35,
+    "observation": "After trying swapping the blue octagon at (160,320) with the adjacent orange rectangle at (160,360), no match occurred and the score remains 30 with 19 moves left. The board still shows colorful distinct gems arranged in an 8x7 grid with several clusters of potential matches, specifically near the middle-right and bottom-right areas where orange rectangles and blue octagons cluster.",
+    "strategy": "Explore swaps around the bottom-right area where there is a cluster of orange rectangles and blue octagons visible. Attempt swapping the blue octagon at (200,360) with the adjacent orange rectangle at (240,360) to try for a match of three or more, targeting a potential horizontal or vertical line.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 200,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": "This swap attempt was previously tried and produced no match, so it is likely to fail again. However, it serves as a reference point to confirm no match is possible in that area."
+  },
+  {
+    "step": 36,
+    "observation": "The board is an 8x7 grid with colorful gems including red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. Score is 30 with 19 moves left. The blue octagon at (200, 280) is currently highlighted. Previous swaps near the middle and right side of the board have failed to produce matches. Near the bottom right, there is a cluster of orange rectangles and blue octagons that may allow swaps for matches. The position (200, 280) blue octagon is adjacent to a red circle at (240, 280).",
+    "strategy": "Try swapping the blue octagon at (200, 280) with the red circle at (240, 280) to see if this move produces a match of three or more identical gems, potentially triggering a cascade and increasing score.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 200,
+          "y": 280
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 37,
+    "observation": "Score remains 30 with 19 moves left. The current board shows no matches formed by recent swaps, including a failed attempt swapping blue octagon at (200,280) and red circle at (240,280). Visible clusters of potential matches are near the bottom-right corner, especially among orange rectangles and blue octagons.",
+    "strategy": "Attempt swapping the blue octagon at (240, 360) with the orange rectangle at (280, 360) to try forming a horizontal or vertical match of three or more gems in the bottom-right cluster, which looks promising for cascades.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 360
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 38,
+    "observation": "The board is an 8x7 grid with various gem shapes and colors: red circles, yellow hexagons, blue octagons, orange rectangles, green diamonds, and purple triangles. The score is 30 with 19 moves left. The last several swaps around the center and bottom-right, especially involving blue octagons and orange rectangles, have failed to create matches. The current highlighted gem is a blue octagon at approximately (280, 320). There is a visible cluster of similar gems (orange rectangles and blue octagons) near the bottom right corner that may offer matching opportunities.",
+    "strategy": "Try swapping the blue octagon at (280, 320) with the adjacent orange rectangle at (280, 280) above it to attempt forming a vertical or horizontal match of three or more identical gems, focusing on the promising cluster in the bottom-right area.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 280,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 39,
+    "observation": "After trying the swap between the blue octagon at (280, 320) and the orange rectangle at (280, 280), no match occurred. The score remains 30 with 19 moves left. The board shows various colorful gems arranged in an 8x7 grid, with no visible match formed from this last swap. Clusters of potential matches remain near the bottom-right, especially among orange rectangles and blue octagons.",
+    "strategy": "Focus attempts around the cluster of orange rectangles and blue octagons in the bottom-right quadrant again, but try a vertical swap between the two orange rectangles at (320, 320) and (320, 360) to potentially align three or more identical gems horizontally or vertically.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 320,
+          "y": 360
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 40,
+    "observation": "All recent swap attempts, including vertical and horizontal swaps near the bottom-right cluster of orange rectangles and blue octagons, have failed to produce a match. Score remains at 30 with 19 moves left. The board is an 8x7 grid with colorful gems arranged in clusters, but no evident immediate 3-match from current swaps. Currently, the blue octagon at (240, 320) is highlighted, and visible close gems include green diamonds around it.",
+    "strategy": "Shift focus from the bottom-right cluster to explore potential matches in nearby clusters. Try swapping a blue octagon at (240, 320) with an adjacent green diamond at (240, 280) to test for possible vertical or horizontal matches.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 320
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "click",
+          "x": 240,
+          "y": 280
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\n\ud83d\udc8e Gem Match\n\nSwap gems, line up three, trigger cascades.\n\nSCORE\n30\nMOVES\n19\nBEST\n30\n\nNo match \u2014 try another swap.\n\nNew Board",
+    "pixels_changed": true
+  }
+]

@@ -1,0 +1,952 @@
+[
+  {
+    "step": 1,
+    "observation": "Game welcome screen with instructions: Timed challenge starting with 3 minutes for level 1, +30 seconds per level. A button says 'Click to start'.",
+    "strategy": "Start the game by clicking the start button to begin the timed challenge and evaluate the first level layout.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 384,
+          "y": 235
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "pixels_changed": true,
+    "outcome": "Clicked the start button, which removed the welcome screen and revealed the initial game board with the first level layout and objects."
+  },
+  {
+    "step": 2,
+    "observation": "After clicking 'Click to start', the game screen now shows the board with a grid layout. There is a black rectangular area with red brick walls and some objects inside, including a brown crate and a white character or robot. The top shows a scoreboard with 'Novoban', and a timer or score display on the right.",
+    "strategy": "Explore the board: try moving the character to push the crate and understand the objective of the level. The target may be to move crates to certain positions or clear paths. Use arrow keys or WASD for movement, testing responsiveness and mechanics.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 3,
+    "observation": "The game board shows a puzzle layout with red brick walls forming a boundary. Inside, there are two brown crates and two marked target spots labeled with green X's. A white character stands near the center between the crates. The timer at the top shows 3:00 remaining. The objective appears to be pushing crates onto the target spots.",
+    "strategy": "Push the crates onto the green target spots. Start by moving the character left to push the lower crate left onto the target, then move up and push the upper crate right onto the other target. This should complete the puzzle quickly and advance to the next level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 4,
+    "observation": "The board shows the character is one tile right of the lower brown crate inside the red brick boundary. Two green X targets are above the crates. The timer counts down from 2:56. The puzzle is to push crates onto these targets.",
+    "strategy": "Push the lower crate left onto the lower target by moving left. Then move up above the upper crate and push it right onto the upper target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 5,
+    "observation": "The game board shows a white character positioned left of the lower brown crate inside red brick walls. The timer shows 2:53 remaining. There are two green X targets above the crates. The goal is to push crates onto these targets.",
+    "strategy": "Push the lower crate to the left one tile onto the green target by moving left. This should place the crate on the target and prepare to complete the next step with the upper crate.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 6,
+    "observation": "The player character is directly left of the lower crate, which rests on a green target spot. The upper crate is still to the right of the upper green target spot. The timer shows 2:50 left.",
+    "strategy": "Move the player character up, then right to stand left of the upper crate. Push the upper crate right onto the upper green target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 7,
+    "observation": "The white character is just above the lower crate and to the right of the upper crate inside the red brick boundary. The timer shows 2:46 remaining. The objective remains to push both crates onto the green X target spots. The lower crate sits on the lower target, the upper crate is above its target.",
+    "strategy": "Move the character right to stand left of the upper crate, then push the upper crate right onto the upper green target spot to complete the puzzle.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 8,
+    "observation": "The white character stands left of the upper crate, which is aligned with the upper target spot. The lower crate is already on the lower target spot. The red brick boundary encloses the puzzle. The timer shows 2:42 remaining.",
+    "strategy": "Push the upper crate right onto the upper green target spot to complete the level and gain additional time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 9,
+    "observation": "The white character stands just right of the upper crate, and the timer shows 2:39 left. Both crates are adjacent to their green target spots inside red brick walls.",
+    "strategy": "Push the upper crate right onto the upper green target spot to complete level 1 and gain the additional 30 seconds for the next level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "The player successfully pushed the upper crate right onto its target spot, finishing the puzzle for level 1."
+  },
+  {
+    "step": 10,
+    "observation": "The player character pushed the upper crate right onto the upper green target spot. Both crates rest on green targets inside red brick walls. The timer shows 2:35 remaining. This should complete level 1 and add 30 seconds for level 2.",
+    "strategy": "Confirm level completion and wait for the next level to load so we can assess its layout and start planning moves accordingly.",
+    "actions": [
+      {
+        "action": {
+          "type": "wait",
+          "seconds": 2
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 11,
+    "observation": "Level 2 has started. The player character is below two crates, which are above their respective green target spots within red brick walls. The timer shows 2:28 left.",
+    "strategy": "Move the player character up to stand left of the two crates. Then push the bottom crate down onto the lower green target, followed by pushing the top crate down onto the upper green target to complete level 2 efficiently.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "Moved up once to advance towards pushing crates in level 2, timer at 2:28."
+  },
+  {
+    "step": 12,
+    "observation": "The player character is just above the lower crate and to the right of the upper crate inside red brick walls. The timer shows 2:22 remaining. Both crates are above their respective green target spots. The goal is to push the lower crate down onto the lower green target, then push the upper crate down onto the upper green target to complete level 2.",
+    "strategy": "Move the player character down to stand above the lower crate to push it down onto its green target. Then move up to reposition above the upper crate and push it down onto the upper green target spot. This will complete level 2 and add 30 seconds to the timer.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 13,
+    "observation": "The player character stands to the right of the top crate and above the lower crate inside red brick walls. The timer shows 2:18 left. Both crates are just above their green targets, which are vertically aligned in the center column.",
+    "strategy": "Push the lower crate down onto the lower green target by moving down once and pushing down. Then move back up and push the upper crate down onto the upper green target to complete level 2 and gain the additional 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 14,
+    "observation": "The player character is positioned just to the right of the lower crate, with both crates still above their target green spots inside the red brick walls. The timer shows 2:14 remaining. The goal is to push the lower crate down onto the lower green target, then push the upper crate down onto the upper green target to complete level 2.",
+    "strategy": "Push the lower crate down onto its green target by moving down and pushing down. Then move up to above the upper crate, push it down onto the upper green target spot to complete level 2 and gain additional 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 15,
+    "observation": "The player character is positioned to the right of the lower crate in the level 2 puzzle with 2:09 left on the clock. Both crates remain above their respective target spots but not yet pushed into place.",
+    "strategy": "Push the lower crate down onto its green target spot by moving right into position, then push down. Afterwards, reposition above the upper crate and push it down onto its green target to complete level 2 and gain 30 additional seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 16,
+    "observation": "The player character is positioned to the right of the lower crate in the level 2 puzzle. Both crates are above their respective green target spots inside red brick walls. The timer shows about 2:06 left.",
+    "strategy": "Push the lower crate down onto the green target by moving left onto the crate and pushing down. Then reposition above the upper crate and push it down onto its green target to complete level 2 and gain the additional 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "The player pushed down the lower crate and then moved left and down, positioning near the lower crate. The crates remain above their green targets but not yet fully on the target spots, with the timer at 2:06 left."
+  },
+  {
+    "step": 17,
+    "observation": "The player character stands below the two crates with green target spots above the crates inside red brick walls. The timer shows 2:01 remaining. The lower crate can be pushed down into the bottom target spot, then the player can move up and push the upper crate down to complete the level.",
+    "strategy": "Push the lower crate down onto the bottom green target by moving up to the crate and pushing up. Then reposition above the upper crate and push it down onto its green target. Completing both pushes should complete level 2 and add 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "After the last actions, the player is positioned below the crates with about 2:01 left on the timer. Crates still need to be moved onto their green targets to complete level 2."
+  },
+  {
+    "step": 18,
+    "observation": "The player character is just below the lower crate inside the red brick walls. The timer shows 1:57 left. The two crates need to be pushed onto their respective green target spots, the lower crate onto the bottom target and the upper crate onto the upper target, to complete level 2 and extend the timer.",
+    "strategy": "Push the lower crate down onto the lower green target by moving up and pushing up. Then move back above the upper crate and push it down onto the upper green target to finish the level and get 30 more seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 19,
+    "observation": "The player character is directly below the lower crate inside the red brick walls. Two crates are near their respective green target spots but not fully placed. Timer shows about 1:51 left. The player needs to push the lower crate downward onto the lower green target, then move up and push the upper crate downward onto the upper green target to complete level 2 and gain an additional 30 seconds.",
+    "strategy": "Push the lower crate down onto the bottom green target by moving up and pushing up. Then quickly reposition above the upper crate and push it down onto the top green target to complete level 2 and add 30 more seconds to the timer.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 20,
+    "observation": "The player character stands between two crates and two green target spots inside the red brick walls. Time left is about 1:47. Both crates need to be pushed onto the green targets to complete level 2 and gain additional time.",
+    "strategy": "Push the upper crate left onto the upper green target by moving left and pushing left. Then move down and push the lower crate left onto the lower green target to finish level 2 and gain 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "After pushing the two crates partially left, the player is positioned between the crates inside red brick walls with about 1:47 left on the timer. Both crates still need to be pushed onto their green target spots."
+  },
+  {
+    "step": 21,
+    "observation": "Player character is between two crates within red brick walls. Two green target spots are to the right of the crates. Timer reads 1:43. Both crates need to be pushed rightwards onto their corresponding green targets to complete level 2 and add 30 seconds.",
+    "strategy": "Push the upper crate right onto its green target by moving right and pushing right. Then move down, reposition below the lower crate, and push it right onto its green target to finish level 2 and gain additional time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 22,
+    "observation": "The player is positioned between two crates (brown boxes) and two green target spots inside red brick walls. The timer shows 1:38 remaining. Both crates still need to be pushed rightwards onto the green target spots to complete level 2 and gain additional time.",
+    "strategy": "Push the upper crate right onto the upper green target by moving right and pushing right. Then move down, reposition below the lower crate, and push it right onto its green target to finish level 2 and gain 30 more seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 23,
+    "observation": "Player is between two crates inside red brick walls with two green target spots aligned vertically to the right. Timer shows 1:35 left. Both crates need to be pushed right onto the green targets to complete level 2 and gain 30 additional seconds.",
+    "strategy": "Push the upper crate right onto the upper green target spot by moving right and pressing right to push. Then move down to reposition below the lower crate and push it right onto the lower green target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 24,
+    "observation": "Player is to the right of two crates inside red brick walls. Two green target spots are directly to the right of the crates. Timer shows about 1:30 left. The upper crate is aligned horizontally with its green target spot; the lower crate is one space left of its green target spot.",
+    "strategy": "Push the upper crate right onto the upper green target spot by moving right and pushing right. Then move downwards, reposition below the lower crate, and push it right onto the lower green target to complete level 2 and gain 30 additional seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 25,
+    "observation": "The player character is positioned just right of two crates inside red brick walls. The upper crate is aligned horizontally with its green target spot. The lower crate is one space left of its green target. Timer shows 1:27 left.",
+    "strategy": "Push the lower crate one space right onto its green target spot by moving down, then right and pushing right. This will complete level 2 and add 30 seconds to the timer.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 26,
+    "observation": "Player is to the right of two crates inside red brick walls. The upper crate is on its green target spot. The lower crate is one space left of its green target. Timer reads 1:23.",
+    "strategy": "Move down then push the lower crate right onto its green target spot to complete level 2 and gain 30 seconds.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "Moved player down one space; player is now just below the lower crate, ready to push it right onto its target."
+  },
+  {
+    "step": 27,
+    "observation": "Player is to the right of two crates inside red brick walls. The upper crate is on its green target. The lower crate is one space left of its green target. Timer shows 1:20. The player needs to push the lower crate right onto its target to complete level 2 and gain additional time.",
+    "strategy": "Move left to position behind the lower crate, then push it right onto its green target spot to complete level 2, adding 30 more seconds to the timer.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 28,
+    "observation": "The player character is currently positioned to the left of the lower crate, ready to push it right. The upper crate is already on its target. There are two crates and two green target spots inside red brick walls. The timer shows 1:15 left.",
+    "strategy": "Push the lower crate right onto its green target to complete level 2. This will add 30 seconds to the timer and unlock level 3.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "Pushed lower crate right onto its green target, positioning both crates correctly and likely completing level 2 with about 1:11 left on the timer."
+  },
+  {
+    "step": 29,
+    "observation": "Player has just pushed the lower crate right onto its green target spot. Both crates are now on their respective green targets inside red brick walls. Timer shows about 1:11 left.",
+    "strategy": "This push likely completes level 2 successfully. I will wait briefly to verify the level completion and the timer adding 30 more seconds, then prepare to start level 3.",
+    "actions": [
+      {
+        "action": {
+          "type": "wait",
+          "seconds": 1
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 30,
+    "observation": "Timer decreased to 1:06, the two crates remain on their green target spots inside red brick walls, and the player is positioned right of the lower crate in a new puzzle layout. This indicates level 3 has started with an added 30 seconds as expected.",
+    "strategy": "Explore the new level by moving the player to assess crate positions and plan pushes to get all crates onto their green target spots before time runs out. Identify obstacles and paths in the brick wall maze.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 31,
+    "observation": "The player is facing two crates inside a small red brick walled maze. Two crates need to be pushed onto two green target spots to complete level 3. The timer shows 1:02 left. The player is currently positioned just to the right of the lower crate, and the upper crate is just below the top target spots.",
+    "strategy": "Move the player left to position behind the lower crate so it can be pushed upwards, clear a path to push crates onto their targets step by step. Prioritize positioning both crates onto the green target spots while managing the timer.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 32,
+    "observation": "Player is positioned below the lower crate inside a red brick maze with two crates and two green target spots displayed above. Timer shows 0:58 remaining. The upper and lower crates need to be pushed onto the green targets located to the upper right inside the maze.",
+    "strategy": "Push the lower crate upwards onto its nearest green target above it first. Then reposition to push the upper crate right onto its green target. Proceed stepwise to avoid getting crates stuck or blocked by walls.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 33,
+    "observation": "Player is positioned just below the lower crate inside the red brick maze. Two crates remain: lower crate below two green target spots, upper crate to the left of the top target spot. Timer shows 0:55 left.",
+    "strategy": "Push the lower crate upwards once more to place it on the closest green target spot, then move to reposition the upper crate toward its green target on the right side. This approach keeps crates mobile and avoids pushing them into corners.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 34,
+    "observation": "Player (white star) is positioned between two crates inside a red brick walled maze. Two green target spots are visible on the top right. Timer shows 0:51 remaining.",
+    "strategy": "Push the lower crate to the right onto the bottom green target spot, then move up to position for pushing the upper crate right onto the top green target spot to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 35,
+    "observation": "Player is positioned just right of the lower crate in a maze of red brick walls with two crates and two green target spots above. Timer shows 0:48 remaining.",
+    "strategy": "Push the upper crate right onto the top green target spot to place it correctly. Then reposition to push the lower crate up or right onto the bottom green target spot to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 36,
+    "observation": "Player is positioned right of the lower crate inside a red brick maze with two crates and two green target spots above. Timer shows 0:44 remaining. The upper crate is adjacent to an empty space on its right, and the lower crate is just left of the player.",
+    "strategy": "Push the lower crate upwards onto its green target first. Then reposition to push the upper crate right onto its green target to complete the level efficiently within the remaining time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 37,
+    "observation": "Player is positioned just right of the lower crate inside a red brick maze. Two crates are present, each near green target spots above inside the maze. The lower crate is one step below the top green target, upper crate is left of the lower green target. Timer shows 0:39 seconds remaining.",
+    "strategy": "Push the lower crate up once more onto its green target, then move right to reposition by the upper crate and push it right onto its green target to complete the level quickly.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 38,
+    "observation": "Player is positioned just right of the lower crate inside the red brick maze. Two crates are near two green target squares directly above inside the maze. Timer shows 0:35 seconds left.",
+    "strategy": "Push the upper crate right onto the top green target spot to place it correctly. Then push the lower crate up onto the bottom green target spot to complete the level quickly within the remaining time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 39,
+    "observation": "Player (white star) is positioned right of the lower crate inside a red brick maze. Two crates are visible inside and there are two green target squares directly above them. Timer shows 0:32 seconds left.",
+    "strategy": "Push the lower crate up onto its green target first, then move right and push the upper crate right onto the top green target to complete the level and advance to level 3.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 40,
+    "observation": "Player is positioned to the right of the lower crate in the maze. Both crates need to be pushed onto their respective green target squares. Timer shows 0:28 seconds left.",
+    "strategy": "Push the lower crate upward onto its green target first, then reposition to push the upper crate right onto the top green target to complete the level within the remaining time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true
+  }
+]

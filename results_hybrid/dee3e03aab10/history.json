@@ -1,0 +1,2881 @@
+[
+  {
+    "step": 1,
+    "observation": "The game 2048 by Hanazar is started on a 4x4 board. The visible board shows two tiles with the number 2 stacked vertically in the third column near the bottom. Score, move count, and time are all at zero. The highest tile is 2 and it is not in the bottom-left corner. Instructions indicate arrow keys move tiles, merging identical numbers doubles them. Bonus points are given if the highest tile is in bottom-left. Controls include Undo, Watch AI, New Game, and board size buttons. Current game has not started moving tiles yet.",
+    "strategy": "Combine the two tiles with 2 by moving down to create a 4 tile. Then plan to keep largest tile in the bottom-left corner while merging others to grow tiles efficiently. Avoid moves that spread tiles too thin and lose merge opportunities.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n0\n0\n0\n0\n00:00\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 0\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n4\n4\n1\n4\n00:04\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 4\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": "Moved tiles down, merging the two '2' tiles in the third column into a '4' tile at the bottom."
+  },
+  {
+    "step": 2,
+    "observation": "After pressing ArrowDown, the two '2' tiles in the third column combined into a single '4' tile at the bottom of the column, with the top two rows of that column now empty. The board now has a '4' tile at the bottom in the third column and a '2' tile in the first row of the third column is gone.",
+    "strategy": "Next, plan to bring the 4 tile to the bottom-left corner as quickly as possible for bonus points and continue merging smaller tiles to grow larger tiles. Try moving tiles left to start shifting the 4 tile left while keeping the board organized for merges. Avoid random moves that scatter tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n4\n4\n1\n4\n00:04\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 4\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n6\n6\n2\n3\n00:09\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 6\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 3,
+    "observation": "The board shows four tiles: '2' at top-left corner (0,0), '4' at bottom-left corner (3,0) which is currently the highest tile, '2' at middle of second row (1,2), and a single '2' at top row (0,0). Score is 6 with 2 moves made. The highest tile is already in the bottom-left corner, so moving to keep it there is ideal to gain bonus points.",
+    "strategy": "Continue by moving up or right to merge the '2' tiles in the right side to grow them into a '4', then eventually merge '4's while keeping the highest tile at bottom-left corner. Avoid moves that would shift the highest tile from bottom-left. Try ArrowRight next to bring the '2' tile at (1,2) closer to the right edge and prepare merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n6\n6\n2\n3\n00:09\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 6\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n6\n6\n3\n2\n00:14\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 6\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 4,
+    "observation": "The board has a '4' tile at the bottom-right corner (3,3), two '2' tiles stacked at the right side (2,3 and 1,3), and mostly empty spaces otherwise. Score is 6, moves 3, and the highest tile '4' is not in the bottom-left corner, so optimal play seeks to move the '4' tile to bottom-left. The recent right arrow move shifted the '2' tiles to the right, forming the current board pattern.",
+    "strategy": "Move tiles down next to merge the two '2' tiles in the rightmost column into a '4'. This will create another 4 tile to merge in future turns. Then continue moving left and down to bring 4 tile(s) to bottom-left corner and grow the largest tile while maximizing merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n6\n6\n3\n2\n00:15\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 6\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        2,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n4\n2\n00:20\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 5,
+    "observation": "After pressing ArrowDown on step 4, the two '2' tiles in the rightmost column merged into a '4' tile at position (3,3). Another '2' tile appeared at position (0,0), and the '4' tile moved from bottom-left to bottom-right corner at (3,3). The score increased to 10 with 4 moves made. The highest tile is now '4' and currently not in the bottom-left corner.",
+    "strategy": "Next, move tiles left to shift the highest tile '4' to the bottom-left corner to gain bonus points per move. Then continue merging smaller tiles on the right side to create higher value tiles for future merges. Keep the highest tile in the bottom-left corner to maximize points.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n4\n2\n00:20\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        2,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n5\n2\n00:24\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 6,
+    "observation": "Current board has 2 at (0,0), 4 at (2,0), 2 at (3,0), 4 at (3,1), and 2 at (3,3). Score is 10, with 5 moves made. Highest tile is 4 located not in bottom-left corner. The goal is to move the highest tile to bottom-left corner to gain bonus points and merge other tiles to get higher tiles.",
+    "strategy": "Move tiles down to try merging the two '2' tiles in the bottom row and potentially shift '4' tiles closer for merging. This also avoids moving the highest tile from the bottom row and prepares for consolidating tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n5\n2\n00:24\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n6\n1\n00:28\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 7,
+    "observation": "The board after 6 moves shows tiles 2, 2, 4, 2, 4, and 2 aligned mostly on the left and bottom rows. Score is 10, with 6 moves made and the highest tile is 4 which is not positioned at the bottom-left corner for bonus points.",
+    "strategy": "Try moving left to gather all possible tiles in the left columns, aiming to bring the '4' tile to the bottom-left corner to start earning bonus points. Then, plan merges of the '2' tiles into '4's and then combining those '4's to create larger tiles while keeping the highest tile anchored at bottom-left. Avoid moves that scatter tiles or move the highest tile away from bottom-left.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n6\n1\n00:28\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n7\n1\n00:33\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n2\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 8,
+    "observation": "After the last move left, the board has tiles 2 and 4 spread mainly along the left and bottom rows. The highest tile is 4, but it is currently not in the bottom-left corner. The score is 10 after 7 moves, and no bonus points are active since the highest tile is not bottom-left.",
+    "strategy": "Make an 'ArrowDown' move to try pushing the 2 tile at the top-left down to the bottom-left corner, aiming to position the highest tile there for bonus points. This also may prepare merges on the bottom row for future moves.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n10\n10\n7\n1\n00:33\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n2\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 10\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n14\n14\n8\n1\n00:36\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n2\n4\n2\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 14\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 9,
+    "observation": "The board has tiles: 4 at (1,0) and (2,0), 2 at (3,0), 4 at (3,1), and three 2 tiles on the bottom row (3,0), (3,2), (3,3). The highest tile is 4 but not in the bottom-left corner, so no bonus points yet. The score is 14 after 8 moves, with 1 point per move, and the play time is 36 seconds.",
+    "strategy": "Move tiles left to try to bring the highest tile (4) to the bottom-left corner for bonus points, while merging smaller tiles. After that, work on merging 2 tiles into 4s and then merging those 4s together to create higher value tiles. Keep the highest tile anchored in bottom-left to maximize points.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n14\n14\n8\n1\n00:36\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n2\n4\n2\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 14\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        4,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n18\n18\n9\n2\n00:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n2\n2\n4\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 18\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 10,
+    "observation": "The board at step 9 after moving left has tiles 2 at (0,2), two 4 tiles at (1,0) and (2,0), 2 at (2,1), and the bottom row has 2 at (3,0), 4 at (3,1) and 4 at (3,2). The score is 18 with 9 moves made and 2 points per move. The highest tile is 4 but it is not located at the bottom-left corner to receive bonus points.",
+    "strategy": "Next move should aim to position the highest tile (4) at the bottom-left corner to start earning the 2 bonus points after each valid move. I will move down to try to consolidate the left column tiles and potentially merge 4s while moving the 2's and 4s on lower rows to the left side. This keeps higher-value tiles anchored at bottom-left for bonus points and facilitates future merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n18\n18\n9\n2\n00:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n2\n2\n4\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 18\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        4,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        4,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n26\n26\n10\n2\n00:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n2\n2\n2\n4\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 26\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 11,
+    "observation": "Current board after 10 moves has highest tile 8 at (2,0), and other tiles 2 and 4 scattered mostly in the left and bottom rows. Score is 26, best score is 26, and each move earns 2 points since highest tile is at bottom-left. Playtime is 46 seconds.",
+    "strategy": "Focus next moves on keeping the highest tile (8) anchored at bottom-left corner to maintain bonus points while merging smaller tiles. I will try moving left to merge the two '2's at (2,1) and (3,2) to get more merges and clear the board for bigger tiles. This also keeps congestion small and positions tiles strategically for future merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n26\n26\n10\n2\n00:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n2\n2\n2\n4\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 26\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        8,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        4,
+        4,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        2,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n38\n38\n11\n3\n00:51\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n2\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 38\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 12,
+    "observation": "After 11 moves, the board has the highest tile 8 positioned at bottom-left corner (3,0), with tiles 2, 8, 2, 4, and 8 elsewhere mainly in the bottom two rows and left columns. The score is 38, best score today is 38, and the points per move is 3 due to the bonus for highest tile at bottom-left. Playtime is 51 seconds.",
+    "strategy": "Maintain the highest tile 8 at bottom-left corner to keep bonus points. Next, try to merge the 2 tile at the top-left (0,0) downward to consolidate low tiles along the left edge and enable combining the two '8' tiles at (3,1) and (3,0) eventually. Plan moves that merge smaller tiles without disrupting the bottom-left tile position. Consider moving down to stack tiles before merging leftwards or upwards.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n38\n38\n11\n3\n00:51\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n2\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 38\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        2,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n38\n38\n12\n3\n00:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 38\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 13,
+    "observation": "Current board with highest tile 8 is at bottom-left corner (3,0). Other tiles include 2 at (1,0), 2 at (0,2), 8 at (3,1), 4 at (2,1), 8 at (3,1), 2 at (3,2). The score is 38 with 12 moves made and bonus points active since highest tile is at bottom-left corner. Playtime is 57 seconds.",
+    "strategy": "Aim to merge the two '8' tiles at bottom row for higher tile creation by leveraging the free 2 tiles above. Keep the highest tile anchored at bottom-left to maintain bonus points. Use arrow keys to carefully combine tiles and avoid disrupting the bottom-left position. Next move should be to move left to merge tiles at bottom row and top row if possible.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n38\n38\n12\n3\n00:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 38\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n42\n42\n13\n3\n01:02\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 42\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 14,
+    "observation": "The board is 4x4 with tiles: 4 at (1,0), 8 at (2,0), 2 at (0,3), 8 at (3,1), 2 at (3,0), 4 at (1,1), and 2 at (3,2). The highest tile 8 is positioned at the bottom-left corner (3,0), so 2 bonus points per valid move are active, as indicated by 3 points per move. The score is 42 after 13 moves, playtime is 1 minute and 2 seconds. No new merges happened after the last left move. Board state shows a good arrangement to attempt merging the two 8 tiles at bottom row.",
+    "strategy": "Try moving down to bring the 2 tile at (0,3) down to the bottom row to combine with other 2s or create space. Then plan for left or up moves to merge the two '8' tiles along the bottom row into a higher tile (16). Keep the highest tile anchored in the bottom-left corner to maximize points. Avoid moves that break the bottom-left tile position.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n42\n42\n13\n3\n01:02\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 42\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n42\n42\n14\n3\n01:07\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 42\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 15,
+    "observation": "The board is 4x4 with tiles 2, 4, 8, 2, 4, 8, 2, and 2 arranged to keep the highest tile 8 at the bottom-left corner. The score is 42, best score is 42, moves made are 14, points per move are 3 due to highest tile bonus, and play time is 1:07. The tile 2 at top-right corner successfully moved down to bottom layer, opening potential merges.",
+    "strategy": "Try moving left to merge the two '2' tiles at the bottom row (positions 3,2 and 3,3). This merges small tiles without disturbing the bottom-left 8 tile, preserving bonus points. This also frees up space for future merges of higher tiles and keeps board organized for next merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n42\n42\n14\n3\n01:07\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 42\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        2,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        4,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n15\n3\n01:13\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 16,
+    "observation": "The board is 4x4 with tiles: top row [2,0,0,2], second row [4,0,0,0], third row [8,4,0,0], bottom row [2,8,4,0]. The highest tile 8 remains anchored at bottom-left corner (3,1) with 3 points awarded per move due to this position. Score is 46, moves made 15, playtime 1:13, and board is moderately filled allowing merges.",
+    "strategy": "Keep highest tile at the bottom-left for bonus points. Try moving down to consolidate low-value tiles and create merges in bottom rows. Avoid disturbing bottom-left tile position. Prepare to merge two 8s into 16 by layering tiles carefully while freeing spaces for new merges.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n15\n3\n01:13\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        4,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        2
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n16\n2\n01:18\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 17,
+    "observation": "The game is 2048 by Hanazar, played on a 4x4 board. The current score is 46 with the best today at 46, 16 moves made, and playtime of 1:18. The highest tile is 8 at the bottom-left corner (position 3,0), giving a 2 points bonus per move. The board shows tiles mostly clustered on the left and bottom rows with some open spaces on the right and upper rows. The bottom-left tile position remains guarded for the bonus points.",
+    "strategy": "To maintain the highest tile 8 in the bottom-left for continuous bonus points, continue consolidating tiles towards the bottom-left corner. The next step should focus on merging the 2 tiles at the right side of the bottom row by moving left, freeing space and preparing to merge the two 8 tiles eventually into 16. Avoid moves that disturb the position of the highest tile. If successful, aim to increase tile values further by layering merges and maintaining corner strategy.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n16\n2\n01:18\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        0,
+        2
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n17\n2\n01:23\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n2\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 18,
+    "observation": "The board is 4x4 with tiles: top row [2,0,0,0], second row [4,0,0,0], third row [8,4,2,2], bottom row [2,8,4,2]. The highest tile is 8 at bottom-left corner (3,0), granting a 2 points bonus per move. Score is 46, with 17 moves made and playtime of 1:23. Tiles are clustered mostly on left and bottom, and free space is mainly on the top and right sides, maintaining a good setup to merge towards bottom-left.",
+    "strategy": "Keep the highest tile anchored in the bottom-left corner to earn bonus points. The current tiles '2' and '2' at positions (2,2) and (2,3) are close and can be merged by moving right to clean the third row. This would free space and help consolidate tiles for future merges. Afterward, aim to move down or left to combine larger tiles, working toward creating a 16 tile from existing 8s.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n46\n46\n17\n2\n01:23\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n2\n4\n8\n2\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 46\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        8,
+        4,
+        4
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n50\n50\n18\n2\n01:29\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n8\n8\n4\n4\n2\n4\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 50\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 19,
+    "observation": "Current score is 50 with 18 moves made, playing on a 4x4 board. The highest tile 8 remains positioned at the bottom-left corner, granting 2 bonus points per move. The board has two pairs of 4 tiles at (2,2)-(2,3) and (3,1)-(3,2) in the bottom two rows, with other tiles 2 and 8 distributed mostly on the left and bottom rows. Some free spaces are on upper left and top rows. Setup favors consolidating tiles towards the bottom-left to eventually merge 8 tiles into a higher value while preserving the highest tile in the bottom-left for bonus points.",
+    "strategy": "Next, move down to consolidate the 2 tile at (1,3) downwards where it may combine or open space for merges below. This move intends to keep the highest 8 tile anchored in the bottom-left, consolidate smaller tiles near the bottom, and prepare for merges of 4s and 8s in subsequent moves.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n50\n50\n18\n2\n01:30\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n8\n8\n4\n4\n2\n4\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 50\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        8,
+        4,
+        4
+      ],
+      [
+        2,
+        8,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        8
+      ],
+      [
+        2,
+        16,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n82\n82\n19\n4\n01:36\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n2\n2\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 82\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 20,
+    "observation": "The board is a 4x4 grid with tiles: [0,0,0,2], [0,0,0,2], [0,2,0,8], [2,16,8,2]. The score is 82, moves made 19, points per move 4, and play time 1:36. The highest tile 16 is at bottom row, second column, maintaining the bonus as it is near or on bottom-left area. The board shows consolidation towards the bottom-left with some free space at top rows and rightmost column. Effective merges have increased tile values to 16 and 8 prominently clustered at bottom rows.",
+    "strategy": "To keep progressing and aiming for 32 or higher, preserve the highest tile near the bottom-left corner for continuous bonus points. Try to merge smaller tiles on the right and top by moving left or down to clear space and align merges. Considering the board layout, moving left to merge or consolidate tiles on bottom rows and setting up merges for the 8 and 16 tiles is a priority. Avoid moves that would dislodge the 16 tile from its favorable position.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n82\n82\n19\n4\n01:36\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n2\n2\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 82\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        8
+      ],
+      [
+        2,
+        16,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        2
+      ],
+      [
+        2,
+        16,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n82\n82\n20\n4\n01:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n2\n2\n8\n16\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 82\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 21,
+    "observation": "At step 20, the 4x4 board is: [2,0,0,0], [2,0,0,0], [2,8,0,2], [2,16,8,2]. The score is 82, moves 20, points/move 4, and play time 1:41. The highest tile 16 is near bottom-left corner, granting bonus points. The board shows several 2 tiles stacked in the leftmost columns, an 8 and 16 tile in bottom rows and some free spaces mainly in upper rows and right side. The tiles are arranged to keep highest tile anchored while opening possible merges.",
+    "strategy": "Maintain the highest tile near bottom-left for bonus points. Try moving down next to merge the 2 tiles stacked in the left column to form higher tiles and free space for further merges. This keeps the bottom-left anchored and promotes consolidation. Avoid moves that shift the 16 tile away. After merging downward, evaluate consolidations to merge 8 and 16 layer upward.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n82\n82\n20\n4\n01:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n2\n2\n8\n16\n8\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 82\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        2
+      ],
+      [
+        2,
+        16,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n94\n94\n21\n4\n01:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n16\n8\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 94\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 22,
+    "observation": "The score is now 94 after 21 moves with the highest tile 16 positioned at (3,1) (bottom row, second column), consolidating the bottom-left corner for bonus points. The 4x4 board layout from top to bottom rows is: [2,0,0,0], [0,0,0,0], [4,4,8,0], [16,8,4,0]. Tiles are clustered mostly on the left and bottom rows with some free spaces on top and right, maintaining good positioning for merging towards the bottom-left.",
+    "strategy": "Focus on maintaining or moving the highest tile (16) at bottom-left corner to keep earning the bonus points. Next, try moving left or down to merge the 4 and 4 tiles (currently at (2,0) and (2,1)) or to consolidate the 8 and 4 tiles at the bottom row. Avoid moves pushing the 16 tile away from the bottom-left position. Prioritize creating larger tiles by consolidating smaller ones on the left and bottom edges to reach 32 and beyond, keeping open space on the right and top for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n94\n94\n21\n4\n01:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n16\n8\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 94\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n94\n94\n21\n4\n01:52\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n16\n8\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 94\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 23,
+    "observation": "Current score is 94 with 21 moves made, playing on a 4x4 board. The highest tile 16 is positioned at the bottom-left corner (3,1), maintaining bonus points. The board layout is: top row [2,0,0,0], second row [0,0,0,0], third row [4,8,0,0], bottom row [4,16,8,4]. Tiles are mostly clustered on the left and bottom rows with some free space on top and right.",
+    "strategy": "To progress, maintain the highest tile (16) at the bottom-left corner for bonus points. Next, try moving down to merge and consolidate smaller tiles on the bottom rows, especially aiming to merge the 4 and 4 tiles that may appear after the move. Keep free space on top and right open for new tiles. Avoid moves pushing the 16 tile away from its favorable position.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n94\n94\n21\n4\n01:52\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n16\n8\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 94\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n102\n102\n22\n4\n01:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 102\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 24,
+    "observation": "Score is 102, moves 22, and highest tile 16 is positioned at bottom-left corner (3,1). Board layout is: [0,0,0,0], [0,0,0,2], [2,8,0,0], [8,16,8,4]. Tiles are mostly consolidated on the bottom-row and left columns with some free space in the top rows. The highest tile remains at bottom-left, preserving the 2 bonus points per move. The 8 tiles on the bottom row offer opportunities for merging to reach 16 or 32.",
+    "strategy": "To maintain the highest tile in the bottom-left position and maximize merges, try moving left to consolidate tiles on the bottom row (8,16,8,4). Consolidating left should enable merging the two 8 tiles into 16, increasing tile values and preparing for subsequent merges. This also keeps free space in the upper and right columns for new tiles. Avoid moves that would push the highest tile away from the bottom-left corner.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n102\n102\n22\n4\n01:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 102\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n102\n102\n23\n4\n02:03\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n8\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 102\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 25,
+    "observation": "Score is 102 with 23 moves. Highest tile 16 remains at bottom-left corner (3,1). Board tiles from top to bottom rows: [0,0,0,2], [2,0,0,0], [2,8,0,0], [8,16,8,4]. No immediate merges on left move. Bottom row has 8,16,8,4 so moving down might consolidate 8s and 4s. Some free spaces on top rows to allow new tiles.",
+    "strategy": "Keep highest tile 16 at bottom-left for bonus. Try moving down to merge two 8 tiles in bottom row and possibly merge 4 tiles. This consolidates and frees space on top and right. Avoid moves that dislodge 16 from bottom-left corner.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n102\n102\n23\n4\n02:03\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n8\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 102\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        2
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n106\n106\n24\n4\n02:08\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n8\n2\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 106\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 26,
+    "observation": "Current board state after 24 moves with score 106. Tiles: top row [0,2,0,0], second row [0,0,0,0], third row [4,8,0,2], bottom row [8,16,8,4]. Highest tile 16 remains at bottom-left corner (3,1) preserving the 2 bonus points per valid move. Free spaces are present mainly on the upper and right side of the board. Tiles cluster mostly on bottom and left side with potential merges between 8 and 8 on bottom row and 2 and 2 in top rows.",
+    "strategy": "Keep 16 anchored at bottom-left for bonus points. Try moving left to merge the two 8 tiles at the bottom row into 16 and potentially prepare for stronger merges. Moving left should also consolidate lower tiles to the left side and free space on right for new tiles. Avoid moves that would push 16 away from bottom-left position.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n106\n106\n24\n4\n02:08\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n8\n2\n8\n16\n8\n2\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 106\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        2
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n106\n106\n25\n4\n02:13\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n8\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 106\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 27,
+    "observation": "Score is 106 after 25 moves, with highest tile 16 anchored at bottom-left corner (3,1). Board layout from top to bottom rows: [2,0,0,4], [0,0,0,0], [4,8,2,0], [8,16,8,4]. Tiles are mainly consolidated on bottom and left side with some free space on middle and right edges. The two 8 tiles at bottom row are split by one tile but well placed to merge in next moves. The 2 tile in third row, third column can move to consolidate with other tiles.",
+    "strategy": "Keep the highest tile (16) at bottom-left to continue earning bonus points per move. Next move should aim to merge the two 8 tiles at bottom row into a 16 by moving right or down. However, moving right might dislodge the 16 from bottom-left, so try moving down to bring tiles together and create merges without moving the highest tile out of position. This will also keep open space on top and left for new tiles. Avoid moves that push 16 away from bottom-left corner.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n106\n106\n25\n4\n02:13\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n8\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 106\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        16,
+        8,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        2
+      ],
+      [
+        8,
+        16,
+        8,
+        8
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n114\n114\n26\n4\n02:18\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n8\n2\n8\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 114\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": "After the down move at step 27, the tiles merged effectively creating a setup with clusters and consecutive merge opportunities, while maintaining the highest tile at bottom-left and achieving a score of 114."
+  },
+  {
+    "step": 28,
+    "observation": "Score is 114, moves 26. The highest tile 16 remains anchored at bottom-left corner (3,1), maintaining the 2 bonus points per move. The board has new merges potential with tiles layout: top row [0,0,0,0], second row [2,0,0,0], third row [4, 8, 2, 2], bottom row [8,16,8,8]. Two 8 tiles at bottom-right and two 2 tiles in the third row are poised for merging. Free spaces mostly at the top rows help manage new tiles.",
+    "strategy": "Keep tile 16 at the bottom-left corner to continue earning bonus points. Aim to merge 8 and 8 tiles on the bottom row by moving left or merge the two 2 tiles in the third row by moving right or down. Prioritize moves that consolidate tiles to the bottom and left, keeping top and right sides free for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n114\n114\n26\n4\n02:18\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n8\n2\n8\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 114\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        2
+      ],
+      [
+        8,
+        16,
+        8,
+        8
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        16,
+        16,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n134\n134\n27\n4\n02:24\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n4\n16\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 134\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 29,
+    "observation": "Score is 134 with 27 moves made. Highest tile 16 is anchored at the bottom-left corner (3,1), thus the 2 bonus points per move apply. The board has some merges possible: two 16 tiles at bottom row (positions (3,2) and (3,3)) can be merged with a move left. Other tiles include 8, 4, 4, 2, 2 distributed mostly left and bottom, with free space on the top and right. Moving left merges two 16 tiles into 32 at bottom-left side, consolidating large tiles while keeping the highest tile at bottom-left. Free tiles on top rows provide room for new tiles.",
+    "strategy": "Perform a move left to merge the two 16 tiles into 32 at the bottom-left corner, increasing the highest tile and boosting score. This maintains the highest tile in the correct position to continue receiving bonus points. Afterwards, continue to consolidate tiles on the bottom-left while managing free space on the top and right.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n134\n134\n27\n4\n02:24\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n8\n8\n16\n2\n4\n16\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 134\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        16,
+        16,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        0,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n166\n166\n28\n5\n02:29\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n8\n8\n32\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 166\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 30,
+    "observation": "Score is 166 at move 28. The highest tile is now 32 at bottom-left corner (3,1), preserving the 2 bonus points per valid move. Board tiles: top row [2, 0, 0, 0], second row [2, 0, 0, 0], third row [4, 8, 4, 0], bottom row [8, 32, 0, 2]. The setup clusters tiles mostly on bottom and left side with some open space on top and right edges. Potential merges exist among 2 and 4 tiles.",
+    "strategy": "Keep the highest tile (32) anchored at bottom-left to continue earning bonus points. Next moves should consolidate smaller tiles nearby, preferably moving down or left to merge 2s and 4s. Avoid moves that dislodge the highest tile from its corner. Free spaces on top and right should be preserved for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n166\n166\n28\n5\n02:30\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n8\n8\n32\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 166\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        0,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n29\n5\n02:34\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n8\n8\n32\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 31,
+    "observation": "Score is 170 with 29 moves made. The highest tile 32 remains anchored at the bottom-left corner (3,1), continuing to earn 2 bonus points per valid move. The board layout is: top row [4, 4, 8, 8], second row [32, 2, 4, 2], third row [0, 0, 0, 0], and bottom row is not visible. Tiles are mostly clustered on bottom and left side with some free space on top and right. Potential merges exist among 8s in the top row and likely among 2s and 4s nearby.",
+    "strategy": "Keep the highest tile (32) anchored at bottom-left corner to maintain the bonus points. Prioritize moves that merge the 8 tiles on top row by pushing left or right. Avoid moves that would dislodge the 32 from the bottom-left corner. Also consider moves that can consolidate 2 and 4 tiles to prepare future merges. Preserve free space on top and right to make space for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n29\n5\n02:34\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n8\n8\n32\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n29\n5\n02:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n8\n8\n32\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 32,
+    "observation": "Board state after move left at step 31 remains unchanged with highest tile 32 anchored at bottom-left corner (3,1). Tiles on board: top row [4, 4, 8, 8], second row [32, 2, 4, 2], third row [0, 0, 0, 0], bottom row not fully visible. Score is 170 after 29 moves, maintaining bonus points due to highest tile position.",
+    "strategy": "Since the left move did not change the board, try moving right to merge the two 8 tiles in the top row, creating a larger tile. This preserves the highest tile at bottom-left corner to continue earning bonus points and consolidates tiles for future merges. Avoid moves that risk moving the highest tile away from its bottom-left corner position.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n29\n5\n02:41\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n4\n4\n8\n8\n32\n2\n4\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        2,
+        0
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        8,
+        2
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n30\n5\n02:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n4\n32\n2\n8\n4\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 33,
+    "observation": "The board has tiles distributed mainly in the bottom left and right corners with a cluster including 32 at (3,1), maintaining the highest tile in the bottom-left corner for bonus points. The tiles are: top row [0, 0, 2, 0], second row [0, 0, 0, 4], third row [0, 4, 8, 2], bottom row [8, 32, 4, 2]. The score is 170 after 30 moves and 2:46 playtime. A previous right move helped merge top row 8 tiles. The highest tile remains stable in position. Moves should continue to prioritize consolidating tiles downwards or leftwards to facilitate merges without dislodging the 32 tile from its corner position.",
+    "strategy": "Attempt to merge smaller tiles on the board by moving left or down, prioritizing moves that keep the 32 tile anchored at bottom-left to continue receiving 2 bonus points per valid move. Avoid moves that might dislodge the 32 tile. Consolidate 2s and 4s, especially on middle and bottom rows, preparing to merge into larger tiles. Use free space on the board effectively for new tiles to appear, maintaining flexibility.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n170\n170\n30\n5\n02:46\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n4\n32\n2\n8\n4\n4\n2\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 170\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        4,
+        8,
+        2
+      ],
+      [
+        8,
+        32,
+        4,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        4
+      ],
+      [
+        8,
+        32,
+        4,
+        4
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n174\n174\n31\n5\n02:51\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n4\n32\n2\n8\n4\n2\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 174\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 34,
+    "observation": "The current board has the highest tile 32 anchored at bottom-left corner (3,1), earning 2 bonus points per move. Tiles are arranged as: [0,0,0,2], [0,0,2,0], [0,4,8,4], [8,32,4,4]. The score is 174 after 31 moves. Several merges are possible: The two '4' tiles at bottom row right side can merge with a left move; also '2' tiles in the third and fourth columns at top and second rows can be consolidated with a down or right move. The goal remains to keep the highest tile stable in bottom-left corner while consolidating smaller tiles for future merges.",
+    "strategy": "Move left to merge the two '4' tiles in the bottom row, increasing the cluster of larger tiles at the base. This keeps the highest tile at bottom-left and earns bonus points. After that, plan to consolidate '2' tiles in the upper rows by subsequent moves down or right, optimizing for merges without dislodging the highest tile or filling the board too quickly.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n174\n174\n31\n5\n02:52\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n8\n4\n32\n2\n8\n4\n2\n4\n4\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 174\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        4,
+        8,
+        4
+      ],
+      [
+        8,
+        32,
+        4,
+        4
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        0
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n182\n182\n32\n5\n02:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n8\n8\n32\n2\n4\n8\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 182\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 35,
+    "observation": "Score is 182 with 32 moves made and 2:57 playtime. The highest tile 32 is anchored at bottom-left corner (3,1) securing 2 bonus points per valid move. The board tiles are: top row [2, 0, 0, 0], second row [2, 0, 2, 0], third row [4, 8, 4, 0], and bottom row [8, 32, 8, 0]. There are potential merges by moving left to combine 2s and 4s and consolidate larger tiles toward the bottom-left. The current layout offers free spaces primarily on the right and top for new tiles.",
+    "strategy": "Continue to keep the highest tile 32 anchored in the bottom-left corner to maintain bonus points. Prioritize moves left and down to merge smaller tiles gradually, building up larger tiles near the bottom-left corner. Avoid moves that might dislodge the 32 tile from its corner spot. Maintain free space on right and top to allow new tiles to appear, ensuring moves remain valid and productive.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n182\n182\n32\n5\n02:57\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n4\n8\n8\n32\n2\n4\n8\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 182\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        0
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n186\n186\n33\n5\n03:01\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n8\n32\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 186\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 36,
+    "observation": "Score is 186 with 33 moves made. The highest tile (32) remains anchored at bottom-left (3,1), granting bonus points. The board layout is: top row [2, 0, 0, 0], second row [4, 0, 0, 0], third row [4, 8, 4, 0], bottom row [8, 32, 8, 2]. There are clusters of tiles on left and bottom rows and some free space on the right and center columns.",
+    "strategy": "Keep the 32 tile anchored at bottom-left to keep earning bonus points. Try to merge smaller tiles by pushing up or down, aiming to consolidate the 8 and 4 tiles to create larger tiles near the bottom-left. Avoid moves that shift the highest tile from its corner. Make moves that create space for incoming tiles, particularly using the empty right and top spaces.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n186\n186\n33\n5\n03:01\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n4\n8\n8\n32\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 186\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n194\n194\n34\n5\n03:07\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n8\n2\n8\n32\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 194\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 37,
+    "observation": "The board shows the 32 tile anchored at the bottom-left corner (3,1) which continues to earn bonus points per valid move. Other tiles on the board are arranged so that the bottom and left edges have clusters of 4, 8, and 2 tiles with empty cells mainly at the top and right sides. The current score is 194 after 34 moves and 3:07 minutes of playtime. The latest downward move merged some tiles, creating an 8 tile at (2,0).",
+    "strategy": "Maintain the 32 tile anchored at bottom-left to preserve bonus points. Focus on moving tiles left or down to merge smaller tiles (2s, 4s, and 8s) and build higher-value combinations near the bottom-left corner. Avoid moves that might dislodge the 32 tile from its corner. Prioritize creating empty spaces on the board, especially on the top and right to allow new tiles to appear without crowding. A left move is promising next to merge lower tiles towards the left edge.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n194\n194\n34\n5\n03:07\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n8\n8\n2\n8\n32\n4\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 194\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        8,
+        4,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        16,
+        4,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n210\n210\n35\n6\n03:12\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n4\n4\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 210\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 38,
+    "observation": "Current board has the highest tile 32 securely positioned at bottom-left corner (3,1), maintaining bonus points. Other tiles are spread mostly on the lower left and bottom rows, with some free cells especially in the top and right side, allowing flexibility for new tiles. Score is 210 after 35 moves and 3:12 minutes. The tiles near the bottom left include 16, 8, and 4 tiles ready to be merged to build higher values. The layout suggests planning moves that keep 32 anchored while merging left and down.",
+    "strategy": "Make a move that safely merges tiles left or down to consolidate the smaller tiles near the bottom-left corner. Prioritize move left to align 2s and 4s, enabling merges and building larger tiles close to the 32 tile. This preserves the 32's position for continuous bonus points and maintains good board space on the right for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n210\n210\n35\n6\n03:12\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n4\n4\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 210\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        16,
+        4,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        16,
+        4,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n210\n210\n35\n6\n03:17\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n4\n4\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 210\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 39,
+    "observation": "The board currently shows the highest tile 32 in the bottom-left corner at position (3,1) which earns 2 bonus points per valid move. The other tiles are arranged mainly towards the left and bottom rows, with tiles 2 and 4 in the top two rows and tiles 8 and 16 near the bottom left. Score is 210 with 6 points per move and 35 moves played after 3 minutes 17 seconds. The board has some open spaces mostly on the right and top areas, allowing flexibility for new tiles.",
+    "strategy": "Maintain the 32 tile anchored at the bottom-left corner to keep the bonus points. Continue to merge smaller tiles (2s and 4s) on the left side by moving left or down when possible to build up to higher tiles near the corner. Avoid moves that would dislodge the 32 tile or fill the board center too much. Prioritize moves that keep space on the top and right edges for new tiles.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n210\n210\n35\n6\n03:17\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n2\n16\n8\n4\n4\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 210\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        16,
+        4,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n222\n222\n36\n6\n03:22\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n16\n8\n8\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 222\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 40,
+    "observation": "Score is 222 with 36 moves made and 3:22 playtime. The highest tile 32 is anchored at bottom-left corner (3,1) securing 2 bonus points per valid move. The board tiles are: top row [2, 0, 0, 0], second row [4, 0, 0, 0], third row [16, 8, 0, 0], and bottom row [8, 32, 8, 2]. There are clusters of tiles mainly on the left and bottom rows, with some free spaces on the right and top to allow new tiles to spawn.",
+    "strategy": "Maintain the highest tile 32 anchored at bottom-left to continue earning bonus points. Prioritize moves left and down to merge smaller tiles (2, 4, 8, 16) gradually, consolidating larger tiles near the bottom-left corner. Avoid moves that dislodge the 32 tile from its corner. Keep free spaces on the top and right edges to allow new tiles to appear and avoid board lockup.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\n2048by HANAZAR\n222\n222\n36\n6\n03:22\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n16\n8\n8\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 222\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "needs_image": false,
+    "after_board": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        8,
+        2
+      ]
+    ],
+    "after_text": "\u2190 All games\n2048by HANAZAR\n222\n222\n36\n6\n03:27\n\u2014\n\nA Hanazar Games experience \u2014 Join the numbers and get to the 2048 tile!\n\nUndo (Z)\nWatch AI\nNew Game\n3\u00d73\n4\u00d74\n5\u00d75\n2\n4\n16\n8\n8\n32\n8\n2\n\nHow to play: Use your arrow keys or swipe the board to move the tiles. When two tiles with the same number touch, they merge into one! Earn 2 bonus points after every valid move if a highest-value tile is in the bottom-left corner.\n\nNote: Brought to you by Hanazar Games. Originally created by Gabriele Cirulli. Based on 1024 by Veewo Studio and conceptually similar to Threes by Asher Vollmer.\n\n\ud83c\udfae HANAZAR GAMES \ud83c\udfae \u2014 Crafting timeless digital experiences.\n\n\ud83d\udcc5 Daily Best\nBest today: 222\nCURRENT ANNOUNCEMENT\nHanazar 2048 v2.8.0 \u2014 Reliability & Accessibility\nFaster startup when offline updates stall, reliable cache upgrades and recovery from server outages, accurate daily scores and save exports, clearer storage errors, and improved keyboard and panel accessibility. Sound, music and animations remain off.\nHistory Announcements\n\u263e Dark theme\n\ud83d\ude00 Emoji\n\ud83d\udccb Share\n\ud83c\udfc5 Achievements\n\ud83d\udcc8 Stats\n\ud83c\udfc6 Top 10\n\ud83d\udcbe Export\n\ud83d\udcc2 Import\n\ud83d\uddd1 Reset\n\nOffline play is unavailable. Online play still works.\n\n\u2190\u2191\u2193\u2192 Move \u00a0|\u00a0 Z Undo \u00a0|\u00a0 R Restart \u00a0|\u00a0 A AI Mode \u00a0|\u00a0 N New Game\n\nHanazar 2048 v2.8.0 \u2014 Built with \ud83d\udc9c by Hanazar Games",
+    "pixels_changed": true
+  }
+]

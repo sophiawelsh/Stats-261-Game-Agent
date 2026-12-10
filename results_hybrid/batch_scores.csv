@@ -1,0 +1,41 @@
+﻿game_id,name,group,url,trial,model,minutes,steps,status,engagement,functionality,willingness_to_continue,total,confidence,session_id,evaluation_model,images_sent,api_calls,input_tokens,output_tokens,cached_tokens,estimated_cost_usd
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,5,gpt-4.1-mini,5.0,40,rated,8,10,8,26,high,d12de1a2a055,gpt-4.1,40,41,218897,7865,0,0.1464244
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,4,gpt-4.1-mini,5.0,40,rated,7,8,8,23,high,d2c95a548857,gpt-4.1,40,41,80776,6477,0,0.058443200000000015
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,1,gpt-4.1-mini,5.0,40,rated,7,8,7,22,high,bdbf7baf7d2d,gpt-4.1,40,41,103296,8289,0,0.0761968
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,2,gpt-4.1-mini,5.0,40,rated,7,9,7,23,high,71248b92400d,gpt-4.1,40,41,118020,8792,0,0.0851456
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,1,gpt-4.1-mini,5.0,40,rated,8,10,9,27,high,872825094878,gpt-4.1,40,41,233147,8884,0,0.1586684
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,5,gpt-4.1-mini,5.0,40,rated,8,9,8,25,high,8bef67a7a48c,gpt-4.1,40,41,90748,6410,0,0.0634816
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,1,gpt-4.1-mini,5.0,40,rated,4,9,5,18,high,cf0fb5a421ab,gpt-4.1,40,41,114249,9357,0,0.0845428
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,2,gpt-4.1-mini,5.0,40,rated,2,7,1,10,high,7c340788cb82,gpt-4.1,40,41,105075,8655,0,0.07807320000000001
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,5,gpt-4.1-mini,5.0,12,rated,7,8,7,22,high,534ce706cf70,gpt-4.1,12,13,22184,2139,0,0.0195744
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,3,gpt-4.1-mini,5.0,15,rated,2,3,1,6,high,447de63e075b,gpt-4.1,15,16,39843,3795,0,0.033204399999999995
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,2,gpt-4.1-mini,5.0,40,rated,7,5,3,15,high,00a97114be3a,gpt-4.1,40,41,101806,8550,0,0.0751752
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,4,gpt-4.1-mini,5.0,40,rated,8,10,9,27,high,dee3e03aab10,gpt-4.1,40,41,239576,9837,0,0.16331680000000004
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,4,gpt-4.1-mini,5.0,40,rated,8,9,8,25,high,819e8c6d288e,gpt-4.1,40,41,89246,6405,0,0.06298799999999999
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,4,gpt-4.1-mini,5.0,40,rated,6,8,5,19,high,00b75e39adf6,gpt-4.1,40,41,112920,8246,0,0.0814848
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,3,gpt-4.1-mini,5.0,40,rated,3,9,2,14,high,5068f61caa71,gpt-4.1,40,41,107770,8616,0,0.0796824
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,5,gpt-4.1-mini,5.0,40,rated,4,9,3,16,high,11de96064e48,gpt-4.1,40,41,112006,9392,0,0.08477679999999999
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,1,gpt-4.1-mini,5.0,15,insufficient_evidence,,,,,high,275eb29a9797,gpt-4.1,15,16,42457,2310,0,0.031466
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,2,gpt-4.1-mini,5.0,40,rated,8,10,8,26,high,eb70672ebc39,gpt-4.1,40,41,232714,8913,0,0.1576584
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,4,gpt-4.1-mini,5.0,40,rated,2,9,1,12,high,36036b185fed,gpt-4.1,40,41,110650,9205,0,0.08294
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,3,gpt-4.1-mini,5.0,40,rated,8,9,8,25,high,5637dfe4e8ae,gpt-4.1,40,41,89133,6477,0,0.0632196
+retroban_modified,Retroban (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/,1,gpt-4.1-mini,5.0,18,rated,7,9,7,23,high,d7636c4bc9d9,gpt-4.1,18,19,37052,2855,0,0.028960000000000007
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,2,gpt-4.1-mini,5.0,40,rated,5,8,6,19,high,3180a53b8698,gpt-4.1,40,41,111240,9183,0,0.0835472
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,3,gpt-4.1-mini,5.0,40,insufficient_evidence,,,,,high,fb4176c413cb,gpt-4.1,40,41,124466,8027,0,0.08639920000000001
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,5,gpt-4.1-mini,5.0,40,rated,9,10,9,28,high,f31cf61dbfa3,gpt-4.1,40,41,236943,9549,0,0.1617004
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,5,gpt-4.1-mini,5.0,40,rated,5,6,7,18,high,a786c9242347,gpt-4.1,40,41,118889,9168,0,0.0869316
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,2,gpt-4.1-mini,5.0,33,rated,3,3,2,8,high,7a68c7fc81d7,gpt-4.1,33,34,98911,7563,0,0.07308279999999999
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,5,gpt-4.1-mini,5.0,40,insufficient_evidence,,,,,high,c4daf0ff6060,gpt-4.1,40,41,126393,9398,0,0.090754
+gem_match_modified,Gem Match (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/,4,gpt-4.1-mini,5.0,40,rated,6,8,7,21,high,7c930cf7a04e,gpt-4.1,40,41,104184,7856,0,0.07581440000000002
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,3,gpt-4.1-mini,5.0,40,rated,7,8,7,22,high,7d998acc5d83,gpt-4.1,40,41,83285,6898,0,0.060798800000000014
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,1,gpt-4.1-mini,5.0,40,rated,8,8,8,24,high,054d7094565f,gpt-4.1,40,41,83228,6931,0,0.061108800000000005
+water_sort_modified,Water Sort (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/,4,gpt-4.1-mini,5.0,40,insufficient_evidence,,,,,high,9bce6b4156e9,gpt-4.1,40,41,152967,7017,0,0.104766
+2048_modified,2048 (Modified),own,https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/,3,gpt-4.1-mini,5.0,40,rated,8,10,9,27,high,455bbd696bea,gpt-4.1,40,41,237669,9358,0,0.1616516
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,1,gpt-4.1-mini,5.0,40,rated,8,10,8,26,high,14a41fc3e357,gpt-4.1,40,41,218662,8259,0,0.1478104
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,2,gpt-4.1-mini,5.0,40,rated,8,10,8,26,high,dcf0bb5325f9,gpt-4.1,40,41,221468,8626,0,0.1505344
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,4,gpt-4.1-mini,5.0,40,rated,8,10,9,27,high,b5d7abcba78e,gpt-4.1,40,41,220715,8273,0,0.1485724
+gem_match,Gem Match,existing,https://gamelabz.github.io/html5-game-match-3/,5,gpt-4.1-mini,5.0,40,rated,6,9,5,20,high,bf914bc3b522,gpt-4.1,40,41,109983,9022,0,0.0820044
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,1,gpt-4.1-mini,5.0,40,rated,6,5,6,17,medium,1723625aefbe,gpt-4.1,40,41,121180,8857,0,0.0879088
+water_sort,Water Sort,existing,https://mashukui.github.io/web-games/water-sort/,3,gpt-4.1-mini,5.0,40,rated,3,2,2,7,high,6f7222c32a60,gpt-4.1,40,41,123384,9413,0,0.0901408
+retroban,Retroban,existing,https://607011.github.io/Retroban/#collection=Novoban;level=1,2,gpt-4.1-mini,5.0,40,rated,6,3,3,12,high,4b030d554356,gpt-4.1,40,41,85205,7087,0,0.06183720000000001
+2048,2048,existing,https://hanazar-games.github.io/2048-Original/,3,gpt-4.1-mini,5.0,40,rated,8,10,9,27,high,3223107cfe6f,gpt-4.1,40,41,217341,7913,0,0.14649640000000003

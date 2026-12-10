@@ -1,0 +1,1002 @@
+[
+  {
+    "step": 1,
+    "observation": "The game 'Retroban' welcomes with a timed challenge: 3 minutes for level 1, adding 30 seconds per level. The screen shows a centered message box saying 'Welcome to Retroban!' with instructions, and a button labeled 'Click to start'. There's also a partial visible game area below with a figure inside a red wall.",
+    "strategy": "Click the 'Click to start' button to begin level 1, then quickly assess the game mechanics and objective to plan actions within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 382,
+          "y": 258
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 2,
+    "observation": "Clicking the 'Click to start' button removed the welcome message overlay. The game board is now visible showing a red brick wall surrounding a small enclosed area with a player character inside. The interface header reads 'Novoban' with scores '0' and '1' shown.",
+    "strategy": "Analyze the initial board layout and identify movable elements. Plan to move the player to push blocks or clear a path within the time limit. Test basic movement controls to understand mechanics.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution\nWelcome to Retroban!\n\nStart with 3 minutes. Each level adds 30 seconds. Finish before time runs out!\n\nClick to start",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 3,
+    "observation": "The player is inside a red brick enclosed area with two brown movable blocks and two green 'X' targets. The character currently faces right and the board layout is compact with blocks that seem movable within the confined space.",
+    "strategy": "Push the bottom brown block upward to align it with the top green target marked with an 'X'. Then push the top brown block to the right to place it onto the other green target. This should complete the level as the objective seems to be placing blocks on targets.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 4,
+    "observation": "The player character is positioned right next to the bottom-left block inside the red brick enclosure, with two green 'X' target markers located at the top-right. The blocks can be pushed around the enclosed area to be aligned on these targets.",
+    "strategy": "Push the bottom-left block up once to position it under the top green 'X', then move right and push the upper block right onto the lower green 'X'. This should complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 5,
+    "observation": "The player is currently positioned to the right of the bottom-left block inside the red brick enclosure. Two green 'X' targets are located at the top right. The player can push blocks to align them with these targets. Time left is 2:51.",
+    "strategy": "Push the bottom-left block up twice to place it on the upper 'X' target, then move to push the top block right onto the lower 'X' target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 6,
+    "observation": "The player pushed the bottom-left block up twice. The block is now aligned with the top green 'X' target. The top block remains in place. Time left is 2:47.",
+    "strategy": "Move the player right then down to get behind the upper block, then push the upper block right onto the lower green 'X' target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 7,
+    "observation": "The player is positioned directly above the top brown block, facing downward. The top block is currently on the left of the lower green 'X' target. The bottom block is aligned on the top green 'X' target. There is a small wall segment blocking the way to push blocks to the right.",
+    "strategy": "Move the player down to stand behind the top block and then push it downward twice to align it with the lower green 'X' target. This should complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 8,
+    "observation": "The player pushed the top brown block downward once, moving it closer to the lower green 'X' target. The bottom block remains aligned on the top green 'X' target. The player is positioned below the top block, facing upward. Time left is approximately 2:40.",
+    "strategy": "Push the top brown block down one more step to align it with the lower green 'X' target, completing the level. If blocked, try repositioning around the block to push effectively.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "The player successfully pushed the top brown block downward once, moving it closer to the target. Positioning is now good for one final push."
+  },
+  {
+    "step": 9,
+    "observation": "The player has pushed the top brown block down once and is now positioned below it, facing upward. The bottom block is aligned correctly on the top green 'X'. The top block needs one more push downward to fully align on the lower green 'X'. Time left is 2:37.",
+    "strategy": "Push the top block down one more step to align it with the lower green 'X' target, which should complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 10,
+    "observation": "The player pushed the top brown block down one last time, aligning it with the lower green 'X' target, completing the level. Both brown blocks are now correctly placed on their respective targets inside the red brick enclosure. The white player icon is positioned near the top block. The timer shows approximately 2:32 remaining.",
+    "strategy": "Confirm completion and proceed to the next level if available.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 11,
+    "observation": "The first level of Retroban is completed. Both brown blocks are successfully pushed onto the green 'X' targets within the brick enclosure. The white player icon is near the bottom block, and the timer shows about 2:28 remaining. The game interface confirms the level is complete with no visible new puzzle shown yet.",
+    "strategy": "Click or perform the action to proceed to the next level. Continue solving each level by pushing blocks onto the green targets before the timer runs out, using the available time plus increments per level. Adjust moves based on level layout.",
+    "actions": [
+      {
+        "action": {
+          "type": "click",
+          "x": 600,
+          "y": 45
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 12,
+    "observation": "The screenshot shows the next level of Retroban, titled Novoban 12 1. The timer indicates 2:23 remaining. The puzzle area is enclosed in red bricks, containing two brown blocks and two green 'X' targets. The white player icon is positioned near the center bottom inside the enclosure. The goal remains to push the brown blocks onto the green targets within the time limit.",
+    "strategy": "Assess current player position and block placement. Plan moves to push each brown block onto a green 'X' target efficiently without getting stuck. Prioritize clearing space and pushing blocks toward their targets. Use allowed time and incremental time per level carefully.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 13,
+    "observation": "The current level is Novoban 13 1 with two brown blocks and two green 'X' targets inside a red brick enclosure. The player (white star) is positioned near the bottom center between the two blocks. The top target is blocked on the left side by a wall and requires pushing the top brown block right to align with the target. The bottom block needs to be pushed upwards or right to reach its target. Time left is about 2:20.",
+    "strategy": "First, push the bottom brown block upwards to clear space, then move around the blocks to push the top block right onto its green 'X' target. Finally, push the bottom block right and then up to its target. Avoid pushing blocks into corners or against walls from where they cannot be moved.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 14,
+    "observation": "The game is at level Novoban 13 1 with two brown blocks and two green 'X' targets inside a red brick enclosure. The white player icon is between the two blocks. The upper target is blocked on the left by a wall, so the top brown block needs to be pushed right to align with its target. The bottom block stands below the player and can be pushed up first to clear space.",
+    "strategy": "Push the bottom block one step up to clear space below, then move right and push the top block one step right to align it with its target. Finally, push the bottom block right and then up to its target. Avoid pushing blocks into corners or immobile positions.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 15,
+    "observation": "The screenshot shows the current puzzle of Retroban, level Novoban 13 1, with two brown blocks and two green targets inside a red brick enclosure. The white player icon is positioned next to the lower brown block. The time left is 2:11. The lower block is directly below the player, and the upper block is close to the upper targets, which are blocked on the left side by a wall.",
+    "strategy": "Push the bottom brown block up one tile to clear space, then move the player right and push the top block right onto the upper green target. Subsequently, push the bottom block right and then up to its green target. Avoid pushing blocks into corners or against walls where they can't be repositioned.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 16,
+    "observation": "The puzzle shows two brown blocks inside a red brick enclosure. There are two green 'X' targets on the upper right side. The white player icon is located next to the bottom brown block almost centered. The top brown block is left of the top two green targets with one tile wide space in between. Time left is 2:06.",
+    "strategy": "Push the top brown block one tile right onto the upper target. Then push the bottom brown block right and then up onto the lower target. Avoid blocking either block or pushing them into corners.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 17,
+    "observation": "The screen shows level Novoban 14 1 with two brown blocks and two green 'X' targets within a red brick enclosure. The white player icon is adjacent to the lower brown block. The targets are positioned vertically adjacent on the right side above the lower block. Time left is 2:03.",
+    "strategy": "Push the lower brown block upward once to clear space. Then position the player right of the upper brown block and push it right onto the upper green target. Finally, push the lower brown block right and then up onto the lower green target, ensuring neither block becomes stuck.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 18,
+    "observation": "Current level is Novoban 15 1 with two brown blocks and two green 'X' targets in a red brick enclosure. The white player is positioned right of the bottom block and below the top block. The top target is one tile right of the top block, and the bottom target is above the bottom block. Time left is 1:59.",
+    "strategy": "Push the bottom brown block up one tile to clear space. Then move around to push the top brown block right onto its green target. Finally, push the bottom brown block up onto its green target.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 19,
+    "observation": "The game screen shows level Novoban 16 1 with two brown blocks and two green 'X' targets inside a red brick enclosure. The player is positioned below the top brown block and to the right of the lower one. The upper target is one tile to the right of the top block, and the lower target is above the lower block. Time left is 1:55.",
+    "strategy": "Push the upper block right onto the upper green target first. Then move down and push the lower block up onto the lower green target. This order avoids blocking the blocks or player movement.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 20,
+    "observation": "The game Retroban Novoban 16 1 shows two brown blocks and two green 'X' targets inside a red brick enclosure. The white player icon is positioned to the right of the bottom brown block and below the top brown block. Time left is 1:51.",
+    "strategy": "Push the upper brown block one tile right onto the upper green target first, then move downward and push the bottom brown block one tile up onto the lower green target. This order will prevent blocking and allow smooth player movement.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 21,
+    "observation": "The player is positioned between two green 'X' targets on the right side and the two brown blocks stacked vertically on the left. The upper block is one step away from the right and the lower block is below it. There is roughly 1 minute 48 seconds left on the timer.",
+    "strategy": "Push the bottom brown block up one tile onto the lower green 'X' target. Then move to the left of the top brown block and push it one tile right onto the upper green target to complete the level. This avoids blocking the player and successfully places both blocks on targets.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 22,
+    "observation": "The player (white figure) is positioned near the right side of the enclosure, adjacent to the top brown block. The bottom brown block is aligned just below the lower green 'X' target, not yet on it. The top green target is one tile above the top brown block. There is 1 minute and 43 seconds left on the timer.",
+    "strategy": "Push the top brown block up to align it on the top green target, then move down and push the bottom brown block up one tile onto the lower green target. This completes the puzzle efficiently without blocking movement or the blocks.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 23,
+    "observation": "The player is on top of the upper green target, and the top brown block is just below. The bottom brown block remains just below the bottom green target. Timer shows 1:39 left.",
+    "strategy": "Push the top brown block down onto the top green target where the player currently stands, then move to below the bottom brown block and push it up onto the lower green target. This completes the puzzle within remaining time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 24,
+    "observation": "The player is positioned above the upper brown block on the right, and the top green 'X' target is directly above the player. The lower brown block is below the top one, and the lower green 'X' target is above the lower block with one space in between. Walls enclose the play area, and the timer shows 1:36 remaining.",
+    "strategy": "Move the player down to push the lower brown block up onto the lower green target first. Then move the player to the right side of the top brown block and push it up onto the top green target to complete the level efficiently.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowRight"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 25,
+    "observation": "The player is positioned right of the upper brown block inside the brick enclosure. The upper brown block is just below the top green target, and the lower brown block is just below the lower green target. The timer shows 1:31 remaining.",
+    "strategy": "Push the upper brown block up onto its green target first by moving left and then up to push. Afterward, move down and push the lower brown block up onto its green target. This will complete the level within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowLeft"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 26,
+    "observation": "The player is positioned right of the top brown block inside the brick enclosure. The top brown block is just below the top green target, and the bottom brown block is below the bottom green target with a gap. The timer shows 1:27 remaining.",
+    "strategy": "Push the upper brown block up onto its green target by moving left and then up to push. Afterwards, move down to the bottom block and push it up onto the lower green target to complete the level quickly and efficiently.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 27,
+    "observation": "The player is positioned just right of the top brown block, which is fully aligned on the top green 'X' target. The bottom brown block is one tile below the bottom green 'X' target. The timer shows 1:23 remaining.",
+    "strategy": "Move down and push the bottom brown block up onto the lower green target. This will complete the level efficiently within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 28,
+    "observation": "The top brown block is correctly placed on the top green X, and the bottom brown block is one space below the bottom green X target. The player is positioned right of the top brown block. Time left is 1:20.",
+    "strategy": "Move the player down twice to push the bottom brown block onto the lower green target, completing this level efficiently before time runs out.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 29,
+    "observation": "The top brown block is on the top green X target, the bottom brown block is below the lower green X target by one space. The player is positioned to the right of the top block, just above the bottom block. Time left is 1:17.",
+    "strategy": "Move the player down twice to push the bottom brown block up onto the lower green target, completing the level within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 30,
+    "observation": "The top brown block is properly positioned on the top green target, and the bottom brown block is one space below the lower green target. The player is located just right of the upper block and just above the bottom block. Time left is 1:14.",
+    "strategy": "To complete the level, move the player down twice to push the bottom brown block onto the lower green target. This will finalize the level efficiently within the remaining time.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 31,
+    "observation": "The top brown block is on the top green X target, and the bottom brown block is one tile below the bottom green target. The player is just right of the upper block and directly above the lower block. The timer shows 1:10 remaining.",
+    "strategy": "Push the bottom brown block up two times to align it with the lower green target, completing the level efficiently within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 32,
+    "observation": "The top brown block is correctly placed on the top green 'X' target, and the bottom brown block remains one tile below the bottom green target. The player is positioned just right of the upper block and directly above the lower block. The timer shows 1:06 remaining.",
+    "strategy": "Move the player down twice to push the bottom brown block up onto the lower green 'X' target, completing the level within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 33,
+    "observation": "The top brown block is correctly placed on the top green 'X' target, and the bottom brown block remains one tile below the bottom green target. The player is positioned just right of the upper block and directly above the lower block. Time left is 1:03.",
+    "strategy": "Move the player down twice to push the bottom brown block up onto the lower green 'X' target, completing the level within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 34,
+    "observation": "The bottom brown block is one tile below the lower green 'X' target, the top brown block is correctly positioned on the top green 'X'. The player is directly below the bottom block. Time left is 0:59.",
+    "strategy": "Push the bottom brown block up twice by moving the player up and then up again, aligning it with the lower green 'X' target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      },
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "The player moved up twice but the bottom block remained one tile below the target indicating it needed only one push, so one more upward move should complete the alignment and finish the level."
+  },
+  {
+    "step": 35,
+    "observation": "The bottom brown block is still one tile below the lower green 'X' target, the top brown block remains correctly positioned. The player is directly below the bottom block, time left is 0:56.",
+    "strategy": "Push the bottom brown block up once by moving the player up, placing the block on the green 'X' target to complete the level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 36,
+    "observation": "The bottom brown block is still one tile below the lower green 'X' target, the top brown block remains correctly positioned on its target, and the player is directly below the bottom block. Time left is 0:51.",
+    "strategy": "Move the player up once to push the bottom brown block onto the lower green 'X' target to complete the level successfully within the time limit.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 37,
+    "observation": "The bottom brown block is now correctly positioned on the lower green 'X' target along with the top brown block. The player is standing just above the top block. Time left is 0:48.",
+    "strategy": "Since both blocks are on their targets, the level should be complete. Confirm level completion or proceed to next level.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "Enter"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 38,
+    "observation": "Level 1 completed with both brown blocks on green 'X' targets. Time left is 0:45 and player awaits next level or confirmation of completion.",
+    "strategy": "Press Enter to proceed to the next level or confirm level completion.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "Enter"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": "Pressed Enter twice to progress from level 1, now at level 2 with timer started at 42 seconds."
+  },
+  {
+    "step": 39,
+    "observation": "The game is on level 2 with 'Novoban' displayed, time left is 42 seconds. The board layout shows two brown blocks near green 'X' targets enclosed by red brick walls. The white player character is positioned at the bottom right of the map. The player needs to push blocks onto targets to progress.",
+    "strategy": "Move the player to maneuver and push the brown blocks onto the green 'X' targets efficiently before the timer runs out. Start by pushing the right-side block upward or leftward if possible.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowUp"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true,
+    "outcome": null
+  },
+  {
+    "step": 40,
+    "observation": "Player (white figure) is positioned just above the top brown block, which is placed on the upper green 'X' target. One brown block remains in the middle left of the playable area, not yet on its green 'X' target. Time left is 0:38.",
+    "strategy": "Push the bottom brown block upward onto its target. Move the player down one step to position below the bottom block, then push the block up twice until it reaches the green target.",
+    "actions": [
+      {
+        "action": {
+          "type": "key",
+          "key": "ArrowDown"
+        },
+        "executed": true
+      }
+    ],
+    "image_sent": true,
+    "visible_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "board": null,
+    "needs_image": false,
+    "after_board": null,
+    "after_text": "\u2190 All games\nTimed challenge: 3 minutes for level 1, +30 seconds per level. Show solution",
+    "pixels_changed": true
+  }
+]

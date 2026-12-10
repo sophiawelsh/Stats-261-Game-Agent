@@ -1,0 +1,2679 @@
+{
+  "2048:5": {
+    "job": {
+      "game_id": "2048",
+      "name": "2048",
+      "group": "existing",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The game session featured frequent merges, board-clearing moves, and meaningful decisions on where to arrange higher-value tiles, leading to a 32 tile and several 8s. There were multiple new opportunities to set up future merges. The changing board state with several near-merge clusters indicates ongoing challenge and variety.",
+      "functionality_reason": "No evidence of bugs or UI issues. Controls (arrow keys) operated responsively, every move produced expected feedback with appropriate tile shifts, merges, and score increases. The game's criteria and mechanics were always clear through both instruction and visible feedback.",
+      "willingness_reason": "Progression was consistent, and with a 32 tile and several 8s, the game clearly left unresolved goals (reaching 64, 128, 2048). The score was steadily increasing and no move suggested imminent loss. The presence of new merge possibilities suggests continued opportunities for advancement and replay.",
+      "pros": [
+        "Frequent and meaningful merge opportunities",
+        "Clear visual and score feedback after each move",
+        "No bugs or control delays observed",
+        "Strategic depth in tile placement and merge planning",
+        "Multiple large tile building options available"
+      ],
+      "cons": [
+        "No major new tile values achieved beyond 32 this session",
+        "Some turns yield limited immediate merges, stalling momentum",
+        "Crowding on the left may eventually limit board mobility"
+      ],
+      "evidence": [
+        32,
+        34,
+        35,
+        36
+      ],
+      "limitations": [
+        "Only one session; long-term replay not directly assessed",
+        "No assessment of sound/music as disabled",
+        "AI only observed player's chosen moves and board state, not subjective enjoyment"
+      ],
+      "confidence": "high",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "total": 26,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "d12de1a2a055",
+      "api_calls": 41,
+      "input_tokens": 218897,
+      "output_tokens": 7865,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1464244,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban:4": {
+    "job": {
+      "game_id": "retroban",
+      "name": "Retroban",
+      "group": "existing",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 8,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The game offers a classic Sokoban-style experience with new levels and increasingly complex arrangements. There is meaningful decision-making regarding how to push boxes onto target spots without getting stuck, and real challenge in route planning due to confined spaces and obstacles. Clear feedback is given by interactable elements and visible outcomes. However, there appears to be no overt victory or level completion confirmation, which slightly impacts the engagement pacing.",
+      "functionality_reason": "Controls are responsive: arrow keys consistently moved the player and pushed boxes logically, with blocked moves handled gracefully. No bugs or crashes observed. Visual clarity is high\u2014boxes, walls, player, and targets are all distinct. However, recognizing progression or level completion sometimes requires manually advancing, as no automatic feedback or congratulation appears.",
+      "willingness_reason": "Automatic level progression is not consistently triggered, but the manual advancement mechanism and fresh puzzle layouts motivate continued play. The presence of multiple levels and gradual difficulty scaling suggest replay value and new goals remain available, supporting continued engagement.",
+      "pros": [
+        "Responsive and intuitive controls",
+        "Classic, challenging Sokoban-style puzzle design",
+        "Clear visual distinction of all game elements",
+        "Multiple levels with increasing complexity",
+        "Immediate, logical feedback for moves"
+      ],
+      "cons": [
+        "No clear level completion message or automatic progression",
+        "Some controls for progression require guessing",
+        "No audio or extra feedback to enhance accomplishment"
+      ],
+      "evidence": [
+        4,
+        5,
+        9,
+        13,
+        16,
+        26,
+        29,
+        32,
+        40
+      ],
+      "limitations": [
+        "Cannot verify the presence of sound or hidden UI feedback",
+        "Unclear if all possible control options were tested",
+        "No long-term save or progress system assessed"
+      ],
+      "confidence": "high",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "total": 23,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "d2c95a548857",
+      "api_calls": 41,
+      "input_tokens": 80776,
+      "output_tokens": 6477,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.058443200000000015,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match:1": {
+    "job": {
+      "game_id": "gem_match",
+      "name": "Gem Match",
+      "group": "existing",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 8,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The gameplay provided several opportunities for critical thinking and strategic planning as the player scanned rows and columns for possible matches. After a slow start, successful matches and cascades provided rewarding feedback and score increases, sustaining interest and goal-oriented play. However, extended periods with multiple non-productive swaps (no matches) slightly reduced engagement momentum.",
+      "functionality_reason": "Game controls appear responsive and intentional swaps were executed accurately (except for a single automation/input error at the last recorded step). Instructions remained clear throughout; the game gave consistent feedback on successful and failed moves. The grid updated correctly after matches, and there were no visual glitches or score-tracking errors observed.",
+      "willingness_reason": "The progression from zero to 60 points showed that matches and cascades are possible with careful play, suggesting ongoing replay value. The player was able to recover from initial difficulties (a slow start) and continue making progress. However, occasional difficulty finding new matches after cascades may cause mild frustration and could reduce the desire to continue or replay long-term.",
+      "pros": [
+        "Clear visual feedback for both matches and failed swaps",
+        "Colorful graphics and easy-to-understand rules",
+        "Consistent score and move tracking",
+        "Satisfying cascades and point rewards"
+      ],
+      "cons": [
+        "Numerous unsuccessful swaps with little in-game guidance during stalls",
+        "Potential lengthy periods without progress if no easy matches are visible",
+        "One minor input error detected (incomplete action syntax on final step)"
+      ],
+      "evidence": [
+        "step 1",
+        "step 14",
+        "step 15",
+        "step 31",
+        "step 32",
+        "step 40"
+      ],
+      "limitations": [
+        "No audio or animation feedback assessed",
+        "Difficulty of match detection not quantified",
+        "Only a single play session observed; no assessment of long-term progression or difficulty scaling"
+      ],
+      "confidence": "high",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "total": 22,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "bdbf7baf7d2d",
+      "api_calls": 41,
+      "input_tokens": 103296,
+      "output_tokens": 8289,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0761968,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort_modified:2": {
+    "job": {
+      "game_id": "water_sort_modified",
+      "name": "Water Sort (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 9,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The gameplay provides puzzle-solving involving color sorting, which offers meaningful decisions and requires strategic planning, especially with layered mechanics and hidden layers. However, progression was slow, repetition occurred, and only a small set of colors and tube configurations were observed.",
+      "functionality_reason": "The game mechanics functioned as expected: taps to select and pour worked where legal moves were available, and invalid moves were ignored. Move counts updated when valid pours occurred. No bugs, glitches, or unclear feedback were observed.",
+      "willingness_reason": "There is motivation to continue due to the partially solved state and the challenge posed by hidden layers, but the lack of observable progress (the move count remaining largely unchanged for stretches, and some repetitive actions) reduces enthusiasm for replay or continued play.",
+      "pros": [
+        "Engaging puzzle mechanics with color grouping",
+        "Clear feedback for legal/illegal moves",
+        "Undo and restart options available",
+        "Strategic depth due to hidden layers"
+      ],
+      "cons": [
+        "Some repetition in move attempts",
+        "Limited progression within this session",
+        "Slow feedback loop for move registration",
+        "Puzzle can become tedious if stuck"
+      ],
+      "evidence": [
+        "step 2",
+        "step 8",
+        "step 10",
+        "step 23",
+        "step 38",
+        "step 40"
+      ],
+      "limitations": [
+        "Only Level 1 was played",
+        "No indication of later-game complexity",
+        "Session covers a single continuous board state",
+        "Difficulty progression and replay variety untested"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "total": 23,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "71248b92400d",
+      "api_calls": 41,
+      "input_tokens": 118020,
+      "output_tokens": 8792,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0851456,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048_modified:1": {
+    "job": {
+      "game_id": "2048_modified",
+      "name": "2048 (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "There is substantial strategic depth as the player maintains the highest tile at the bottom-left corner to repeatedly claim bonus points, successfully merges higher-value tiles (reaching 32), and juggles tile positioning to keep options open. Multiple tactical decisions per turn and the accelerating complexity distinguish it from mere repetition. There are many viable paths remaining, and new merge opportunities continue to arise.",
+      "functionality_reason": "All controls are responsive and produce expected results. There are no visible bugs, freezes, or misinterpretations in tile movement. The game board draws accurately, scores update correctly, and the user interface remains clear at every move. Undo and other features are also offered, though not used here.",
+      "willingness_reason": "The play session demonstrates consistent progress: score increases, new merges become available, and no immediate dead ends exist. With a new 32 tile present and a well-established strategy of anchoring the largest tile for bonus points, there's high motivation to continue, as the path to even higher merges (such as 64, 128, or 256) is open and the game is far from completion or exhaustion.",
+      "pros": [
+        "Strategic challenge with meaningful decisions per move",
+        "Bonus for maintaining the highest tile in the optimal position",
+        "Responsive controls and clear visual feedback",
+        "No bugs or functional errors observed",
+        "Progression remains possible; game is not stalled"
+      ],
+      "cons": [
+        "Some repeated moves failed to alter the board, which may slow perceived progress",
+        "Board is starting to fill up, increasing risk of mistakes with more tile congestion"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Assessment covers only the current session; long-term durability and variety are not directly observed.",
+        "Replay value is partly inferred from ongoing merge opportunities and strategic options, not measured quantitatively.",
+        "Automation did not use advanced features such as undo, so their usability is not rated here."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "total": 27,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "872825094878",
+      "api_calls": 41,
+      "input_tokens": 233147,
+      "output_tokens": 8884,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1586684,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban_modified:5": {
+    "job": {
+      "game_id": "retroban_modified",
+      "name": "Retroban (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 9,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The game provides a steady succession of Sokoban-style puzzles with a strict timer, requiring the player to plan and execute moves efficiently. The challenge increases as time decreases, and the solutions require meaningful spatial reasoning.",
+      "functionality_reason": "Controls are responsive (arrow keys to move, Enter/Click to advance), the feedback is immediate, the display is clear, and there are no evident game-breaking bugs. Game objectives and mechanics are consistently represented.",
+      "willingness_reason": "The urge to finish before the timer inspires replay and the next level is immediately available upon completion. As the player completes levels, the incremental time system and uncompleted puzzles create further motivation to continue.",
+      "pros": [
+        "Clear puzzle objectives with visual feedback",
+        "Engaging timed mode adds challenge",
+        "Progressive difficulty with new levels",
+        "Immediate and smooth control responsiveness"
+      ],
+      "cons": [
+        "Timer pressure may frustrate some players",
+        "Puzzle similarity may reduce long-term variety"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        12,
+        18,
+        34,
+        38,
+        40
+      ],
+      "limitations": [
+        "Cannot evaluate variety beyond observed levels",
+        "No audio or narrative elements to assess",
+        "Assumes no hidden bugs from brief session"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "total": 25,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "8bef67a7a48c",
+      "api_calls": 41,
+      "input_tokens": 90748,
+      "output_tokens": 6410,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0634816,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match_modified:1": {
+    "job": {
+      "game_id": "gem_match_modified",
+      "name": "Gem Match (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 4,
+      "functionality": 9,
+      "willingness_to_continue": 5,
+      "engagement_reason": "Engagement is limited due to a prolonged streak of unsuccessful moves; after one early cascade, over 30 consecutive swap attempts failed to produce any new matches or trigger meaningful game state changes. This results in repetitive trial-and-error with little rewarding feedback or progression, which reduces meaningful decision-making and challenge.",
+      "functionality_reason": "The game mechanics clearly function as intended: swaps are executed, invalid moves are rejected with feedback, and the interface visually highlights selected gems. There are no signs of bugs, interface lag, or ambiguity. The only limitation is that valid matches appear extremely rare, but the core controls and response are highly reliable.",
+      "willingness_reason": "After an initial positive result, the player experiences a significant plateau with no new matches, rewards, or hint systems to help progress. This lack of advancement and resolution reduces the motivation to keep playing, though some replayability remains due to potential interest in finding a match or starting a new board.",
+      "pros": [
+        "Clear feedback on invalid moves",
+        "Responsive controls with visual gem selection",
+        "Simple and intuitive interface",
+        "Game objectives and rules are clearly communicated"
+      ],
+      "cons": [
+        "Frequent lack of possible matches or extremely difficult board",
+        "Poor variety in outcomes after initial play",
+        "No visible hint or assistance system for stuck situations",
+        "Can become repetitive and frustrating when no progress is made"
+      ],
+      "evidence": [
+        "step 2",
+        "step 3",
+        "step 4",
+        "steps 5-40 (repeated no match feedback)",
+        "summary observation"
+      ],
+      "limitations": [
+        "Cannot verify if a match was truly impossible or just missed in strategy",
+        "Board randomness could cause outlier experience",
+        "Simulation reflects only a single session's experience"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "total": 18,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "cf0fb5a421ab",
+      "api_calls": 41,
+      "input_tokens": 114249,
+      "output_tokens": 9357,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0845428,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match:2": {
+    "job": {
+      "game_id": "gem_match",
+      "name": "Gem Match",
+      "group": "existing",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 2,
+      "functionality": 7,
+      "willingness_to_continue": 1,
+      "engagement_reason": "No successful matches were achieved in over 40 diverse swap attempts, so points and game progression never began. Nearly every visible logical move for creating a three-in-a-row was tested, suggesting either the initial game board is unsolvable or the match detection mechanism is not working. Feedback is repetitive and does not encourage sustained play.",
+      "functionality_reason": "Core board controls (swapping adjacent gems) work smoothly, and the UI updates to reflect selection and attempted moves. However, intended gameplay feedback (score increment, moves decrement, visual match clearance) never triggered, possibly due to a logic issue with match detection. Game did not freeze or crash.",
+      "willingness_reason": "Given so many unsuccessful, logical swap attempts with no ability to score or progress, the motivation to continue is extremely low. There are no unresolved goals to pursue, and the player cannot experience the game's intended mechanics or progression.",
+      "pros": [
+        "Clear and responsive visual interface",
+        "Immediate feedback when no match is made",
+        "Smooth drag-to-swap functionality"
+      ],
+      "cons": [
+        "No possible matches found or detected on the board",
+        "All logical gem swaps fail to register as matches",
+        "No scoring or progression occurs",
+        "Repetitive, discouraging feedback loop"
+      ],
+      "evidence": [
+        "step:1-40: Multiple, diverse, logical adjacent swaps attempted; no matches ever formed",
+        "step:8, 10, 14, 27, 34, 40: Persistent 'No match \u2014 try another swap.' message with score/moves unchanged after each swap",
+        "step:40: Final screenshot confirms state is unchanged after extensive play, with zero score and all moves remaining"
+      ],
+      "limitations": [
+        "Cannot confirm if the initial board was unwinnable or if a bug exists in match-detection logic",
+        "Visual inspection cannot prove presence or absence of all potential matches, but many attempted and tested swaps are normally valid",
+        "It is possible some aspect of game mechanics is not documented or not displayed in captured evidence"
+      ],
+      "confidence": "high",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "total": 10,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "7c340788cb82",
+      "api_calls": 41,
+      "input_tokens": 105075,
+      "output_tokens": 8655,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.07807320000000001,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban:5": {
+    "job": {
+      "game_id": "retroban",
+      "name": "Retroban",
+      "group": "existing",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 8,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The session involved a classic puzzle challenge that required stepwise problem solving, spatial reasoning, and provided clear feedback for successful or blocked actions. Variety was limited to box-pushing, but the need for planning increased engagement.",
+      "functionality_reason": "Controls were responsive: the player could move, push boxes, and interact with UI elements. One instance required creative input (Enter key) due to unclear overlay dismissal, but otherwise the controls worked as expected and no bugs were encountered.",
+      "willingness_reason": "After completing the level, play naturally transitions to the next. The clear goal, incremental progress, and the possibility of more challenging puzzles foster a willingness to continue.",
+      "pros": [
+        "Classic, challenging puzzle design (Sokoban-like logic required)",
+        "Clear visual feedback for moves",
+        "No game-breaking bugs or freezes",
+        "Simple, effective controls",
+        "Natural sense of progression after level completion"
+      ],
+      "cons": [
+        "Welcome overlay required multiple/unexpected inputs to dismiss",
+        "Level variety not yet evidenced (single puzzle completed)",
+        "Instructions for UI/controls could be clearer for new users"
+      ],
+      "evidence": [
+        "step 4: Game state visible; classic box-pushing layout, UI present",
+        "step 5-12: Logical problem solving, player can move/push, feedback on blocked moves",
+        "step 12: Level completion\u2014both targets covered, attempt to progress",
+        "steps 1-3: Overlay required both mouse and keyboard to dismiss"
+      ],
+      "limitations": [
+        "Only one level fully completed; long-term progression and puzzle variety not assessed",
+        "No music/sound feedback assessment possible",
+        "No exploration of lose conditions or advanced features (e.g. hints or undo)",
+        "Unclear if progression between multiple levels is smooth or error-prone"
+      ],
+      "confidence": "high",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "total": 22,
+      "steps": 12,
+      "automation_errors": [],
+      "session_id": "534ce706cf70",
+      "api_calls": 13,
+      "input_tokens": 22184,
+      "output_tokens": 2139,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0195744,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 12
+    }
+  },
+  "gem_match_modified:3": {
+    "job": {
+      "game_id": "gem_match_modified",
+      "name": "Gem Match (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 2,
+      "functionality": 3,
+      "willingness_to_continue": 1,
+      "engagement_reason": "Despite a variety of gem types and repeated attempts, no matches could be made and no score was recorded. Gameplay consisted entirely of unsuccessful swap attempts with no progression, challenge, or meaningful feedback loops.",
+      "functionality_reason": "Game responded to user input (gem clicks and swaps) but failed to recognize or register valid matches according to apparent rules, resulting in a persistent 'No match' message. No scoring, progression, or cascading feedback occurred, strongly indicating a bug or non-functioning matching logic.",
+      "willingness_reason": "With no possible progression, scoring, or affirmation of successful moves, there was little incentive to continue. The user concluded the game was blocked or bugged.",
+      "pros": [
+        "Attractive and clear board layout",
+        "Responsive click/swapping mechanic"
+      ],
+      "cons": [
+        "Matching logic appears entirely broken or inactive",
+        "No points or progression possible even with valid matches",
+        "Monotonous and frustrating play experience",
+        "Lack of helpful feedback or hint system"
+      ],
+      "evidence": [
+        "step 1: Multiple obvious matches attempted, all failed ('No match \u2014 try another swap.')",
+        "step 10: Still no matches, score 0, identical prompt",
+        "step 13: Deliberate attempt at a clear vertical match, still results in no match",
+        "step 15: Repeated failures and user conclusion that the game is blocked"
+      ],
+      "limitations": [
+        "Assessment based on image and textual feedback only; cannot inspect underlying code",
+        "Unclear if this behavior is due to a game bug, intentional block, or incorrect board initialization"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "total": 6,
+      "steps": 15,
+      "automation_errors": [],
+      "session_id": "447de63e075b",
+      "api_calls": 16,
+      "input_tokens": 39843,
+      "output_tokens": 3795,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.033204399999999995,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 15
+    }
+  },
+  "retroban_modified:2": {
+    "job": {
+      "game_id": "retroban_modified",
+      "name": "Retroban (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 5,
+      "willingness_to_continue": 3,
+      "engagement_reason": "The gameplay offers classic Sokoban-style challenge and requires thoughtful planning to maneuver boxes onto goals. The timer adds pressure, and the puzzle mechanics are clear and recognizable. However, progress beyond level 1 is blocked, preventing increased challenge or variety.",
+      "functionality_reason": "Basic movement and box-pushing work as expected and the interface elements (restart, menu, undo, etc.) are responsive. However, the automatic or manual level completion trigger did not function despite boxes being correctly placed on goals, preventing advancement. Numerous UI and keyboard attempts failed to register completion.",
+      "willingness_reason": "Willingness to continue is poor as progression is stalled: it's not possible to move to other levels, and repeated attempts at completing the puzzle or using UI resulted in no advancement. Replay value is undermined by this lack of progression and unresolved goals.",
+      "pros": [
+        "Classic, recognizable sokoban mechanics",
+        "Simple, clear visual design and controls",
+        "Challenging and logical puzzle layout",
+        "Responsive directional movement"
+      ],
+      "cons": [
+        "No automatic or manual level completion despite fulfilling objective",
+        "Cannot progress to subsequent levels",
+        "UI feedback lacking for level completion",
+        "Timer continues with no way to acknowledge success"
+      ],
+      "evidence": [
+        3,
+        5,
+        7,
+        9,
+        12,
+        19,
+        25,
+        36,
+        40
+      ],
+      "limitations": [
+        "Unable to observe sequences past level 1 due to completion event failing",
+        "No evidence of scoring or full feedback loop",
+        "Session confined to a single puzzle attempted multiple times",
+        "Some actions (e.g., 'Show solution') may not be fully supported or externally visible"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "total": 15,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "00a97114be3a",
+      "api_calls": 41,
+      "input_tokens": 101806,
+      "output_tokens": 8550,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0751752,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048_modified:4": {
+    "job": {
+      "game_id": "2048_modified",
+      "name": "2048 (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "The session demonstrated strategic play with well-considered moves, increasing challenge as board space filled and merges required more planning. Frequent merging, evolving tile values, and the bonus points mechanism for positioning the highest tile add depth to decision making. Progression remained steady and the player remained engaged throughout the session.",
+      "functionality_reason": "No functional issues appeared across 36 moves. Controls responded as intended, moves produced expected tile merges, scores and stats updated correctly, and board updates were consistently clear.",
+      "willingness_reason": "The board was far from a losing state, and ongoing opportunities for larger merges (with the possibility to reach even higher-score tiles) strongly encourage continued play. The persistent bonus mechanic and growing score provide motivation to continue.",
+      "pros": [
+        "Clear and responsive controls",
+        "Strategic depth with bonus for tile positioning",
+        "Progressive challenge as board fills",
+        "Good visual and score feedback after each move",
+        "Undo and AI features present"
+      ],
+      "cons": [
+        "Game can grow repetitive if stuck in early cycles",
+        "Few visual or audio cues to indicate game milestones (animations reportedly off)"
+      ],
+      "evidence": [
+        1,
+        5,
+        10,
+        19,
+        27,
+        31,
+        36,
+        40
+      ],
+      "limitations": [
+        "True long-term variety (events after larger merges or rare board states) not observed",
+        "Potential game end or extreme losing board states not reached so endgame pressure untested",
+        "No audio/animation so full effect of feedback is unknown"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "total": 27,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "dee3e03aab10",
+      "api_calls": 41,
+      "input_tokens": 239576,
+      "output_tokens": 9837,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.16331680000000004,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban_modified:4": {
+    "job": {
+      "game_id": "retroban_modified",
+      "name": "Retroban (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 9,
+      "willingness_to_continue": 8,
+      "engagement_reason": "Gameplay features multiple unique Sokoban-style puzzles with progressive challenge. The player must plan ahead, avoid mistakes like blocking or trapping blocks, and work within a time limit, leading to meaningful decision-making and variety. There is ongoing feedback via visual movement, timer updates, and clear level transitions.",
+      "functionality_reason": "Core puzzle and movement controls work cleanly and as expected, with no evidence of bugs or glitches. The UI provides undo, help, and next level options. Controls are logical and responsive. The only minor gap is that level transitions sometimes require manual advancement.",
+      "willingness_reason": "The player progressed through at least two levels, solving increasingly tricky puzzles against the clock, and remained engaged with both immediate and new objectives. Replay value is supported by multiple levels and a time challenge mode; the game sustains interest with fresh puzzles.",
+      "pros": [
+        "Challenging and engaging puzzle design",
+        "Clear rules and visual feedback",
+        "Time-based progression for added tension",
+        "Multiple levels with fresh layouts",
+        "Responsive controls and smooth interactions"
+      ],
+      "cons": [
+        "Timer pressure may be stressful for some players",
+        "Manual input needed to advance levels can interrupt flow",
+        "No explicit celebration or clear audible reward for level completion",
+        "Strategy can become repetitive if many levels are too similar"
+      ],
+      "evidence": [
+        2,
+        3,
+        6,
+        12,
+        13,
+        28,
+        29,
+        40
+      ],
+      "limitations": [
+        "Cannot assess deeper level or replay variety as only a few levels observed",
+        "No evidence of end-game, scoring screen, or major difficulty swings",
+        "No sound or animations evaluated from static screenshots"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "total": 25,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "819e8c6d288e",
+      "api_calls": 41,
+      "input_tokens": 89246,
+      "output_tokens": 6405,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.06298799999999999,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort:4": {
+    "job": {
+      "game_id": "water_sort",
+      "name": "Water Sort",
+      "group": "existing",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 6,
+      "functionality": 8,
+      "willingness_to_continue": 5,
+      "engagement_reason": "The game offers a classic puzzle experience with clear objectives (sorting colored water by tube), requiring planning and strategy. However, progress is slow and actual meaningful sorting is limited after the initial moves, resulting in some repetition and lack of perceived advancement over 40 steps. The challenge exists but variety is low in this session.",
+      "functionality_reason": "No significant bugs were observed: pouring mechanics work, valid/invalid moves are enforced, and game feedback is clear. Some UI issues are suspected with moves count not always updating or reflecting actual board changes, which could confuse users, but overall responsiveness and controls are solid.",
+      "willingness_reason": "Progress felt stalled, with only partial color consolidation achieved and many tubes still mixed after many attempts. The slow pace and lack of level progression reduce the desire to keep playing, though the basic gameplay loop might appeal on replay.",
+      "pros": [
+        "Clear and simple puzzle mechanics",
+        "Immediate visual feedback on moves",
+        "Logical challenge requiring planning",
+        "Undo/Restart options for flexibility"
+      ],
+      "cons": [
+        "Progress is slow and repetitive",
+        "Moves counter doesn't always reflect actions",
+        "No immediate sense of accomplishment",
+        "Can get stuck without hints or shuffle"
+      ],
+      "evidence": [
+        "step:2 (board setup and first moves)",
+        "step:16 (minimal progress, repeated use of empty tube)",
+        "step:34-40 (multiple attempts, limited consolidation, moves count slow to update)",
+        "step:40 (final screenshot: mixed tubes, 2 moves, no win)"
+      ],
+      "limitations": [
+        "Cannot directly confirm internal logic from UI alone",
+        "Possible UI or automation discrepancy with moves count",
+        "Only Level 1 examined; higher difficulties/processes may vary"
+      ],
+      "confidence": "high",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "total": 19,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "00b75e39adf6",
+      "api_calls": 41,
+      "input_tokens": 112920,
+      "output_tokens": 8246,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0814848,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match:3": {
+    "job": {
+      "game_id": "gem_match",
+      "name": "Gem Match",
+      "group": "existing",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 3,
+      "functionality": 9,
+      "willingness_to_continue": 2,
+      "engagement_reason": "Despite repeated attempts (40+ swap actions), no successful matches, scoring, or cascades were triggered. There is only one board layout and no evidence of challenge progression, as every move failed to register a match. Feedback is limited to gem selection, with no reward or response for moves.",
+      "functionality_reason": "Controls for gem selection and swapping are responsive, and the interface accurately reflects user input. No evidence of visual glitches, bugs, or input issues. However, the lack of functional feedback or game progression from valid moves reduces practical clarity\u2014moves do not appear to actually function as intended for matching.",
+      "willingness_reason": "With every attempted legal swap failing to result in a match or a score change, player motivation to continue is extremely low. There is no sign of progression, success, or reward, and goals remain unresolved.",
+      "pros": [
+        "Visually clear gem grid with highlighted selection.",
+        "Responsive to swap actions.",
+        "Simple and intuitive core mechanic."
+      ],
+      "cons": [
+        "No matches or scoring after numerous valid-looking swap attempts.",
+        "No rewarding feedback or sense of progression.",
+        "Stagnant gameplay loop creates frustration.",
+        "Obscure, possibly bugged match detection."
+      ],
+      "evidence": [
+        "step:1-40 All swap attempts resulted in no score, move, or match.",
+        "step:40 Final screenshot confirms score remains 0, moves 20, best 0, despite gem swaps.",
+        "step:27,31,35,39 Multiple clear descriptions of swapping likely matching groups with no effect."
+      ],
+      "limitations": [
+        "Cannot fully verify cause of matching failure (game bug, rules, unwinnable board, or input misalignment).",
+        "Assessment assumes swaps were legal per game rules and accurately automates user intent.",
+        "No manual exploration of edge-case moves or full board state beyond visible screenshots and text."
+      ],
+      "confidence": "high",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "total": 14,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "5068f61caa71",
+      "api_calls": 41,
+      "input_tokens": 107770,
+      "output_tokens": 8616,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0796824,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match_modified:5": {
+    "job": {
+      "game_id": "gem_match_modified",
+      "name": "Gem Match (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 4,
+      "functionality": 9,
+      "willingness_to_continue": 3,
+      "engagement_reason": "The session saw very limited success in forming matches, with only one match and cascade in nearly 40 separate swap attempts. This led to a lack of variety, challenge, and satisfaction, as almost every move resulted in failure and the feedback was repetitive. The gameplay became monotonous and frustrating due to this lack of progress or reward, reducing both challenge and the sense of meaningful decisions aside from sheer persistence.",
+      "functionality_reason": "Controls and user feedback (both visual and textual) worked consistently. Every legal swap was executed and the game accurately provided feedback such as 'No match \u2014 try another swap.' When a match did occur, appropriate feedback and scoring were given. No evidence of bugs or misinterpreted input appears. The only minor note is the game's high resistance to match creation, but this likely stems from random or poorly generated boards rather than broken functionality.",
+      "willingness_reason": "After 40 turns, only 1 match and cascade was achieved, making progress unsatisfying and frustrating. The lack of incremental score and minimal sense of achievement would make replay or further play unlikely unless the random board generation was improved. Unresolved goals remain (clear matches, higher scores), but the slow rate of progress discourages continued play.",
+      "pros": [
+        "Controls are responsive and swaps are consistently recognized.",
+        "Clear and immediate feedback about matches or lack thereof.",
+        "Visuals are colorful and distinct, making gems easy to identify.",
+        "Game objective and rules are immediately clear."
+      ],
+      "cons": [
+        "Extremely low rate of matches leads to frustration and diminishes engagement.",
+        "Most swaps yield no progress, making meaningful decision-making feel pointless.",
+        "Little sense of progression or reward during most of the session.",
+        "Potential issues with how the gem board is initially randomized or generated."
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "The evaluation is based solely on a single session; results could vary with a different initial board.",
+        "Only evidence from observed gameplay was used; no information about underlying algorithms (such as board seeding/validity enforcement) was available.",
+        "Assumes swap selection is legal and reasonable based on visible opportunities, but does not account for random bad luck across long stretches."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "total": 16,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "11de96064e48",
+      "api_calls": 41,
+      "input_tokens": 112006,
+      "output_tokens": 9392,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.08477679999999999,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort_modified:1": {
+    "job": {
+      "game_id": "water_sort_modified",
+      "name": "Water Sort (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "insufficient_evidence",
+      "engagement": null,
+      "functionality": null,
+      "willingness_to_continue": null,
+      "engagement_reason": "No actual gameplay was observed. The player was unable to proceed past the intro overlay and START button despite multiple attempts, so there was no opportunity to evaluate the challenge, variety, decision-making, or feedback of the core game.",
+      "functionality_reason": "The only observed UI was an intro overlay with a START button. Despite repeated clicking, scrolling, and key presses, the game never started and no tubes or colored water appeared for interaction. The basic functionality required to enter gameplay was not accessible, possibly due to a bug or loading issue.",
+      "willingness_reason": "Since the core game was never reached and no progress was made, there were no goals to pursue, no progression, and thus no motivation to continue.",
+      "pros": [
+        "Clear instructions on how to play are visible on the intro screen."
+      ],
+      "cons": [
+        "Game never progressed past intro/start overlay.",
+        "No gameplay or interactivity with puzzle elements.",
+        "Potential bug preventing level from loading."
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "limitations": [
+        "No colored tubes or puzzle state observed.",
+        "All attempts to start gameplay failed.",
+        "Assessment limited to intro/overlay UI only."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "total": null,
+      "steps": 15,
+      "automation_errors": [],
+      "session_id": "275eb29a9797",
+      "api_calls": 16,
+      "input_tokens": 42457,
+      "output_tokens": 2310,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.031466,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 15
+    }
+  },
+  "2048_modified:2": {
+    "job": {
+      "game_id": "2048_modified",
+      "name": "2048 (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The session included meaningful and strategic decisions, active merges, and a steady progression of tile complexity (e.g., building up to 32 tiles, utilizing bonus mechanics for tile placement strategy), with a moderate variety of outcomes and gameplay depth witnessed over 34 moves.",
+      "functionality_reason": "No bugs or functional issues were apparent throughout the session. Controls responded as expected; score, move count, and board updates worked and reflected player input. UI feedback (score, merges, bonus points) appeared clear after each move.",
+      "willingness_reason": "There are clear, unresolved gameplay goals (reaching 2048 tile, optimizing score/strategy). The player made evident progress (best and current score 238, growing tile values), and the persistent challenge and board dynamics support strong replay and continued engagement.",
+      "pros": [
+        "Clear visual feedback and board state after each move",
+        "Strategic depth with bonus reward for tile placement",
+        "Responsive controls\u2014each move accurately updates the board",
+        "Session supports ongoing progression and multiple strategies"
+      ],
+      "cons": [
+        "Occasional repeated moves did not result in meaningful board changes (e.g., merges not possible for some actions)",
+        "Brief loss of position for highest-value tile, interrupting bonus continuity",
+        "Board congestion can occasionally result in fewer tactical options"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        6,
+        10,
+        13,
+        15,
+        18,
+        20,
+        26,
+        27,
+        32,
+        34,
+        37,
+        39,
+        40
+      ],
+      "limitations": [
+        "Assessment based solely on visible user interactions and board changes, not underlying code.",
+        "Cannot fully verify timing or input lag, but no evidence of it.",
+        "Cannot confirm long-term performance or advanced late-game behavior beyond session length."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "total": 26,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "eb70672ebc39",
+      "api_calls": 41,
+      "input_tokens": 232714,
+      "output_tokens": 8913,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1576584,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match:4": {
+    "job": {
+      "game_id": "gem_match",
+      "name": "Gem Match",
+      "group": "existing",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 2,
+      "functionality": 9,
+      "willingness_to_continue": 1,
+      "engagement_reason": "Despite a full board of varied gems and 40 swap attempts, the session produced no matches, no points, and no cascades. The game lacked variety and challenge since all attempted moves resulted in 'No match \u2014 try another swap,' thus providing no meaningful or satisfying decisions or feedback. There was no progression or evidence of reward.",
+      "functionality_reason": "The interface responded accurately to every user swap attempt; swaps occurred as intended and feedback appeared correctly. No visible bugs, interface glitches, or input issues were present. However, the board appears to have been generated in a way that made it unwinnable or broken in gameplay logic (no matches possible), which detracts slightly but not fatally from usability.",
+      "willingness_reason": "With no apparent way to score points or make progress and every action resulting in 'No match,' the session was frustrating and tedious. This provided no incentive to continue or replay without a new board or assurance that matches are possible.",
+      "pros": [
+        "Clear and visually appealing interface",
+        "Immediate and consistent feedback after each swap",
+        "No technical bugs or crashes observed"
+      ],
+      "cons": [
+        "Initial board appears to be unwinnable (no possible matches)",
+        "No progression or reward from any action",
+        "Repetitive negative feedback with no variation"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Cannot confirm every possible swap permutation, but 40 attempts and visual inspection strongly suggest no matches are possible on the initial board.",
+        "Assessment is based strictly on observed gameplay session; no knowledge of deeper logic, shuffle algorithms, or intended mechanics was available."
+      ],
+      "confidence": "high",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "total": 12,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "36036b185fed",
+      "api_calls": 41,
+      "input_tokens": 110650,
+      "output_tokens": 9205,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.08294,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban_modified:3": {
+    "job": {
+      "game_id": "retroban_modified",
+      "name": "Retroban (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 9,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The game presents clear, progressively challenging Sokoban-style puzzles with time constraints requiring strategy in crate movement, path planning, and efficient decision-making. The timer adds pressure and urgency, enhancing engagement. Levels introduce new layouts and require the player to optimize their actions.",
+      "functionality_reason": "Controls are simple (arrow keys) and responsive according to the session logs. The game provides instant feedback for moves, puzzle state, and updates the timer reliably. There were no major bugs or input issues observed. Game rules and objectives are clear from visual layout and progression.",
+      "willingness_reason": "The presence of constantly escalating challenge and visible, unresolved puzzles creates a strong incentive to continue. There is a clear sense of progression, and with additional levels and limited time, the desire to retry for better results or to see further stages is high.",
+      "pros": [
+        "Simple, intuitive controls with immediate feedback.",
+        "Progressively challenging puzzles requiring strategy.",
+        "Clear visual cues for goals (green target spots, movable crates).",
+        "Effective time-based challenge to increase tension and replay value.",
+        "Quick level restarts and transitions encourage persistent play."
+      ],
+      "cons": [
+        "Repeated mechanics may become repetitive after many levels.",
+        "No hints or in-game guidance if a player gets stuck.",
+        "Time pressure may be stressful for some players."
+      ],
+      "evidence": [
+        2,
+        3,
+        9,
+        11,
+        16,
+        28,
+        30,
+        32,
+        40
+      ],
+      "limitations": [
+        "Session covers only early-stage levels; later difficulty variations or additional mechanics are unknown.",
+        "Assessment is based on visual analysis and step logs without access to audio, animations, or extended playtime.",
+        "Gameplay depth and replay value may differ on higher levels, which were not reached within this session."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "total": 25,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "5637dfe4e8ae",
+      "api_calls": 41,
+      "input_tokens": 89133,
+      "output_tokens": 6477,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0632196,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban_modified:1": {
+    "job": {
+      "game_id": "retroban_modified",
+      "name": "Retroban (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 9,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The game presents a clear Sokoban-style box-pushing puzzle with a visible timer, compelling the player to solve the puzzle under time pressure. The player is required to make strategic and sequential movements to avoid getting boxes stuck and reach the solution, which provides challenge and variation in decisions. However, only one puzzle is visible so far and repetition or further complexity is not yet shown.",
+      "functionality_reason": "The controls (arrow keys) respond as expected, moving the player and boxes within the constraints of the puzzle. There are clear visual cues for objectives (green Xs, boxes, walls), and the timer functionally decreases with time. No bugs or unclarity in controls are observed. The only minor ambiguity comes from the level transition or completion state, which could be more explicit.",
+      "willingness_reason": "The current session shows one level in progress, and the timed component as well as the promise of additional levels implies replay value and a reason to continue. The goal is not yet fully completed, which naturally encourages further play. That said, motivation to continue would depend on increasing challenge or new mechanics, which are not yet demonstrated within this session.",
+      "pros": [
+        "Clear objective and visual cues",
+        "Responsive and intuitive controls",
+        "Real-time feedback via timer",
+        "Classic and challenging puzzle format"
+      ],
+      "cons": [
+        "Unclear level completion/transition feedback",
+        "Only one puzzle layout demonstrated so far",
+        "Potential for repetitive gameplay if variety does not increase"
+      ],
+      "evidence": [
+        "step:2 - box-pushing puzzle grid, timer starts",
+        "step:4 - player navigates to push boxes",
+        "step:6 - box placed on target, game state updates",
+        "step:18 - both boxes on targets, timer running, no explicit level completion"
+      ],
+      "limitations": [
+        "Only one level is shown; cannot assess progression or later difficulty.",
+        "No explicit level clear/next level message was seen in this playthrough.",
+        "Not all edge control cases (restart, undo) are tested here."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Retroban/",
+      "total": 23,
+      "steps": 18,
+      "automation_errors": [],
+      "session_id": "d7636c4bc9d9",
+      "api_calls": 19,
+      "input_tokens": 37052,
+      "output_tokens": 2855,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.028960000000000007,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 18
+    }
+  },
+  "gem_match_modified:2": {
+    "job": {
+      "game_id": "gem_match_modified",
+      "name": "Gem Match (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 5,
+      "functionality": 8,
+      "willingness_to_continue": 6,
+      "engagement_reason": "After more than 30 move attempts, only a single successful match-and-cascade was achieved, resulting in modest feedback and slow progress. The initial gameplay offered little challenge or variety, as most swaps did not lead to valid matches, causing repeated feedback of 'No match \u2014 try another swap.' While there was eventual positive feedback for a successful match, the experience was mostly repetitive and minimally rewarding in this session.",
+      "functionality_reason": "The UI responded to inputs, tracked score and moves accurately, and gave clear textual feedback. A single successful swap confirmed functioning match detection. However, the extremely high percentage of swap attempts resulting in 'No match' despite candidate alignments suggests possible detection or board-generation limitations, or a design that creates few available moves for the player. No crashes or serious bugs were seen.",
+      "willingness_reason": "The successful score and cascade provided some motivation to continue. However, the large number of failed swap attempts before seeing progress, slow pace, and minimal sense of progression reduce replay appeal. Unmet goals (higher scores, more matches, combo chains) may entice further play, but frustration is likely unless match frequency improves.",
+      "pros": [
+        "Clear rules and instructions",
+        "Responsive controls and input feedback",
+        "Board and scoring update correctly",
+        "Satisfying (though rare) feedback for valid matches"
+      ],
+      "cons": [
+        "Very few apparent valid moves on each board",
+        "Most player actions are met with negative ('no match') feedback",
+        "Slow or minimal progression and limited challenge/variety",
+        "Potential frustration due to many failed attempts before any success"
+      ],
+      "evidence": [
+        "steps 1-31: Over 30 swap attempts met with 'No match \u2014 try another swap,' with no score or move change.",
+        "step 31 outcome, 32 observation: First match yields score 60, moves -1; board refreshes and feedback is positive.",
+        "steps 32-40: Attempts post-successful match yield either further 'no match' results or repeated similar feedback; no new score changes.",
+        "final screenshot: Board is stable, showing score 60, moves 19, best 60, matching details described above."
+      ],
+      "limitations": [
+        "Potential issues with board generation (few matches possible, possible bug or poor shuffling)",
+        "Only a single match/cascade observed across extended session",
+        "Player strategy limited by apparently matchless boards and repeated unsuccessful swaps"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "total": 19,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "3180a53b8698",
+      "api_calls": 41,
+      "input_tokens": 111240,
+      "output_tokens": 9183,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0835472,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort_modified:3": {
+    "job": {
+      "game_id": "water_sort_modified",
+      "name": "Water Sort (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "insufficient_evidence",
+      "engagement": null,
+      "functionality": null,
+      "willingness_to_continue": null,
+      "engagement_reason": "The available evidence shows repeated return to the game's introduction screen and menu navigation without any successful gameplay, moves, or feedback loops recorded.",
+      "functionality_reason": "There is no sustained or meaningful confirmation of game mechanics functioning as intended; tubes were not visible nor were any successful actions or results registered in actual gameplay.",
+      "willingness_reason": "No progress, moves, or feedback occurred to enable evaluation of progression or desire to continue.",
+      "pros": [],
+      "cons": [],
+      "evidence": [
+        39,
+        40
+      ],
+      "limitations": [
+        "No game rounds, moves, or tube interactions completed in evidence.",
+        "No conclusive gameplay feedback or state changes to assess.",
+        "All observations are from the intro screen; cannot assess engagement or replay value."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "total": null,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "fb4176c413cb",
+      "api_calls": 41,
+      "input_tokens": 124466,
+      "output_tokens": 8027,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.08639920000000001,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048_modified:5": {
+    "job": {
+      "game_id": "2048_modified",
+      "name": "2048 (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 9,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "Actual gameplay included many successful merges, clear progression strategies, and active pursuit of the bonus mechanic (positioning the highest tile in the bottom-left corner). There was variety in moves, consecutive merges (2s, 4s, 8s, 16s, and two 32s aligned for an immediate 64 merge), and thoughtful board management maximizing space and opportunity. Feedback was immediate and comprehensible after each move.",
+      "functionality_reason": "No bugs or interface issues were observed. Controls (arrow keys) worked as expected on every move, and merges were reflected instantly on the board. Score, move count, and bonuses updated correctly; the bonus tile rule was always fairly applied. Visual clarity was maintained, and input responsiveness didn't lag. The system properly ignored non-productive moves.",
+      "willingness_reason": "There is evident opportunity for progression and higher scores, as the next move enables a 64 tile, and the board still has space for new merges. The bonus mechanic remains engaging, and the session did not reach a terminal state, so unresolved goals (like reaching 2048 or higher scores) offer strong replay and continuation value.",
+      "pros": [
+        "Challenging, strategic gameplay with multiple merging opportunities",
+        "Bonus system (highest tile in corner) adds an extra layer of optimization",
+        "Instant feedback and clear scoring/move metrics",
+        "Smooth, reliable controls throughout session",
+        "Engaging progression, not stalled or repetitive"
+      ],
+      "cons": [
+        "Possible risk of board congestion with many high-value and low-value tiles mixed",
+        "Mistimed moves could potentially lose the bonus, requiring careful planning"
+      ],
+      "evidence": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Evaluation is based solely on this session's evidence; does not include sound or animation feedback quality.",
+        "Cannot assess performance in extreme late-game or rare edge cases from this play alone.",
+        "Interpretation limited to screenshots, not direct interaction or full accessibility review."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "total": 28,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "f31cf61dbfa3",
+      "api_calls": 41,
+      "input_tokens": 236943,
+      "output_tokens": 9549,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1617004,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort:5": {
+    "job": {
+      "game_id": "water_sort",
+      "name": "Water Sort",
+      "group": "existing",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 5,
+      "functionality": 6,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The game finally became interactive with pouring moves registering and meaningful color-sorting decisions possible. There is some variety and challenge, but much of the session was spent in unresponsive or demo mode, limiting the full depth of engagement.",
+      "functionality_reason": "For a significant portion, input actions failed to register pours or update the moves counter, and interface buttons like UNDO and RESTART were disabled. Once interaction became possible, the controls were clear and responsive, but the initial experience points to either a loading, demo, or other technical barrier.",
+      "willingness_reason": "Now that the game is interactive, there is a clear path to continue sorting colors, and the presence of multiple tubes, undo/restart, and a moves counter provides ongoing goals and replay value. However, initial friction with unresponsive controls might discourage some players.",
+      "pros": [
+        "Colorful, intuitive puzzle mechanics",
+        "Clear undo and restart controls once active",
+        "Progression via moves and best score system",
+        "Simple, visually clear interface"
+      ],
+      "cons": [
+        "Long initial period of non-interactivity or technical blockage",
+        "No immediate feedback for invalid or failed clicks initially",
+        "Enabling interaction required non-obvious actions",
+        "Early session friction may be frustrating"
+      ],
+      "evidence": [
+        "steps 1-31: repeated attempts to interact with tubes and UI with no success",
+        "step 32: first successful pour, move registered, controls enabled",
+        "steps 33-40: subsequent pours possible, puzzle is responsive and proceeds as intended"
+      ],
+      "limitations": [
+        "Assessment limited by initial lack of interactivity and uncertainty if due to game design or automation/tool setup",
+        "Engagement score could be higher if the entire play session had been interactive",
+        "Session does not include completion of a puzzle so long-term progression is not fully assessed"
+      ],
+      "confidence": "high",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "total": 18,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "a786c9242347",
+      "api_calls": 41,
+      "input_tokens": 118889,
+      "output_tokens": 9168,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0869316,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort:2": {
+    "job": {
+      "game_id": "water_sort",
+      "name": "Water Sort",
+      "group": "existing",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 3,
+      "functionality": 3,
+      "willingness_to_continue": 2,
+      "engagement_reason": "Some initial engagement from puzzle mechanics (pouring colored liquids) and an incrementing moves counter for the first action. However, nearly all interactions are hampered by a bug: only the first move is counted, and all further actions fail to progress the puzzle meaningfully. Players are blocked from completing the level, and Undo/Restart remain nonfunctional.",
+      "functionality_reason": "After the initial move, the game state freezes: Undo and Restart buttons are disabled, moves counter doesn't increment for subsequent correct actions, and solutions are impossible. The UI remains responsive to clicks, but only for visual tube updates; game logic is broken after one move.",
+      "willingness_reason": "Given the severe freeze after the first move and the inability to progress or reset, willingness to continue is very low. No clear path to completion or meaningful replay value until the bug is fixed.",
+      "pros": [
+        "Appealing, simple visual style",
+        "Clear core mechanic (pour colored liquids according to rules)",
+        "Moves are counted for the initial action"
+      ],
+      "cons": [
+        "Severe game-breaking bug: puzzle freezes after one move",
+        "Undo and Restart never enable",
+        "No way to progress or solve the puzzle",
+        "No feedback or messaging about the error",
+        "Partial visual responsiveness may mislead players"
+      ],
+      "evidence": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "limitations": [
+        "Scoring only covers actual observed gameplay (level 1, session only)",
+        "Assessment is based on visual interaction and reported UI state; source code or backend logic not analyzed",
+        "No observation possible past the broken state; cannot assess higher levels or full feature set"
+      ],
+      "confidence": "high",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "total": 8,
+      "steps": 33,
+      "automation_errors": [],
+      "session_id": "7a68c7fc81d7",
+      "api_calls": 34,
+      "input_tokens": 98911,
+      "output_tokens": 7563,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.07308279999999999,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 33
+    }
+  },
+  "water_sort_modified:5": {
+    "job": {
+      "game_id": "water_sort_modified",
+      "name": "Water Sort (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "insufficient_evidence",
+      "engagement": null,
+      "functionality": null,
+      "willingness_to_continue": null,
+      "engagement_reason": "No gameplay beyond the start screen was completed. No pours were successfully registered, and the game remained on the introductory instructions without evidence of progression, variety, challenge, or meaningful decisions.",
+      "functionality_reason": "The observed session never advanced past the start screen, and no pouring actions were registered. Thus, there is no basis to evaluate controls, clarity, responsiveness, or bugs relative to gameplay.",
+      "willingness_reason": "There was no opportunity to observe progression, replay value, or unresolved goals being worked towards since gameplay did not occur past the instruction screen.",
+      "pros": [],
+      "cons": [],
+      "evidence": [
+        1,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "No successful pouring or gameplay occurred beyond instructions.",
+        "Unable to observe tube interactions, move registration, or challenge progression.",
+        "Possible UI activation or technical input issues prevented proper session."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "total": null,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "c4daf0ff6060",
+      "api_calls": 41,
+      "input_tokens": 126393,
+      "output_tokens": 9398,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.090754,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match_modified:4": {
+    "job": {
+      "game_id": "gem_match_modified",
+      "name": "Gem Match (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 6,
+      "functionality": 8,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The gameplay session involved solving a Sokoban-style puzzle (Retroban) which required planning, spatial reasoning, and offered a clear goal of moving crates onto target spots. However, only a single, simple level was played and no new challenge or variety emerged in this session, limiting ongoing excitement.",
+      "functionality_reason": "Movement controls (arrow keys) worked as expected, the interface responded to player inputs, the timer and objectives were clear, and there were no apparent bugs. Nevertheless, 'Enter' key presses after completion did not visibly register level completion or progression.",
+      "willingness_reason": "With the puzzle correctly solved (both crates on targets and time remaining), it is reasonable to expect some interest in advancing or replaying further levels. However, a lack of confirmation or advancement to the next level reduces motivation to continue without restarting.",
+      "pros": [
+        "Clear puzzle objective (move crates to targets).",
+        "Responsive and intuitive controls.",
+        "Functional timer for time-based challenge.",
+        "Immediate visual feedback on actions.",
+        "Puzzle solved through logical planning."
+      ],
+      "cons": [
+        "No confirmation or next-level prompt upon puzzle solution.",
+        "Repetitive feedback when a different game (Gem Match) failed to load.",
+        "Only a single, simple level was experienced.",
+        "No apparent progression or reward feedback.",
+        "Lack of in-game instructions on how to advance after solving a level."
+      ],
+      "evidence": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Only one level of Retroban was observed; no evidence of increasing challenge, variety, or full progression.",
+        "Gem Match failed to load, so its gameplay could not be rated.",
+        "No explicit win or advance prompt was shown after puzzle completion.",
+        "Assessment is based solely on observed play within a single session; long-term replay value and difficulty scaling are unknown."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Gem_Match/",
+      "total": 21,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "7c930cf7a04e",
+      "api_calls": 41,
+      "input_tokens": 104184,
+      "output_tokens": 7856,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.07581440000000002,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban:3": {
+    "job": {
+      "game_id": "retroban",
+      "name": "Retroban",
+      "group": "existing",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 7,
+      "functionality": 8,
+      "willingness_to_continue": 7,
+      "engagement_reason": "The gameplay required logical planning and experimentation, especially in finding ways to move the boxes onto the target spots within a compact and challenging maze. Engagement is moderately high, as the player had meaningful decisions to make and puzzle elements provided an ongoing challenge, though the repeated trial-and-error in a constrained level slightly reduces variety.",
+      "functionality_reason": "Core controls (arrow keys for movement, interaction with puzzle environment) were reliable and responsive. Control icons were clearly depicted. There were no observed bugs or glitches, and the game logic for movement and pushing boxes functioned correctly except for some possible minor confusion when interacting with the start screen.",
+      "willingness_reason": "Progress toward solving the puzzle was visible, with one box already on the target and ongoing attempts to solve the second. The unresolved goal (placing the second box) encourages further play. The logical structure and progression hint at potential replayability, though the limited apparent variety in this level slightly tempers willingness to continue.",
+      "pros": [
+        "Challenging Sokoban-inspired puzzles with clear win conditions",
+        "Responsive and intuitive controls",
+        "Visual clarity of goals (green Xs) and obstacles",
+        "Puzzle design demands strategic planning and problem-solving"
+      ],
+      "cons": [
+        "Start screen sometimes blocked play and required extra clicks",
+        "Corridors can be very tight, leading to trial-and-error movement",
+        "May become repetitive if level/visual variety is limited"
+      ],
+      "evidence": [
+        16,
+        19,
+        20,
+        22,
+        24,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Only one level's play observed; no evidence on variety of later levels",
+        "No audio or time-based feedback observed",
+        "Automation cannot judge level completion feedback",
+        "Cannot fully assess puzzle complexity variance from sample"
+      ],
+      "confidence": "high",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "total": 22,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "7d998acc5d83",
+      "api_calls": 41,
+      "input_tokens": 83285,
+      "output_tokens": 6898,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.060798800000000014,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban:1": {
+    "job": {
+      "game_id": "retroban",
+      "name": "Retroban",
+      "group": "existing",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 8,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The game provides meaningful decisions through Sokoban-style box-pushing puzzles, with each level introducing new spatial challenges. The feedback is clear: visual changes occur immediately on valid moves, level/score numerics advance upon puzzle completion, and the maze designs require planning and problem-solving. Although levels get more challenging, some repeated attempts indicated the game's puzzles are non-trivial and maintain the player's interest.",
+      "functionality_reason": "Core controls (arrow keys) work reliably for moving the character and pushing boxes, with direct and responsive action for legal moves. The UI is clear: walls, boxes, goals, and the character are distinct. Level progression is immediate and visually confirmed. However, initial interaction with the welcome modal required pressing 'Enter' rather than the expected clickable button, an inconsistency in input handling that could confuse some players. No critical bugs were observed during normal gameplay beyond this modal issue.",
+      "willingness_reason": "Progression indicators (level increases, persistent layout changes, and unresolved puzzles) build motivation to continue, as each successive puzzle represents a concrete unresolved goal. The steadily increasing difficulty and variety of layouts add replay value. The puzzles are not instantly solvable, inviting repeated play and experimentation.",
+      "pros": [
+        "Engaging Sokoban-style puzzles with clear objectives",
+        "Immediate feedback for valid moves and level progress",
+        "Challenging variety and increasing puzzle complexity",
+        "Reliable and responsive movement controls"
+      ],
+      "cons": [
+        "Initial welcome modal inconsistent with mouse/keyboard input expectations",
+        "No in-game instructions observed for controls",
+        "No explicit resets or undo/redo mechanics apparent"
+      ],
+      "evidence": [
+        4,
+        5,
+        6,
+        15,
+        17,
+        18,
+        25,
+        28,
+        34,
+        40
+      ],
+      "limitations": [
+        "Automation cannot confirm if there are later puzzle mechanics or power-ups",
+        "No audio/animation feedback assessment possible",
+        "Cursor/mouse button interaction on modal was nonfunctional"
+      ],
+      "confidence": "high",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "total": 24,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "054d7094565f",
+      "api_calls": 41,
+      "input_tokens": 83228,
+      "output_tokens": 6931,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.061108800000000005,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort_modified:4": {
+    "job": {
+      "game_id": "water_sort_modified",
+      "name": "Water Sort (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "insufficient_evidence",
+      "engagement": null,
+      "functionality": null,
+      "willingness_to_continue": null,
+      "engagement_reason": "No Water Sort gameplay was observed: only navigation attempts and repeated loading of the 2048 interface. There were no puzzles, moves, or game decisions to evaluate for engagement.",
+      "functionality_reason": "Despite multiple clicks and keyboard navigation attempts, the Water Sort game could not be accessed. The interface repeatedly loaded the 2048 game. No Water Sort controls, puzzles, or UI appeared in the latest or previous steps.",
+      "willingness_reason": "The game never progressed beyond arcade menu navigation or switching to the 2048 game. Without access to Water Sort or observable progression, willingness to continue cannot be assessed.",
+      "pros": [],
+      "cons": [
+        "Water Sort game not accessible from observed interface.",
+        "Repeated navigation only showed the 2048 game.",
+        "No Water Sort puzzle or control elements appeared."
+      ],
+      "evidence": [
+        17,
+        25,
+        26,
+        27,
+        33,
+        37,
+        40
+      ],
+      "limitations": [
+        "Assessment limited by inability to access Water Sort gameplay.",
+        "Navigation may fail if UI or links are broken or have hidden dependencies.",
+        "Automation may not mimic all real user interactions (e.g., page reloads, browser-level navigation)."
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/Water_Sort/",
+      "total": null,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "9bce6b4156e9",
+      "api_calls": 41,
+      "input_tokens": 152967,
+      "output_tokens": 7017,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.104766,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048_modified:3": {
+    "job": {
+      "game_id": "2048_modified",
+      "name": "2048 (Modified)",
+      "group": "own",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "Gameplay provided consistent, meaningful decisions with both challenge and variety: multiple merge strategies, special corner-bonus rule, consolidation tactics, and the push to improve the highest tile. Frequent merges and the elusive repositioning of the largest tile amplified tension and required planning, which maintained engagement.",
+      "functionality_reason": "All moves were executed as intended. No bugs, control delays, or response issues were observed. Game state updates, scorekeeping, special scoring condition (bonus points for highest tile in bottom-left) and feedback all worked reliably and clearly. Undo, AI, and new game options are visible and available.",
+      "willingness_reason": "The run demonstrates the potential for higher scores, new merge possibilities, and recovery from board stalling. With no unwinnable state and ongoing merge opportunities, the player is incentivized to continue and optimize strategy, especially to achieve the core 2048 tile target.",
+      "pros": [
+        "Clear progression and merge feedback",
+        "Unique bonus rule rewards strategy",
+        "No control or scoring bugs",
+        "Undo and AI assistance available",
+        "Accessible interface and visible stats"
+      ],
+      "cons": [
+        "Potential for board stalling when merges aren't possible",
+        "Difficulty moving highest tile into bonus position can create deadlock",
+        "Early-game can feel repetitive before larger tiles emerge"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Player did not reach an endgame state (loss or win)",
+        "No test of undo or AI features",
+        "Did not prove ability to break out of local stalling pattern",
+        "No edge-case/bug testing (e.g., rapid input, invalid inputs)"
+      ],
+      "confidence": "high",
+      "url": "https://sophiawelsh.github.io/Stats_261_Bonus_Project/2048/",
+      "total": 27,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "455bbd696bea",
+      "api_calls": 41,
+      "input_tokens": 237669,
+      "output_tokens": 9358,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1616516,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048:1": {
+    "job": {
+      "game_id": "2048",
+      "name": "2048",
+      "group": "existing",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The session showed steady progression with frequent merges, strategic play focusing on cluster consolidation, and meaningful decision-making to maintain or recover optimal board states. The session involved tile merges, placement management, and periodic shifts in tactics based on board changes, providing variety and challenge.",
+      "functionality_reason": "No evidence of bugs, control issues, or interface problems. All moves (arrow keys) executed correctly and the game state consistently updated as expected. Feedback is immediate through board and score changes.",
+      "willingness_reason": "There is clear room for ongoing progression, with high tiles not yet near the final target (2048). The player\u2019s strategies yield improvement with every move, creating motivation for continued play and potential replay to achieve higher scores.",
+      "pros": [
+        "Smooth, responsive controls",
+        "Immediate and clear feedback after each move",
+        "Meaningful strategic choices and variety in board development",
+        "Room for long-term progression and replay",
+        "Undo and AI options available"
+      ],
+      "cons": [
+        "No major merges (like 64, 128, or 256) achieved yet in this session",
+        "Cluster management sometimes disrupted by failed or ineffective moves",
+        "Long-term session could become repetitive if similar strategies are used each time"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Single short session\u2014does not confirm sustained long-term engagement",
+        "Does not test UI elements beyond keyboard controls",
+        "Does not represent difficulty at higher tile values or end-game scenarios",
+        "Model cannot verify user emotions or external interruptions"
+      ],
+      "confidence": "high",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "total": 26,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "14a41fc3e357",
+      "api_calls": 41,
+      "input_tokens": 218662,
+      "output_tokens": 8259,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1478104,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048:2": {
+    "job": {
+      "game_id": "2048",
+      "name": "2048",
+      "group": "existing",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 8,
+      "engagement_reason": "The session demonstrates a variety of moves and strategic merges that are core to 2048 gameplay. Clustering of large tiles, the need to plan merges, and periodic successful merges yield meaningful decisions and feedback. The increasing tile values and space management add challenge and variety throughout the play session.",
+      "functionality_reason": "Controls respond as expected with no evident glitches or failures: every arrow key corresponds to a legal move or is properly ignored if it causes no change. The interface displays all necessary information clearly (score, moves, timer, instructions). UI elements such as undo and mode switching are visible, and tile movement/merging logic appears correct.",
+      "willingness_reason": "The maximum achieved tile (16) and score (176) are far below the win condition (2048), with additional room for merges and progression left on the board. The player has clear next steps and the board is in a recoverable state, supporting good replay and continuation value.",
+      "pros": [
+        "Strategic options for how to cluster and merge tiles",
+        "Responsive input and UI feedback",
+        "Continuous scoring and visible progression",
+        "Undo and AI assist options present"
+      ],
+      "cons": [
+        "Some repetitive board states due to challenging merges",
+        "No major milestone tiles reached yet",
+        "Limited visual or auditory effects due to muted settings"
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Session does not reach late-game or win/loss state",
+        "Some evidence on possible move variety limited by clustering strategy",
+        "No demonstration of input errors or mis-clicks"
+      ],
+      "confidence": "high",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "total": 26,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "dcf0bb5325f9",
+      "api_calls": 41,
+      "input_tokens": 221468,
+      "output_tokens": 8626,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1505344,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048:4": {
+    "job": {
+      "game_id": "2048",
+      "name": "2048",
+      "group": "existing",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "trial": 4,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "The gameplay session demonstrated compelling decision-making with meaningful merges and consolidation of high tiles on one side, as well as a variety of move outcomes (shifts, merges, and new tile appearances). The session maintained player interest through rising complexity, challenging board states, and a continual sense of progress, evidenced by growing tile values and incremental score gains.",
+      "functionality_reason": "No bugs or control issues were observed. All moves produced logical, expected outcomes with immediate visual feedback. Interface responsiveness was consistent throughout, supporting smooth play. Tile merges, movement, and score updates behaved as designed.",
+      "willingness_reason": "The game state is still highly playable, with empty board spaces and multiple potential merges. The increasing tile values and evolving board indicate clear, unfinished goals (reaching higher-value tiles and ultimately 2048), making it enticing to continue. The player is still engaged and making progress.",
+      "pros": [
+        "Strategic depth and chaining opportunities from merges",
+        "Clear feedback for moves and score changes",
+        "No apparent bugs or unresponsive controls",
+        "Ongoing challenge with potential for higher scores and larger tiles",
+        "Undo and AI features visible for extended play possibilities"
+      ],
+      "cons": [
+        "No immediate large-value merges available; mobility could become constrained as play continues",
+        "The pace of tile progression and merging may feel slow for some"
+      ],
+      "evidence": [
+        "step 31",
+        "step 32",
+        "step 34",
+        "step 36",
+        "step 38",
+        "step 40"
+      ],
+      "limitations": [
+        "Only observed short-to-medium term play (38 moves, sub-4 minutes), not full game/2048 tile",
+        "Cannot assess sound or animation as evidence indicates they are off",
+        "Session covers just one starting board/configuration"
+      ],
+      "confidence": "high",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "total": 27,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "b5d7abcba78e",
+      "api_calls": 41,
+      "input_tokens": 220715,
+      "output_tokens": 8273,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.1485724,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "gem_match:5": {
+    "job": {
+      "game_id": "gem_match",
+      "name": "Gem Match",
+      "group": "existing",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "trial": 5,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 6,
+      "functionality": 9,
+      "willingness_to_continue": 5,
+      "engagement_reason": "Gameplay provides some challenge via searching for possible matches and triggering occasional cascades, and meaningful decisions around which gems to swap. However, long runs of failed swaps (step 2-9, steps 22-35) suggest possible board generation or state stagnation, reducing variety and flow. Feedback is clear, but engagement is undermined by lengthy dry spells.",
+      "functionality_reason": "Controls for swapping gems consistently register actions (step evidence shows all clicks are executed), visual and textual feedback for success or failure is immediate, and the interface remains responsive. No bugs or technical issues are found in play evidence. Instructions and messages are clear.",
+      "willingness_reason": "Progression is slow, with multiple moves not producing matches (especially between steps 22 and 35), leading to a moderate sense of grind. While successful cascades eventually occur, frequent unproductive moves work against replay value and the desire to continue. There are unresolved goals (score, best), but long matchless streaks lower drive.",
+      "pros": [
+        "Simple, clear rules and interface",
+        "Immediate feedback on swaps",
+        "Cascades and matches provide satisfying moments",
+        "Stable, bug-free controls"
+      ],
+      "cons": [
+        "Long periods without successful matches",
+        "Board sometimes lacks match opportunities, hurting engagement",
+        "Unproductive moves can feel tedious",
+        "No visible power-ups or enhanced moves"
+      ],
+      "evidence": [
+        "step 2-9: Multiple failed swap attempts with no matches",
+        "step 10/36: Successful matches yield immediate feedback and cascades",
+        "step 22-35: Extended stretch of failed swaps, reduced engagement",
+        "step 40 (final image): Board state, score, moves, and no immediate visible matches"
+      ],
+      "limitations": [
+        "Board state assessments rely on visual pattern recognition; lack of visible immediate matches may reflect random board generation rather than intentional design",
+        "Cannot fully assess audio feedback or tactile interaction",
+        "Assessment based only on provided gameplay session, not on full game progression or feature set"
+      ],
+      "confidence": "high",
+      "url": "https://gamelabz.github.io/html5-game-match-3/",
+      "total": 20,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "bf914bc3b522",
+      "api_calls": 41,
+      "input_tokens": 109983,
+      "output_tokens": 9022,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0820044,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort:1": {
+    "job": {
+      "game_id": "water_sort",
+      "name": "Water Sort",
+      "group": "existing",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "trial": 1,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 6,
+      "functionality": 5,
+      "willingness_to_continue": 6,
+      "engagement_reason": "The game concept offers some engagement through color-based logic and strategic planning. The need to separate colors into different tubes creates meaningful, if simple, decisions. However, the play session stalled repeatedly due to what appeared to be unregistered pour moves, breaking up the flow and feedback. When moves did register, there was satisfaction in progressing, but the repeated failures or lack of feedback reduced sustained engagement.",
+      "functionality_reason": "The basic functionality of pouring from one tube to another was unreliable in this session\u2014the majority of pouring attempts did not register unless a very specific sequence of clicks was made. Undo and Restart are only enabled after a successful move. When moves did register, the game recorded them and updated the move count correctly, but the frequent lack of response suggests major usability issues in the interface for this session.",
+      "willingness_reason": "Despite the friction with pouring moves, there is some willingness to continue, as the puzzle is solvable and the logic is clear. The player showed persistence to try different combinations, revealing that, once the mechanical issues are overcome, there's replay value in trying to solve the sort puzzle efficiently. However, frequent input issues may lead to frustration or early abandonment.",
+      "pros": [
+        "Clear and simple puzzle objective",
+        "Instant feedback through move count and Undo/Restart after successful moves",
+        "Progression-based structure (levels, moves, best score)"
+      ],
+      "cons": [
+        "Unreliable pouring controls, requiring repeated and specific clicking sequences",
+        "Insufficient feedback when pour actions are invalid or unregistered",
+        "Progress often stalls due to functional issues rather than puzzle difficulty"
+      ],
+      "evidence": [
+        22,
+        24,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Difficulty distinguishing between invalid moves and unresponsive UI",
+        "No audio or haptic cues detected to confirm actions",
+        "Cannot verify if issues were game bugs or input handling errors unique to this automation"
+      ],
+      "confidence": "medium",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "total": 17,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "1723625aefbe",
+      "api_calls": 41,
+      "input_tokens": 121180,
+      "output_tokens": 8857,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0879088,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "water_sort:3": {
+    "job": {
+      "game_id": "water_sort",
+      "name": "Water Sort",
+      "group": "existing",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 3,
+      "functionality": 2,
+      "willingness_to_continue": 2,
+      "engagement_reason": "The game provides a classic puzzle challenge with color sorting and offers some meaningful decisions on which pour to make. However, engagement is severely limited by a malfunction preventing moves from registering, so the player cannot progress or solve the puzzle, leading to repeated attempts of the same actions.",
+      "functionality_reason": "Game controls are visible and initially responsive, but the core functionality is broken. After the first move, all subsequent valid pours fail to increment the move counter or update game state. Even restarting or undoing does not reset the state, effectively blocking progression and making the session unplayable.",
+      "willingness_reason": "Progression is functionally blocked, with moves counter stuck and tubes refusing to update despite following valid rules. Without the ability to solve the puzzle or advance, there is little incentive to continue or revisit until the bug is fixed.",
+      "pros": [
+        "Clear rules and intuitive UI",
+        "Pleasing, simple visual design",
+        "Engaging puzzle concept when functional"
+      ],
+      "cons": [
+        "Core game mechanics malfunction after the first successful move",
+        "No move counter or tube updates after initial action",
+        "Restart and undo buttons do not reset game state",
+        "Player is unable to progress or complete a level"
+      ],
+      "evidence": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "limitations": [
+        "Assessment is based solely on automated session evidence and screenshots; actual technical cause of malfunction unknown",
+        "Cannot confirm if bug is session-specific or a general platform issue",
+        "No full level completion observed due to the game-blocking fault"
+      ],
+      "confidence": "high",
+      "url": "https://mashukui.github.io/web-games/water-sort/",
+      "total": 7,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "6f7222c32a60",
+      "api_calls": 41,
+      "input_tokens": 123384,
+      "output_tokens": 9413,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.0901408,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "retroban:2": {
+    "job": {
+      "game_id": "retroban",
+      "name": "Retroban",
+      "group": "existing",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "trial": 2,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 6,
+      "functionality": 3,
+      "willingness_to_continue": 3,
+      "engagement_reason": "The Sokoban-style gameplay offers classic puzzle variety and meaningful decisions when solving the box-pushing puzzle. However, the session became repetitive and frustrating after puzzle completion, as progression mechanisms were unresponsive despite all obvious actions attempted. Engagement was moderate at best.",
+      "functionality_reason": "Major controls for movement and puzzle solving worked, but all standard level advancement or menu navigation methods (keys, UI icons) failed to progress the game after completing the objective. UI elements were visible and clickable but did not respond as expected. Functionality is rated poor due to persistent navigation and progression issues.",
+      "willingness_reason": "Once the initial puzzle was solved, the inability to progress severely undermined motivation to continue or replay. Unresolved goals and unresponsive navigation mean little incentive exists to keep playing in this session state.",
+      "pros": [
+        "Classic and clear Sokoban puzzle mechanics",
+        "Visually readable maze and controls",
+        "Undo functionality is present"
+      ],
+      "cons": [
+        "Level progression is unresponsive after objectives are achieved",
+        "UI controls provide no feedback or clear confirmation",
+        "Menu and hint features are inaccessible or ineffective",
+        "Actions do not consistently produce visible results"
+      ],
+      "evidence": [
+        7,
+        18,
+        19,
+        21,
+        22,
+        29,
+        30,
+        33,
+        39
+      ],
+      "limitations": [
+        "No information on game version or platform",
+        "Session may not represent all gameplay cases",
+        "Possible unrecognized, non-standard input for level progression"
+      ],
+      "confidence": "high",
+      "url": "https://607011.github.io/Retroban/#collection=Novoban;level=1",
+      "total": 12,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "4b030d554356",
+      "api_calls": 41,
+      "input_tokens": 85205,
+      "output_tokens": 7087,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.06183720000000001,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  },
+  "2048:3": {
+    "job": {
+      "game_id": "2048",
+      "name": "2048",
+      "group": "existing",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "trial": 3,
+      "minutes": 5.0,
+      "steps": 40,
+      "model": "gpt-4.1-mini",
+      "evaluation_model": "gpt-4.1",
+      "screenshot_interval": 5,
+      "agent_version": "hybrid-1"
+    },
+    "result": {
+      "status": "rated",
+      "engagement": 8,
+      "functionality": 10,
+      "willingness_to_continue": 9,
+      "engagement_reason": "The 2048 session demonstrated strategic depth and engaging variety through consistent decision-making: merging tiles, planning clusters, and adapting moves to maximize future merge opportunities. Multiple merge events are spread across the session, with incremental progress, risk management (board consolidation), and meaningful feedback from merging (score increase, tile advancement). While the mechanics are standard for the genre, they remain engaging due to the emergent puzzle complexity as the board fills.",
+      "functionality_reason": "All game mechanics and controls are observed as responsive and function as intended. Every input produces the expected tile shifts and merges, board updates, and immediate score feedback. No visual or mechanical bugs are observed. Instructions, feedback, and auxiliary controls (undo, mode switches) are clearly visible, and turns proceed logically according to the 2048 rules.",
+      "willingness_reason": "With a healthy progression (score increased from 0 to 228), board space remaining, and the 2048 tile yet to be achieved, there are clear unresolved goals. The session shows a cycle of challenge and reward that encourages replay, and with the session far from a win or loss state, motivation would be high to continue in pursuit of higher scores and larger tile merges.",
+      "pros": [
+        "Strategic play with clear feedback loops (merges and score increments)",
+        "Controls and mechanics respond reliably to inputs",
+        "Replayability and progression incentives remain strong",
+        "Multiple viable decision points keep gameplay non-trivial",
+        "No bugs or friction observed in the session"
+      ],
+      "cons": [
+        "Challenge ramps up as space decreases, might frustrate some players",
+        "Gameplay can become repetitive if highly optimized",
+        "No new mechanics introduced beyond standard 2048 rules"
+      ],
+      "evidence": [
+        "Steps 1-40: Numerous merges, tile movement, board state analysis, and strategic planning",
+        "Step 40: Merge of two '2' tiles into a '4' tile (recent action outcome)",
+        "Final screenshot: Board clearly updated, score at 228, and interface remains fully usable"
+      ],
+      "limitations": [
+        "Assessment is limited to the visible session; no endgame state was reached",
+        "Long-term replay value beyond the first game is not directly assessed",
+        "Only one gameplay session considered; variance in player skill/style is not captured"
+      ],
+      "confidence": "high",
+      "url": "https://hanazar-games.github.io/2048-Original/",
+      "total": 27,
+      "steps": 40,
+      "automation_errors": [],
+      "session_id": "3223107cfe6f",
+      "api_calls": 41,
+      "input_tokens": 217341,
+      "output_tokens": 7913,
+      "cached_tokens": 0,
+      "estimated_cost_usd": 0.14649640000000003,
+      "evaluation_model": "gpt-4.1",
+      "images_sent": 40
+    }
+  }
+}

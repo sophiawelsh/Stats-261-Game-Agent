@@ -1,0 +1,7 @@
+{
+  "api_calls": 16,
+  "input_tokens": 39843,
+  "output_tokens": 3795,
+  "cached_tokens": 0,
+  "estimated_cost_usd": 0.033204399999999995
+}
