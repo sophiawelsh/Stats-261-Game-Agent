@@ -1,0 +1,2 @@
+session_id,url,status,engagement,functionality,willingness_to_continue,total,confidence,steps,evaluation_model,images_sent,api_calls,input_tokens,output_tokens,cached_tokens,estimated_cost_usd
+bf203ba69936,https://hanazar-games.github.io/2048-Original/,insufficient_evidence,,,,,high,0,gpt-4.1,0,1,712,204,0,0.003056

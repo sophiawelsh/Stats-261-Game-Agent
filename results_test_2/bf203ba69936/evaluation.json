@@ -1,0 +1,33 @@
+{
+  "status": "insufficient_evidence",
+  "engagement": null,
+  "functionality": null,
+  "willingness_to_continue": null,
+  "engagement_reason": "No gameplay actions have been taken. The board is in the initial state and there is no evidence of interaction, challenge or decisions.",
+  "functionality_reason": "Functionality cannot be judged as no controls have been used and no response or feedback has occurred.",
+  "willingness_reason": "There is no indication of progression, replay value, or goals as no play has started.",
+  "pros": [],
+  "cons": [],
+  "evidence": [
+    "Step 1: The game is on the start screen with initial tiles (4 and 2), and all scores, moves, and play time are at zero."
+  ],
+  "limitations": [
+    "No gameplay actions observed.",
+    "Only initial game screen visible."
+  ],
+  "confidence": "high",
+  "url": "https://hanazar-games.github.io/2048-Original/",
+  "total": null,
+  "steps": 0,
+  "automation_errors": [
+    "Error code: 400 - Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+  ],
+  "session_id": "bf203ba69936",
+  "api_calls": 1,
+  "input_tokens": 712,
+  "output_tokens": 204,
+  "cached_tokens": 0,
+  "estimated_cost_usd": 0.003056,
+  "evaluation_model": "gpt-4.1",
+  "images_sent": 0
+}

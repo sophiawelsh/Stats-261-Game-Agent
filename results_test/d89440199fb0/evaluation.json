@@ -1,0 +1,23 @@
+{
+  "status": "error",
+  "limitations": [
+    "Error code: 401 - Incorrect API key provided: your_api*****here. You can find your API key at https://platform.openai.com/account/api-keys."
+  ],
+  "engagement": null,
+  "functionality": null,
+  "willingness_to_continue": null,
+  "url": "https://hanazar-games.github.io/2048-Original/",
+  "total": null,
+  "steps": 0,
+  "automation_errors": [
+    "Error code: 401 - Incorrect API key provided: your_api*****here. You can find your API key at https://platform.openai.com/account/api-keys."
+  ],
+  "session_id": "d89440199fb0",
+  "api_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cached_tokens": 0,
+  "estimated_cost_usd": 0.0,
+  "evaluation_model": "gpt-4.1",
+  "images_sent": 0
+}

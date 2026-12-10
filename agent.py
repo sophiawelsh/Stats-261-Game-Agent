@@ -14,7 +14,11 @@ JUDGE = '''Evaluate only this session's actual gameplay evidence, not promotiona
 RATES = {'gpt-4.1': (2,8,.5), 'gpt-4.1-mini': (.4,1.6,.1)}
 
 def ask(client, model, system, data, shot=None, usage=None):
-    content = [{'type':'input_text','text':json.dumps(data, ensure_ascii=False)}]
+    content = [{
+        'type': 'input_text',
+        'text': 'Return your response as a valid JSON object.\n'
+                + json.dumps(data, ensure_ascii=False)
+    }]
     if shot:
         im=Image.open(io.BytesIO(shot)); im.thumbnail((768,768)); buf=io.BytesIO(); im.save(buf,format='PNG')
         content.append({'type':'input_image','image_url':'data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode(),'detail':'high'})
@@ -30,7 +34,7 @@ def ask(client, model, system, data, shot=None, usage=None):
 def visible_board(page):
     # Only rendered 2048 tiles, not hidden game variables or solution data.
     try:
-        return page.evaluate("""() => {
+        return page.evaluate(r"""() => {
           const tiles = [...document.querySelectorAll('.tile-container .tile')].filter(e=>e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden' && getComputedStyle(e).display !== 'none');
           if (!tiles.length) return null;
           const board=Array.from({length:4},()=>Array(4).fill(0));
