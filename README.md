@@ -2,6 +2,10 @@
 
 Python 3.10+; local Chromium browser and remote OpenAI API. Only use trusted games you have permission to automate. API usage is billed separately. Each trial starts with a fresh browser context and independent LLM requests; the checkpoint is not sent to the model.
 
+# Access the modified games
+All code available at https://github.com/sophiawelsh/Stats_261_Bonus_Project 
+The games themself are available at the following link: https://sophiawelsh.github.io/Stats_261_Bonus_Project/ 
+
 ## Windows setup (PowerShell)
 
 ```powershell
